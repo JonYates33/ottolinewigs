@@ -4,7 +4,7 @@ handle: best-wigs-for-sensitive-scalps
 category: buying-guides
 order: 42
 updated: 2026-12-12
-description: Six wigs with hand-tied or double monofilament caps for a sore or sensitive scalp, from about £155, across three UK retailers.
+description: Six wigs with hand-tied or double monofilament caps for a sore or sensitive scalp, from about £185, across two UK retailers.
 sources:
   - Valentine Wigs, Aurora Comfort by Ellen Wille (specification and price) | https://www.valentinewigs.co.uk/products/aurora-comfort-hair-power-ladies-wig-by-ellen-wille
   - Simply Wigs, Balance Petite by Natural Image (specification and price) | https://www.simplywigs.co.uk/balance-wig-natural-image-g12-pecan-mist.html
@@ -19,7 +19,7 @@ sources:
 <!-- OWNER: These picks rest on the cap type each maker publishes. Skin reactions are individual, so the guide tells readers to see a GP or dermatologist for a sore scalp. Keep that line. -->
 If a wig itches or rubs, the cause is usually the inside of the cap: the ridges of the wefts, or the knots where hair is tied in. Two constructions avoid both. A **hand-tied** cap has no wefts. A **double monofilament** top puts a smooth layer between the knots and your skin.
 
-The cheapest wig we found with a hand-tied cap is the **Aurora Comfort by Ellen Wille**, at about £155. For a petite head, the **Balance Petite by Natural Image** is fully hand-tied.
+The cheapest wig we found with a hand-tied cap is the **Aurora Comfort by Ellen Wille**, at about £185. For a petite head, the **Balance Petite by Natural Image** is fully hand-tied.
 
 If your scalp is sore, broken or inflamed, see your GP or dermatologist before wearing any wig on it.
 
@@ -27,11 +27,11 @@ If your scalp is sore, broken or inflamed, see your GP or dermatologist before w
 
 | Wig | Best for | Cap | Price | Where |
 | --- | --- | --- | --- | --- |
-| **Aurora Comfort** by Ellen Wille | Cheapest hand-tied cap | Hand-tied | about £155 | [[aff:valentine-aurora-comfort|Valentine Wigs]] |
+| **Aurora Comfort** by Ellen Wille | Cheapest hand-tied cap | Hand-tied | about £185 | [[aff:valentine-aurora-comfort|Valentine Wigs]] |
 | **Balance Petite** by Natural Image | Best petite | Fully hand-tied, lace front, monofilament top | about £200 | [[aff:simplywigs-balance|Simply Wigs]] |
-| **Constant** by Natural Image | Best short hand-tied wig | Hand-tied, with a lace front | about £180 | [[aff:valentine-constant|Valentine Wigs]] |
-| **Charme Soft** by Ellen Wille | Softest all round | 100% hand-tied, with an extended lace front | about £210 | [[aff:valentine-charme-soft|Valentine Wigs]] |
-| **Ashley** by Hair World | Lightest | Double-layer monofilament top | about £205 | [[aff:valentine-ashley|Valentine Wigs]] |
+| **Constant** by Natural Image | Best short hand-tied wig | Hand-tied, with a lace front | about £215 | [[aff:valentine-constant|Valentine Wigs]] |
+| **Charme Soft** by Ellen Wille | Softest all round | 100% hand-tied, with an extended lace front | about £250 | [[aff:valentine-charme-soft|Valentine Wigs]] |
+| **Ashley** by Hair World | Lightest | Double-layer monofilament top | about £245 | [[aff:valentine-ashley|Valentine Wigs]] |
 | **Mia Mono** by Dimples | Best with comfort strips | Double monofilament top, lace front, comfort strips at the nape and temples | about £275 | [[aff:simplywigs-mia-mono|Simply Wigs]] |
 
 Prices include VAT, are rounded to the nearest £5, and were checked on 12 December 2026. Retailers change them often, so check before you buy.
@@ -54,7 +54,7 @@ Prices include VAT, are rounded to the nearest £5, and were checked on 12 Decem
 | Cap | Hand-tied |
 | Weight | Not published |
 | Colours | 8 shades |
-| Price | about £155, including VAT. Checked 12 December 2026 |
+| Price | about £185, including VAT. Checked 12 December 2026 |
 
 Every hair is tied in by hand, so there are no wefts against your scalp, at a price where most wigs are wefted throughout.
 
@@ -88,7 +88,7 @@ Fully hand-tied with a lace front and monofilament top, shaped for a smaller hea
 | Size | Average |
 | Weight | Not published |
 | Colours | 12 shades |
-| Price | about £180, including VAT. Checked 12 December 2026 |
+| Price | about £215, including VAT. Checked 12 December 2026 |
 
 A short, waved style on a hand-tied cap with a lace front, in average size.
 
@@ -105,7 +105,7 @@ A short, waved style on a hand-tied cap with a lace front, in average size.
 | Size | Average |
 | Weight | Not published |
 | Colours | 13 shades |
-| Price | about £210, including VAT. Checked 12 December 2026 |
+| Price | about £250, including VAT. Checked 12 December 2026 |
 
 100% hand-tied, with a lace front that extends further round the hairline than most.
 
@@ -122,7 +122,7 @@ A short, waved style on a hand-tied cap with a lace front, in average size.
 | Size | Average |
 | Weight | 52g |
 | Colours | 14 shades |
-| Price | about £205, including VAT. Checked 12 December 2026 |
+| Price | about £245, including VAT. Checked 12 December 2026 |
 
 Only 52g, with a double-layer monofilament top. One of the lightest wigs on this site.
 

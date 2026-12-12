@@ -4,7 +4,7 @@ handle: best-lace-front-wigs
 category: buying-guides
 order: 45
 updated: 2026-12-12
-description: Seven lace front wigs from about £95 to £240 across two UK retailers, with cap types, weights and who each one suits.
+description: Seven lace front wigs from about £115 to £240 across two UK retailers, with cap types, weights and who each one suits.
 sources:
   - Valentine Wigs, Weekend by Ellen Wille (specification and price) | https://www.valentinewigs.co.uk/products/weekend-wig-changes-ellen-wille
   - Valentine Wigs, Jessica by Dimples (specification and price) | https://www.valentinewigs.co.uk/products/jessica-wig-lace-front-rose-collection-by-dimples
@@ -20,18 +20,18 @@ sources:
 <!-- OWNER: The Jessica has no style description on the retailer's page, so the guide gives none. Look at the product photos and add a line. -->
 A lace front is a strip of fine mesh along the hairline with hairs tied in one by one. It lets you wear the hair off your face without a hard edge showing.
 
-The cheapest we found, the **Jessica by Dimples**, is about £95 and has a monofilament crown as well. Our all-round pick is the **Weekend by Ellen Wille** at about £140.
+The cheapest we found, the **Jessica by Dimples**, is about £115 and has a monofilament crown as well. Our all-round pick is the **Weekend by Ellen Wille** at about £170.
 
 ## At a glance
 
 | Wig | Best for | Cap | Price | Where |
 | --- | --- | --- | --- | --- |
-| **Weekend** by Ellen Wille | Best overall | Part monofilament, with an extended lace front | about £140 | [[aff:valentine-weekend|Valentine Wigs]] |
-| **Jessica** by Dimples | Cheapest lace front | Lace front, monofilament crown | about £95 | [[aff:valentine-jessica|Valentine Wigs]] |
-| **Pixie Please** by Natural Image | Best pixie under £120 | Comfort cap with a lace front | about £110 | [[aff:valentine-pixie-please|Valentine Wigs]] |
+| **Weekend** by Ellen Wille | Best overall | Part monofilament, with an extended lace front | about £170 | [[aff:valentine-weekend|Valentine Wigs]] |
+| **Jessica** by Dimples | Cheapest lace front | Lace front, monofilament crown | about £115 | [[aff:valentine-jessica|Valentine Wigs]] |
+| **Pixie Please** by Natural Image | Best pixie | Comfort cap with a lace front | about £130 | [[aff:valentine-pixie-please|Valentine Wigs]] |
 | **Sprite Petite** by Natural Image | Best petite | Lace front, part monofilament, wefted | about £130 | [[aff:simplywigs-sprite|Simply Wigs]] |
-| **Buoyant** by Gabor | Best curly bob | Wefted, with a lace front | about £145 | [[aff:valentine-buoyant|Valentine Wigs]] |
-| **Scarlett** by Hair World | Best with a fringe and curls | Monofilament parting, with a lace front | about £155 | [[aff:valentine-scarlett|Valentine Wigs]] |
+| **Buoyant** by Gabor | Best curly bob | Wefted, with a lace front | about £175 | [[aff:valentine-buoyant|Valentine Wigs]] |
+| **Scarlett** by Hair World | Best with a fringe and curls | Monofilament parting, with a lace front | about £185 | [[aff:valentine-scarlett|Valentine Wigs]] |
 | **Kyu** by Sentoo Premium | Best premium | Lace front, monofilament top | about £240 | [[aff:simplywigs-kyu|Simply Wigs]] |
 
 Prices include VAT, are rounded to the nearest £5, and were checked on 12 December 2026. Retailers change them often, so check before you buy.
@@ -54,7 +54,7 @@ Prices include VAT, are rounded to the nearest £5, and were checked on 12 Decem
 | Cap | Part monofilament, with an extended lace front |
 | Weight | 61g |
 | Colours | 16 shades |
-| Price | about £140, including VAT. Checked 12 December 2026 |
+| Price | about £170, including VAT. Checked 12 December 2026 |
 
 A wavy pixie at 61g with an extended lace front and a monofilament parting.
 
@@ -69,15 +69,15 @@ A wavy pixie at 61g with an extended lace front and a monofilament parting.
 | Cap | Lace front, monofilament crown |
 | Weight | 67g |
 | Colours | 17 shades |
-| Price | about £95, including VAT. Checked 12 December 2026 |
+| Price | about £115, including VAT. Checked 12 December 2026 |
 
-A lace front and a monofilament crown for under £100, at 67g.
+A lace front and a monofilament crown for about £115, at 67g.
 
 **Who it won't suit:** anyone who needs to see the style described. The retailer's page gives photos but no description.
 
 [[aff:valentine-jessica|Check the price at Valentine Wigs]]
 
-### Best pixie under £120: Pixie Please by Natural Image
+### Best pixie: Pixie Please by Natural Image
 
 | | |
 | --- | --- |
@@ -86,7 +86,7 @@ A lace front and a monofilament crown for under £100, at 67g.
 | Size | Average |
 | Weight | 59g |
 | Colours | 17 shades |
-| Price | about £110, including VAT. Checked 12 December 2026 |
+| Price | about £130, including VAT. Checked 12 December 2026 |
 
 A short pixie at 59g with a lace front on a comfort cap.
 
@@ -119,7 +119,7 @@ A cropped petite with a lace front and part-monofilament top.
 | Size | Average (21.5in) |
 | Weight | 3.1oz (about 88g) |
 | Colours | 23 shades |
-| Price | about £145, including VAT. Checked 12 December 2026 |
+| Price | about £175, including VAT. Checked 12 December 2026 |
 
 A chin-length curly bob with a lace front.
 
@@ -136,7 +136,7 @@ A chin-length curly bob with a lace front.
 | Size | Average |
 | Weight | 78g |
 | Colours | 13 shades |
-| Price | about £155, including VAT. Checked 12 December 2026 |
+| Price | about £185, including VAT. Checked 12 December 2026 |
 
 Loose curls with a sweeping fringe, a monofilament parting and a lace front.
 

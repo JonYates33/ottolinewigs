@@ -4,7 +4,7 @@ handle: best-bob-wigs
 category: buying-guides
 order: 43
 updated: 2026-12-12
-description: Eight bob wigs from about £90 to £280 across three UK retailers, with cap types, weights and who each one suits.
+description: Eight bob wigs from about £95 to £335 across three UK retailers, with cap types, weights and who each one suits.
 sources:
   - Valentine Wigs, Eve by Envy (specification and price) | https://www.valentinewigs.co.uk/products/eve-mono-part-lace-front-wig-by-envy
   - Valentine Wigs, Sky by Noriko (specification and price) | https://www.valentinewigs.co.uk/products/sky-by-noriko-ladies-wigs
@@ -21,18 +21,18 @@ sources:
 
 A bob is the safest step up from a crop. It's long enough to feel like hair and short enough not to tangle at the collar.
 
-Our first choice is the **Eve by Envy**: a chin-length classic bob with a lace front and a natural parting, in 37 shades, for about £230. On a budget, the **Sky by Noriko** is about £90.
+Our first choice is the **Eve by Envy**: a chin-length classic bob with a lace front and a natural parting, in 37 shades, for about £275. On a budget, the **Sky by Noriko** is about £110.
 
 ## At a glance
 
 | Wig | Best for | Cap | Price | Where |
 | --- | --- | --- | --- | --- |
-| **Eve** by Envy | Best overall | Part monofilament, with a lace front | about £230 | [[aff:valentine-eve|Valentine Wigs]] |
-| **Sky** by Noriko | Best under £100 | Wefted, no lace front | about £90 | [[aff:valentine-sky|Valentine Wigs]] |
-| **Keeley** by Hair World | Best layered bob on a budget | Wefted, open cap | about £115 | [[aff:valentine-keeley|Valentine Wigs]] |
-| **Kristen** by Jon Renau | Widest colour choice | Lace front, open cap | about £215 | [[aff:valentine-kristen|Valentine Wigs]] |
-| **Modern Motif** by Gabor | Best mid-length bob | Part monofilament, lace front from temple to temple | about £220 | [[aff:valentine-modern-motif|Valentine Wigs]] |
-| **Star Deluxe** by Ellen Wille | Softest cap | Monofilament and hand-tied, with lace | about £280 | [[aff:valentine-star-deluxe|Valentine Wigs]] |
+| **Eve** by Envy | Best overall | Part monofilament, with a lace front | about £275 | [[aff:valentine-eve|Valentine Wigs]] |
+| **Sky** by Noriko | Best budget bob | Wefted, no lace front | about £110 | [[aff:valentine-sky|Valentine Wigs]] |
+| **Keeley** by Hair World | Best layered bob on a budget | Wefted, open cap | about £140 | [[aff:valentine-keeley|Valentine Wigs]] |
+| **Kristen** by Jon Renau | Widest colour choice | Lace front, open cap | about £255 | [[aff:valentine-kristen|Valentine Wigs]] |
+| **Modern Motif** by Gabor | Best mid-length bob | Part monofilament, lace front from temple to temple | about £260 | [[aff:valentine-modern-motif|Valentine Wigs]] |
+| **Star Deluxe** by Ellen Wille | Softest cap | Monofilament and hand-tied, with lace | about £335 | [[aff:valentine-star-deluxe|Valentine Wigs]] |
 | **Attract Petite** by Natural Image | Best petite bob | Monofilament top, wefted sides and back | about £200 | [[aff:simplywigs-attract|Simply Wigs]] |
 | **Tyler** by Rene of Paris Hi-Fashion | Best curly bob | Wefted | about £95 | [[aff:josephs-tyler|Joseph's Wigs]] |
 
@@ -56,7 +56,7 @@ Prices include VAT, are rounded to the nearest £5, and were checked on 12 Decem
 | Size | Average |
 | Weight | 80g |
 | Colours | 37 shades |
-| Price | about £230, including VAT. Checked 12 December 2026 |
+| Price | about £275, including VAT. Checked 12 December 2026 |
 
 A true classic bob at 80g, with a lace front and a monofilament parting. The 37 shades make a close colour match likely.
 
@@ -64,7 +64,7 @@ A true classic bob at 80g, with a lace front and a monofilament parting. The 37 
 
 [[aff:valentine-eve|Check the price at Valentine Wigs]]
 
-### Best under £100: Sky by Noriko
+### Best budget bob: Sky by Noriko
 
 | | |
 | --- | --- |
@@ -73,7 +73,7 @@ A true classic bob at 80g, with a lace front and a monofilament parting. The 37 
 | Size | Average (54 to 56cm) |
 | Weight | 79g |
 | Colours | 32 shades |
-| Price | about £90, including VAT. Checked 12 December 2026 |
+| Price | about £110, including VAT. Checked 12 December 2026 |
 
 A wispy, full bob at 79g in 32 shades.
 
@@ -90,7 +90,7 @@ A wispy, full bob at 79g in 32 shades.
 | Size | Average |
 | Weight | 76g |
 | Colours | 9 shades |
-| Price | about £115, including VAT. Checked 12 December 2026 |
+| Price | about £140, including VAT. Checked 12 December 2026 |
 
 A mid-length layered bob at 76g, the lightest here apart from the Tyler.
 
@@ -106,7 +106,7 @@ A mid-length layered bob at 76g, the lightest here apart from the Tyler.
 | Cap | Lace front, open cap |
 | Weight | About 105g |
 | Colours | 52 shades |
-| Price | about £215, including VAT. Checked 12 December 2026 |
+| Price | about £255, including VAT. Checked 12 December 2026 |
 
 52 shades and a lace front on an open, airy cap.
 
@@ -123,7 +123,7 @@ A mid-length layered bob at 76g, the lightest here apart from the Tyler.
 | Size | 21.5in |
 | Weight | 3.25oz (about 92g) |
 | Colours | 29 shades |
-| Price | about £220, including VAT. Checked 12 December 2026 |
+| Price | about £260, including VAT. Checked 12 December 2026 |
 
 A classic bob with a part-monofilament top and a lace front that runs from temple to temple.
 
@@ -140,7 +140,7 @@ A classic bob with a part-monofilament top and a lace front that runs from templ
 | Size | Average |
 | Weight | Not published |
 | Colours | 14 shades |
-| Price | about £280, including VAT. Checked 12 December 2026 |
+| Price | about £335, including VAT. Checked 12 December 2026 |
 
 A chin-length bob on a monofilament and hand-tied cap with lace, for a tender scalp or all-day wear.
 

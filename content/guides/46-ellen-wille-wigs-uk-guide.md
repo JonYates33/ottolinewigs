@@ -21,7 +21,7 @@ sources:
 <!-- OWNER: The counts and price range come from one retailer's catalogue on one day. Re-count with the quarterly price check. -->
 Ellen Wille is a German wig maker founded in 1967. It is one of the brands UK retailers recommend most, particularly for comfort and a natural look.
 
-**What it costs.** At one large UK retailer in December 2026 we counted 150 synthetic Ellen Wille styles in stock. They ran from about £90 to about £350, and a typical one was about £175.
+**What it costs.** At one large UK retailer in December 2026 we counted 150 synthetic Ellen Wille styles in stock. They ran from about £110 to about £420, and a typical one was about £210.
 
 **What the caps are like.** Only 12 of those 150 were fully wefted. The rest had some monofilament, and 29 were hand-tied or part hand-tied. That is why the brand costs more than most.
 
@@ -31,11 +31,11 @@ Ellen Wille is a German wig maker founded in 1967. It is one of the brands UK re
 
 | Wig | Best for | Cap | Price | Where |
 | --- | --- | --- | --- | --- |
-| **Weekend** by Ellen Wille | Best value | Part monofilament, with an extended lace front | about £140 | [[aff:valentine-weekend|Valentine Wigs]] |
-| **Aurora Comfort** by Ellen Wille | Cheapest hand-tied | Hand-tied | about £155 | [[aff:valentine-aurora-comfort|Valentine Wigs]] |
+| **Weekend** by Ellen Wille | Best value | Part monofilament, with an extended lace front | about £170 | [[aff:valentine-weekend|Valentine Wigs]] |
+| **Aurora Comfort** by Ellen Wille | Cheapest hand-tied | Hand-tied | about £185 | [[aff:valentine-aurora-comfort|Valentine Wigs]] |
 | **Flip Mono** by Ellen Wille | Best short modern cut | Lace front, hand-tied monofilament top, comfort strips at the temples and nape | about £265 | [[aff:simplywigs-flip-mono|Simply Wigs]] |
-| **Charme Soft** by Ellen Wille | Softest | 100% hand-tied, with an extended lace front | about £210 | [[aff:valentine-charme-soft|Valentine Wigs]] |
-| **Star Deluxe** by Ellen Wille | Best bob | Monofilament and hand-tied, with lace | about £280 | [[aff:valentine-star-deluxe|Valentine Wigs]] |
+| **Charme Soft** by Ellen Wille | Softest | 100% hand-tied, with an extended lace front | about £250 | [[aff:valentine-charme-soft|Valentine Wigs]] |
+| **Star Deluxe** by Ellen Wille | Best bob | Monofilament and hand-tied, with lace | about £335 | [[aff:valentine-star-deluxe|Valentine Wigs]] |
 
 Prices include VAT, are rounded to the nearest £5, and were checked on 12 December 2026. Retailers change them often, so check before you buy.
 
@@ -61,7 +61,7 @@ Colours have names, not numbers. "Mix" means blended tones and "Rooted" means da
 | Cap | Part monofilament, with an extended lace front |
 | Weight | 61g |
 | Colours | 16 shades |
-| Price | about £140, including VAT. Checked 12 December 2026 |
+| Price | about £170, including VAT. Checked 12 December 2026 |
 
 A wavy pixie from the Changes line with an extended lace front, at 61g.
 
@@ -77,9 +77,9 @@ A wavy pixie from the Changes line with an extended lace front, at 61g.
 | Cap | Hand-tied |
 | Weight | Not published |
 | Colours | 8 shades |
-| Price | about £155, including VAT. Checked 12 December 2026 |
+| Price | about £185, including VAT. Checked 12 December 2026 |
 
-A hand-tied Hairpower style for about £155.
+A hand-tied Hairpower style for about £185.
 
 **Who it won't suit:** anyone wanting a wide colour choice. Eight shades.
 
@@ -111,7 +111,7 @@ A textured Hairpower crop at about 65g with a lace front and hand-tied monofilam
 | Size | Average |
 | Weight | Not published |
 | Colours | 13 shades |
-| Price | about £210, including VAT. Checked 12 December 2026 |
+| Price | about £250, including VAT. Checked 12 December 2026 |
 
 A 100% hand-tied Hair Society style with an extended lace front.
 
@@ -128,7 +128,7 @@ A 100% hand-tied Hair Society style with an extended lace front.
 | Size | Average |
 | Weight | Not published |
 | Colours | 14 shades |
-| Price | about £280, including VAT. Checked 12 December 2026 |
+| Price | about £335, including VAT. Checked 12 December 2026 |
 
 A chin-length Hair Society bob, monofilament and hand-tied.
 
@@ -139,7 +139,7 @@ A chin-length Hair Society bob, monofilament and hand-tied.
 ## Who should look elsewhere
 
 - **Small head.** Very few Ellen Wille styles come in petite. See [best petite wigs](/blogs/guides/best-petite-wigs).
-- **Under £100.** Almost nothing in the range. See [best wigs under £100](/blogs/guides/best-wigs-under-100).
+- **Under £100.** Nothing in the range. See [best wigs under £100](/blogs/guides/best-wigs-under-100).
 
 ## Help with the cost
 
@@ -155,7 +155,7 @@ They are among the brands UK retailers recommend most, known for comfort and a n
 
 **How much are Ellen Wille wigs in the UK?**
 
-In December 2026 we found synthetic styles from about £90 to about £350, with a typical price around £175.
+In December 2026 we found synthetic styles from about £110 to about £420, with a typical price around £210.
 
 **Where are Ellen Wille wigs made?**
 

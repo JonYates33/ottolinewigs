@@ -20,7 +20,7 @@ sources:
 <!-- OWNER: This page says nothing about who owns or makes Natural Image, because we could not source it. Ask a retailer or the distributor and add a line. -->
 Natural Image is stocked by all three UK retailers we cover, and it is one of the more affordable brands.
 
-**What it costs.** At one large UK retailer in December 2026 we counted 89 synthetic Natural Image styles in stock. They ran from about £75 to about £235, and a typical one was about £115.
+**What it costs.** At one large UK retailer in December 2026 we counted 89 synthetic Natural Image styles in stock. They ran from about £90 to about £285, and a typical one was about £140.
 
 **Why it suits smaller heads.** 30 of those 89 styles were petite. That is a third of the range, far more than most brands offer.
 
@@ -30,12 +30,12 @@ Natural Image is stocked by all three UK retailers we cover, and it is one of th
 
 | Wig | Best for | Cap | Price | Where |
 | --- | --- | --- | --- | --- |
-| **Reverie Petite** by Natural Image | Cheapest petite | Comfort cap, wefted | about £80 | [[aff:valentine-reverie|Valentine Wigs]] |
-| **Pixie Please** by Natural Image | Best value lace front | Comfort cap with a lace front | about £110 | [[aff:valentine-pixie-please|Valentine Wigs]] |
+| **Reverie Petite** by Natural Image | Cheapest petite | Comfort cap, wefted | about £95 | [[aff:valentine-reverie|Valentine Wigs]] |
+| **Pixie Please** by Natural Image | Best value lace front | Comfort cap with a lace front | about £130 | [[aff:valentine-pixie-please|Valentine Wigs]] |
 | **Sprite Petite** by Natural Image | Best petite with a lace front | Lace front, part monofilament, wefted | about £130 | [[aff:simplywigs-sprite|Simply Wigs]] |
-| **Constant** by Natural Image | Best hand-tied | Hand-tied, with a lace front | about £180 | [[aff:valentine-constant|Valentine Wigs]] |
+| **Constant** by Natural Image | Best hand-tied | Hand-tied, with a lace front | about £215 | [[aff:valentine-constant|Valentine Wigs]] |
 | **Balance Petite** by Natural Image | Softest petite | Fully hand-tied, lace front, monofilament top | about £200 | [[aff:simplywigs-balance|Simply Wigs]] |
-| **So Darling** by Natural Image | Best from the Inspired line | Monofilament, with a lace front | about £205 | [[aff:valentine-so-darling|Valentine Wigs]] |
+| **So Darling** by Natural Image | Best from the Inspired line | Monofilament, with a lace front | about £245 | [[aff:valentine-so-darling|Valentine Wigs]] |
 
 Prices include VAT, are rounded to the nearest £5, and were checked on 12 December 2026. Retailers change them often, so check before you buy.
 
@@ -44,7 +44,7 @@ Prices include VAT, are rounded to the nearest £5, and were checked on 12 Decem
 - **Two lines.** Most styles carry the plain Natural Image name. A newer line is called **Inspired**.
 - **Comfort cap.** The brand's name for its lighter wefted cap.
 - **Check the size.** Petite and average versions of similar styles sit side by side, so read the product title.
-- **Hand-tied styles start at about £175,** which is low for that construction.
+- **Hand-tied styles start at about £210,** which is low for that construction.
 
 ## The picks
 
@@ -56,9 +56,9 @@ Prices include VAT, are rounded to the nearest £5, and were checked on 12 Decem
 | Size | Petite |
 | Weight | 63g |
 | Colours | 14 shades |
-| Price | about £80, including VAT. Checked 12 December 2026 |
+| Price | about £95, including VAT. Checked 12 December 2026 |
 
-A petite on a comfort cap at 63g, for about £80.
+A petite on a comfort cap at 63g, for about £95.
 
 **Who it won't suit:** average heads, or anyone who wants monofilament.
 
@@ -73,9 +73,9 @@ A petite on a comfort cap at 63g, for about £80.
 | Size | Average |
 | Weight | 59g |
 | Colours | 17 shades |
-| Price | about £110, including VAT. Checked 12 December 2026 |
+| Price | about £130, including VAT. Checked 12 December 2026 |
 
-A 59g pixie with a lace front for about £110.
+A 59g pixie with a lace front for about £130.
 
 **Who it won't suit:** anyone who wants a monofilament parting.
 
@@ -106,7 +106,7 @@ Cropped, with a fringe, a lace front and a part-monofilament top.
 | Size | Average |
 | Weight | Not published |
 | Colours | 12 shades |
-| Price | about £180, including VAT. Checked 12 December 2026 |
+| Price | about £215, including VAT. Checked 12 December 2026 |
 
 A short, waved style on a hand-tied cap with a lace front, in average size.
 
@@ -138,7 +138,7 @@ Fully hand-tied, with lace front and monofilament top.
 | Cap | Monofilament, with a lace front |
 | Weight | 92g |
 | Colours | 19 shades |
-| Price | about £205, including VAT. Checked 12 December 2026 |
+| Price | about £245, including VAT. Checked 12 December 2026 |
 
 A monofilament top with a lace front, at 92g, in 19 shades.
 
@@ -165,7 +165,7 @@ They are widely stocked in the UK and good value. The lower-priced styles have s
 
 **How much are Natural Image wigs?**
 
-In December 2026 we found synthetic styles from about £75 to about £235, with a typical price around £115.
+In December 2026 we found synthetic styles from about £90 to about £285, with a typical price around £140.
 
 **Do Natural Image wigs come in petite?**
 
