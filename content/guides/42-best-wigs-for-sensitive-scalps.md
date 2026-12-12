@@ -124,7 +124,7 @@ A short, waved style on a hand-tied cap with a lace front, in average size.
 | Colours | 14 shades |
 | Price | about £205, including VAT. Checked 12 December 2026 |
 
-Only 52g, with a double-layer monofilament top. The lightest wig on this site.
+Only 52g, with a double-layer monofilament top. One of the lightest wigs on this site.
 
 **Who it won't suit:** anyone who wants a lace front or a fully hand-tied cap. The sides and back are not described as hand-tied.
 
