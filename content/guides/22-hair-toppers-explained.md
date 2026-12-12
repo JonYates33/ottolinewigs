@@ -88,3 +88,25 @@ To take it off, undo the clips from back to front and lift it away gently.
 - If you notice more thinning where the clips sit, stop and move up a base size, or switch to a wig.
 
 Caring for the topper itself is the same as for a wig of the same fibre. See [how to wash a synthetic wig](/blogs/guides/how-to-wash-a-synthetic-wig).
+
+## Questions people ask
+
+**What size hair topper do I need?**
+
+Measure the thin area front to back and side to side, then add a margin all round so the clips sit in healthy hair. Wigs.com suggests at least a quarter of an inch and Wig Studio 1 an inch. Between two sizes, choose the slightly larger base.
+
+**Do hair toppers damage your hair?**
+
+They can if the base is too small, because the clips then grip the weakest hair. To protect your hair, don't pull the topper tight as you fasten it, move its position slightly from day to day, and take it off at night.
+
+**How do I match a topper to my hair colour?**
+
+Match your roots and mid-lengths, not your ends. A rooted shade often blends best, because the darker root melts into your own. Use a colour ring or swatches if you can.
+
+**How do I put on a hair topper?**
+
+Part your hair, open the clips and place the front edge a little way behind your hairline. Fasten the front clip, then the sides, then the back, pressing down on the middle of the piece so there's no tension on your hair. Blend with your fingers.
+
+**Synthetic or human hair topper?**
+
+Synthetic keeps its style and costs less. Human hair can be styled along with your own and blends more easily if your hair has a wave.

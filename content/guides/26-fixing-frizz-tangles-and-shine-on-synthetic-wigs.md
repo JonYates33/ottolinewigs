@@ -73,3 +73,25 @@ New synthetic wigs can look glossier than real hair, especially in dark shades a
 ## When to let it go
 
 If the nape is matted solid and the ends are rough after washing, trimming and steaming, the wig has done its work. Keep it for the garden or the gym. For what to expect from the next one, see [how long do wigs last?](/blogs/guides/how-long-do-wigs-last)
+
+## Questions people ask
+
+**Why is my synthetic wig frizzy at the ends?**
+
+Friction. Synthetic fibre frizzes where it rubs against your clothes and body, which is why it starts at the nape and the ends. Every synthetic wig frizzes in the end. It isn't a fault.
+
+**How do I get tangles out of a synthetic wig?**
+
+On a dry wig, spray the tangle lightly with a wig detangling spray. Start at the very ends with a wide-tooth comb and work upwards a little at a time, holding the hair above where you're combing.
+
+**Can I use fabric softener on a wig?**
+
+We'd avoid it. You'll see it recommended online, but wig communities warn against it and no brand we've found advises it.
+
+**Can I steam a synthetic wig?**
+
+Many wearers use a handheld clothes steamer to smooth frizz at the nape and ends. Brands differ on whether they advise it, so check your brand's guidance first, keep the steamer moving and try a small hidden section before doing more.
+
+**How do I stop my wig looking shiny?**
+
+It usually settles after the first wash or two. A very small amount of translucent powder or dry shampoo, brushed through, takes the shine off.

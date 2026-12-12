@@ -72,3 +72,25 @@ Plenty of women do. A topper for most days, and a wig for when their hair is hav
 - If a topper sounds right: [hair toppers explained](/blogs/guides/hair-toppers-explained) covers sizes, how to measure and how to clip one in.
 - If a wig sounds right: start with [your first wig](/blogs/guides/your-first-wig-beginners-guide). Alopecia UK's guide suggests lightweight, breathable caps, which matter when you still have hair underneath.
 - If your thinning has a medical cause, you may be able to buy either [without VAT](/blogs/guides/vat-relief-on-wigs).
+
+## Questions people ask
+
+**What is the difference between a topper and a wig?**
+
+A topper is a smaller hairpiece that clips onto the top of your head and blends with your own hair. A wig covers everything. A topper needs healthy hair to clip into, and a wig needs nothing.
+
+**Do I need a wig or a topper for thinning hair?**
+
+A topper usually suits thinning at the parting, crown or top when the hair round the sides and back is still strong. A wig is the better choice if your hair is thin all over, the hair where clips would sit is fragile, or your scalp is tender.
+
+**Can a hair topper make hair loss worse?**
+
+It can if the clips sit in weak hair. Jon Renau warns that the wrong base size can pull on your own hair and cause further loss. Choose a base bigger than the thin patch so the clips land in strong hair beyond it.
+
+**Can I wear a topper if my hair is very thin?**
+
+Possibly. Jon Renau makes the point that advanced hair loss doesn't automatically mean a full wig, because larger bases cover most of the top of the head. What decides it is whether there's sound hair round the edge to hold the clips.
+
+**Should I see a doctor about thinning hair?**
+
+If the loss is sudden, patchy or comes with a sore scalp, see your GP before buying anything. There may be a cause that can be treated.

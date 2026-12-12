@@ -71,3 +71,25 @@ Macmillan's advice for a first wig is to stay close to your own style. If your h
 Ask yourself how you'll feel on an ordinary tired Tuesday. If five minutes of detangling sounds fine, go as long as you like. If it sounds like one more thing, choose the length that asks least of you. You can always have a longer one as well.
 
 For how to deal with tangles when they come, see [fixing frizz, tangles and shine](/blogs/guides/fixing-frizz-tangles-and-shine-on-synthetic-wigs).
+
+## Questions people ask
+
+**Are short wigs easier to look after than long ones?**
+
+Yes. A short synthetic style needs a shake and your fingers. A long one needs detangling after every wear, because longer hair rubs against collars, scarves and chair backs.
+
+**Do long wigs wear out faster?**
+
+In synthetic, yes. The fibre frizzes from friction, and long hair has more to rub against, so the nape and the ends go first. Heat-friendly fibre tangles faster still. Human hair copes with length better.
+
+**What length is best for a first wig?**
+
+A bob or shoulder-length style is where most women land. There's enough hair to frame your face and not enough to tangle badly. Chin-length bobs that clear the collar last particularly well.
+
+**How do I stop a long wig tangling?**
+
+Detangle the nape after every wear with a wide-tooth comb, use a wig conditioning spray on the ends, and wear it up or over one shoulder when you're in a coat or scarf.
+
+**Which wig length is coolest to wear?**
+
+Short. More hair is heavier and warmer, and you notice it in summer and at the end of a long day.

@@ -89,3 +89,25 @@ If you find a brand whose caps fit you well, stick with it. Sizing and cap shape
 Buy from a retailer that states it's an approved stockist, and be wary of prices far below everyone else's. A genuine wig comes with the brand's label inside the cap and its care leaflet.
 
 For what to check before ordering, see [buying a wig online vs in a shop](/blogs/guides/buying-a-wig-online-vs-in-a-shop).
+
+## Questions people ask
+
+**What are the main wig brands in the UK?**
+
+Ellen Wille, Jon Renau, Raquel Welch and Gabor are the names you'll see at most UK retailers. René of Paris, Noriko, Amore and Gisela Mayer are also widely stocked.
+
+**Which wig brand is best?**
+
+Brand matters less than you'd think. Within any one brand, the gap between the basic and the best wig is bigger than the gap between brands. Choose the cap, fibre, style and size first, and use brand as a tie-breaker.
+
+**Is Ellen Wille a good brand?**
+
+Simply Wigs says it's especially popular with wearers who put comfort and a natural appearance first, and that its construction puts it towards the premium end. Bear in mind that most praise for wig brands comes from the shops that sell them.
+
+**Which wig brand is best for toppers?**
+
+Jon Renau is known for its toppers, as well as for a wide range and a detailed colour system.
+
+**How do I know a branded wig is genuine?**
+
+Buy from a retailer that states it's an approved stockist, and be wary of prices far below everyone else's. A genuine wig comes with the brand's label inside the cap and its care leaflet.

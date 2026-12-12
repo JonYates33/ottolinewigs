@@ -71,3 +71,25 @@ The same help applies to you as to anyone:
 
 - [NHS wigs](/blogs/guides/nhs-wigs-who-qualifies-and-how-to-get-one), through your hospital team
 - [VAT relief](/blogs/guides/vat-relief-on-wigs) on wigs bought privately, if your hair loss has a medical cause
+
+## Questions people ask
+
+**Where can I get a wig for Afro-textured hair in the UK?**
+
+Start with your hospital team and say plainly what texture you need. Cancer Hair Care gives free advice and has a guide to chemotherapy hair loss for Afro hair, on 0300 102 2525. Some hospitals, such as Guy's and St Thomas', offer wigs suited to Afro hair on referral.
+
+**Can I get an Afro-textured wig on the NHS?**
+
+NHS wigs come through your hospital team, and what's on offer varies. If the range doesn't include your texture, say so. See [NHS wigs](/blogs/guides/nhs-wigs-who-qualifies-and-how-to-get-one).
+
+**Can wearing a wig cause traction alopecia?**
+
+It can. The Wimpole Clinic notes that ill-fitting, heavy or glued wigs may raise the risk, though wigs can also protect fragile hair from daily damage. Keep braids underneath loose, avoid glue along the hairline and take the wig off at night.
+
+**What should I look for in a wig for Black hair?**
+
+Texture first, then density close to your own. On lace-front and monofilament wigs, ask what shades the lace comes in and whether it can be tinted to your skin tone.
+
+**Do I need a bigger wig cap if I braid my hair underneath?**
+
+You may. A lot of hair braided flat can need a larger cap, and if you've lost your hair you may need a smaller one than you're used to. Measure as you'll wear it.

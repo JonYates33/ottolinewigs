@@ -74,3 +74,25 @@ Price per month tells you more than the price on the ticket.
 Those are illustrations, not quotes. But they show why a dearer wig isn't always the more expensive choice, and why looking after a wig is worth real money. An extra two months from a £180 wig is £60 saved a year.
 
 If you wear a wig for a medical reason, remember the help available: [NHS wigs](/blogs/guides/nhs-wigs-who-qualifies-and-how-to-get-one) and [VAT relief](/blogs/guides/vat-relief-on-wigs) both bring the yearly cost down.
+
+## Questions people ask
+
+**How long does a synthetic wig last?**
+
+With daily wear, Macmillan says 4 to 8 months and Cancer Research UK says 6 to 9. Heat-friendly synthetic usually sits at the lower end.
+
+**How long does a human hair wig last?**
+
+Cancer Research UK says typically one to three years with daily wear.
+
+**How can I make my wig last longer?**
+
+Own two and take turns, comb the nape after every wear, wash it properly, keep it on a stand and away from heat, and take it off at home.
+
+**How do I know when to replace my wig?**
+
+When the ends stay frizzy and dry after washing, the nape is matted and won't comb out, the wig has lost its shape, or the cap has stretched and no longer feels secure.
+
+**Can I sleep in my wig?**
+
+It's best not to. Hours of pillow friction every night is one of the things that wears a wig out.

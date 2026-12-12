@@ -76,12 +76,34 @@ A wig goes through security like anything else you're wearing, and you wouldn't 
 
 Flying is dry, and wigs pick up static on planes. A light mist of conditioning spray when you land sorts it out.
 
-## Quick answers
-
-**Can I keep my wig on a polystyrene head?** Yes, though an open stand airs the cap better. A head is useful if you style the wig on it.
-
-**Can I hang it on a hook?** Not for long. It stretches the cap.
-
-**Can I keep it in the bathroom?** Best not. Steam and damp aren't good for it.
-
 For hot weather, swimming and exercise, see [wearing a wig in hot weather, at the gym and on holiday](/blogs/guides/wearing-a-wig-in-hot-weather-gym-and-holiday).
+
+## Questions people ask
+
+**How should I store a wig overnight?**
+
+On a stand, so it keeps its shape and air can reach the inside of the cap. Keep it away from direct sunlight, radiators and steam.
+
+**Can I keep my wig on a polystyrene head?**
+
+Yes, though an open stand airs the cap better. A head is useful if you style the wig on it.
+
+**Can I hang my wig on a hook?**
+
+Not for long. It stretches the cap.
+
+**Can I keep my wig in the bathroom?**
+
+Best not. Steam and damp aren't good for it.
+
+**How do I pack a wig in a suitcase?**
+
+Hand luggage is safer if you can manage it. A wig travel box, or the box it came in, keeps the shape best. For a short trip, turn the wig gently inside out, tuck the ends in, slip it into a bag and lay it on top of your clothes.
+
+**Do I have to take my wig off at airport security?**
+
+You wouldn't normally be asked to. If staff ever need a closer look and you'd prefer privacy, ask for a private room.
+
+**How do I store a wig I'm not wearing for a while?**
+
+Wash it, let it dry completely and detangle it. Put it in a hairnet and store it in its box or a breathable bag, somewhere cool, dry and dark. Never store a damp wig.

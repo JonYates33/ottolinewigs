@@ -68,3 +68,25 @@ Simply Wigs' travel guide warns against three things: leaving your wig in a hot 
 Wigs go through security like anything else you're wearing, and you wouldn't normally be asked to take one off. If you're ever asked for a closer check and would prefer privacy, you can ask for it to be done in a private room.
 
 For everyday storage, see [how to store and travel with a wig](/blogs/guides/how-to-store-and-travel-with-a-wig).
+
+## Questions people ask
+
+**How do I stay cool in a wig in summer?**
+
+Choose a lighter synthetic wig with an airy wefted cap, go shorter or wear it up, and wear a cotton or bamboo liner to soak up sweat. On the hottest days a turban or scarf in a breathable fabric is far cooler.
+
+**Can I swim in a wig?**
+
+You can, but chlorine, salt water and sun are hard on the fibre. Use an older wig you don't mind about, rinse it in clean water as soon as you can and then wash it properly. A swim cap or swimming turban is the easiest option.
+
+**Can I wear a wig to the gym?**
+
+For a gentle walk or yoga class, a short lightweight wig with a grip band is usually fine. For anything that gets you properly hot, most women switch to a headband, cap or sports turban, or keep an older wig for the gym.
+
+**Do I have to take my wig off at airport security?**
+
+You wouldn't normally be asked to. A wig goes through security like anything else you're wearing. If you're ever asked for a closer check, you can ask for it to be done in a private room.
+
+**How many wigs should I take on holiday?**
+
+Two is plenty for most trips. Joseph's Wigs suggests three: one for the day, one for evenings and an older one for the pool. Carry them in hand luggage if you can.

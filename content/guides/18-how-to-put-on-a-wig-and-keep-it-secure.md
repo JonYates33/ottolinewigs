@@ -67,3 +67,25 @@ Put it on a stand, not in a heap. It keeps its shape, and it's ready for tomorro
 ## If it still moves
 
 Check the size. A wig that slips however you secure it is usually too big. See [how to measure your head](/blogs/guides/how-to-measure-your-head-for-a-wig). For more on the bits and pieces that help, see [wig caps, grips and tapes](/blogs/guides/wig-caps-grips-and-tapes).
+
+## Questions people ask
+
+**How do I know if my wig is on properly?**
+
+The front should sit at your natural hairline, roughly four fingers' width above your eyebrows. The ear tabs should be level, just in front of your ears. Then bend forward and shake your head gently: if the wig stays put, it's right.
+
+**How do I stop my wig slipping?**
+
+Start with the adjusters at the nape, because most slipping is a wig that's a notch too loose. After that, a wig grip band or small strips of hypoallergenic wig tape at the temples and nape usually do it.
+
+**Do I need a wig cap under my wig?**
+
+Only if you have hair to hold flat. With little or no hair you can put the wig straight on, or wear a thin liner for comfort.
+
+**How do I keep a wig on with no hair?**
+
+Tighten the adjusters and add a grip band, which works well on a smooth scalp. Macmillan suggests hypoallergenic double-sided wig tape, and Cancer Research UK mentions adhesive pads. If you're having treatment, check with your doctor or nurse before using tape.
+
+**Why does my wig keep riding up at the back?**
+
+It's usually the wrong size or sitting in the wrong place. A wig that slips however you secure it is usually too big, so [measure your head](/blogs/guides/how-to-measure-your-head-for-a-wig) and check the size.

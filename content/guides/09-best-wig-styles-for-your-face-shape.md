@@ -63,3 +63,25 @@ One caution: cut hair doesn't grow back, and most retailers won't take a cut wig
 ## If you're trying something new
 
 Losing your hair can be a chance to try the cut you never dared to. If you fancy that, go for it. But for a first wig, many women find something close to their usual look easier to get used to, and save the experiment for the second.
+
+## Questions people ask
+
+**How do I work out my face shape?**
+
+Pull your hair back and look straight into a mirror. Notice where your face is widest, the shape of your jaw, and whether your face is longer than it is wide. Plenty of women fall between two shapes.
+
+**What wig style suits a round face?**
+
+Styles with a little height at the crown and the sides kept close. Layers that fall below the chin and a side parting lengthen the face. A blunt chin-length bob with a heavy fringe tends to widen it.
+
+**What wig style suits a long face?**
+
+Width at the sides and a fringe to shorten the face. Bobs, waves and curls work well. Very long, straight styles with no fringe make a long face look longer.
+
+**What wig style suits a square face?**
+
+Softness around the jaw: waves, wispy layers and side-swept fringes. Choose a length that ends above or below the jaw and not right on it.
+
+**Can a wig be cut to suit my face?**
+
+Yes. A hairdresser who works with wigs can take length off, thin it or cut in a fringe. Wear it for a few days first, because cut hair doesn't grow back and most retailers won't take a cut wig back.

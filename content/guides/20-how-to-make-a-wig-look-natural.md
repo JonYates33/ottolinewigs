@@ -71,3 +71,25 @@ Wear it for a few days first, to be sure of the colour and fit, because a cut wi
 ## Give it time
 
 The last thing is you. A wig looks most natural on someone who has stopped thinking about it. That comes with wearing it: round the house, then to the shops, then out with friends. By the second week most women find they've forgotten it's there.
+
+## Questions people ask
+
+**Why does my wig look fake?**
+
+The commonest reasons are that it's sitting too low, there's too much hair, it's too tidy, or the colour is one flat shade. Nearly all of them can be fixed, and most cost nothing.
+
+**How do I make a wig look less shiny?**
+
+New synthetic wigs can catch the light, and it tends to settle after a wash or two. Many wearers dust a very little translucent powder or dry shampoo over the top and brush it through. Go lightly.
+
+**How do I hide the hairline of a wig?**
+
+Wear a fringe, even a wispy one, which hides the front edge completely. If you have some hair of your own at the front, pull a little forward over the edge. Next time, choose a lace-front wig.
+
+**Where should a wig sit on my forehead?**
+
+At your natural hairline, roughly four fingers above your eyebrows. A wig pulled down towards the brows looks heavy and hat-like.
+
+**Is it worth having a wig cut?**
+
+Yes. A trim to suit your face, some thinning and a properly shaped fringe make more difference than anything else. Wear the wig for a few days first, because a cut wig usually can't be returned.

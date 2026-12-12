@@ -77,3 +77,25 @@ These aren't optional, and they don't cost much.
 **If you have little or no hair:** two cotton liners or a grip band, a stand, a wide-tooth comb, shampoo and conditioner. Add tape later if you find you want it.
 
 That's it. Wear the wig for a fortnight, and you'll know what else, if anything, would help.
+
+## Questions people ask
+
+**Do I need a wig cap?**
+
+If you have hair, yes, especially long hair, because it holds your hair flat. If you have none, you don't. On a bare scalp a nylon cap can be slippery and warm, and a cotton liner or grip band is the better choice.
+
+**What is a wig grip band?**
+
+A soft band, often velvet, that fastens round your hairline under the wig and stops it sliding. It's useful if your wig moves and you'd rather not use tape. Some women find the pressure gives them a headache.
+
+**Is wig tape safe for skin?**
+
+Use hypoallergenic tape made for wigs, as Macmillan suggests, and try it on a small patch of skin first. If you're having treatment, ask your doctor or nurse before using it.
+
+**Do I need wig glue?**
+
+Probably not. Glue is used mostly with lace-front wigs worn for days at a time. Most women take their wig off each night and don't need it, and it's the most likely of the adhesives to irritate skin.
+
+**What accessories do I need for my first wig?**
+
+A stand, a wide-tooth comb, and shampoo and conditioner made for your fibre. Add a wig cap if you have hair, or two cotton liners or a grip band if you have little or none.

@@ -68,3 +68,25 @@ A few women find synthetic wigs themselves irritate their skin. If that's you, t
 Some days nothing feels right, and that's normal. Soft hats, cotton or bamboo turbans and scarves are there for those days. Cancer Research UK has advice on them alongside its wig information.
 
 You don't have to wear a wig every day for it to be worth having.
+
+## Questions people ask
+
+**Why does my wig itch?**
+
+Usually something specific: rough wefts, seams or knots inside the cap, heat and sweat, a cap that's too tight, a reaction to tape or glue, or a wig that needs washing.
+
+**What is the best wig cap for a sensitive scalp?**
+
+Most women find a fully hand-tied cap the gentlest on bare skin, because it has no wefts. A double monofilament top adds a smooth layer between the knots and your scalp. If heat bothers you more than rubbing, an airy wefted cap can be the better choice.
+
+**Should I wear a liner under my wig?**
+
+It can help. Macmillan suggests a thin cotton liner if the lining irritates your scalp. Wash it every day, and expect the wig to sit a little differently, so you may need to try a couple.
+
+**Can you be allergic to a synthetic wig?**
+
+A few women find synthetic wigs irritate their skin. Tell your hospital team. Macmillan says the NHS can prescribe a human hair wig if you're allergic to synthetic ones or have a skin condition they might make worse.
+
+**Can I wear a wig on a sore scalp during chemotherapy?**
+
+If your scalp is broken, blistered or has a rash, speak to your nurse, GP or dermatologist first. Otherwise choose a soft cap, add a liner, give your scalp a rest in the evenings, and check with your team before using tape.

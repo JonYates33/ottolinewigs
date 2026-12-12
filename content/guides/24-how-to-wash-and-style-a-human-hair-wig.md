@@ -83,3 +83,25 @@ Macmillan notes that some human hair wigs need professional cleaning and styling
 - Go easy on heat. Every pass of the straighteners shortens its life a little.
 
 With care, Cancer Research UK says a human hair wig typically lasts one to three years. See [how long do wigs last?](/blogs/guides/how-long-do-wigs-last)
+
+## Questions people ask
+
+**How often should I wash a human hair wig?**
+
+Jon Renau recommends every six to eight wears. Washing less often to make the wig last is a common mistake, because built-up oil and product break down the hair and the cap.
+
+**Can I use normal shampoo on a human hair wig?**
+
+No. Jon Renau and Ellen Wille both say ordinary salon or supermarket products aren't suitable. Use shampoo and conditioner made for human hair wigs.
+
+**Can I use straighteners or a hairdryer on a human hair wig?**
+
+Yes, with a heat protectant every time and the temperature kept down. Jon Renau's limit is 350°F, about 175°C, which is lower than many straighteners go.
+
+**Can I dye a human hair wig?**
+
+Jon Renau doesn't recommend colouring or chemically altering its wigs, because the hair has already been processed. If you really want a change, talk to a hairdresser who works with wigs, and expect that it may affect any guarantee.
+
+**How long does a human hair wig last?**
+
+With care, Cancer Research UK says typically one to three years. Storing it on a stand, detangling after every wear and going easy on heat all help.

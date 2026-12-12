@@ -66,3 +66,25 @@ There isn't one answer, but there's a pattern:
 And the simple test: what did your own hair do? If you coloured it and had regrowth, rooted will look like you. If you never coloured it, a blend will.
 
 Macmillan's advice to stay near your own colour, or slightly lighter, still applies whichever effect you pick. For reading the codes themselves, see [how to choose a wig colour](/blogs/guides/how-to-choose-a-wig-colour).
+
+## Questions people ask
+
+**What does rooted mean on a wig?**
+
+The hair is darker at the root and lighter along the length, the way coloured hair looks a few weeks after the salon. Jon Renau marks it with an S, Raquel Welch and Gabor with SS, and Ellen Wille uses the word Rooted.
+
+**Which wig colour type looks most natural?**
+
+A blend is the safest place to start, because two or more shades woven together have the depth of real hair. For blondes, rooted or blended shades work best. For grey, choose a mix of several greys and never one flat silver.
+
+**What is the difference between highlighted and blended?**
+
+A blend weaves two or more shades evenly, so it reads as one colour from a distance. A highlighted shade has lighter strands running through a base colour, like foils from the salon, and looks brighter and more "done".
+
+**Should I choose a rooted wig?**
+
+If you coloured your hair and had regrowth, a rooted shade will look like you. If you never coloured it, a blend will. If you're very fair with pale brows, look for a soft root only a shade or two darker than the lengths.
+
+**What does Mix mean in Ellen Wille colours?**
+
+It means several tones are blended through the wig. Jon Renau marks the same idea with a B.
