@@ -214,17 +214,67 @@ def hub_main():
 
 
 def home_main():
-    start = [g for g in GUIDES if g["category"] == "starting-out"][:3]
-    help_ = [g for g in GUIDES if g["category"] == "hair-loss"][:4]
+    live = {g["handle"]: g for g in GUIDES}
+    pages = {p["handle"]: p for p in PAGES}
+
+    def G(handle, text):  # link to a guide only if it is live yet
+        return f'<a href="{guide_url(live[handle])}">{text}</a>' if handle in live else text
+
+    def Pg(handle, text):
+        return f'<a href="{page_url(pages[handle])}">{text}</a>' if handle in pages else text
+
+    starts = [
+        ("chemo", "I'm about to have chemotherapy", "When to choose a wig, what to look for and the help you can get."),
+        ("alopecia", "I have alopecia or long-term hair loss", "Soft caps, staying secure and wearing a wig every day."),
+        ("thinning", "My hair is thinning", "Whether you need a wig or a topper, and which caps look most natural."),
+        ("relative", "I'm buying for a relative", "How to measure, match the colour and choose for someone else."),
+    ]
+    start_cards = "".join(f'<a class="card start" href="#{i}"><span class="card-title">{esc(t)}</span><span class="card-desc">{esc(d)}</span></a>' for i, t, d in starts)
+    if "wig-finder-quiz" in pages:
+        start_cards += (f'<a class="card start" href="{page_url(pages["wig-finder-quiz"])}"><span class="card-title">I\'m not sure yet</span>'
+                        '<span class="card-desc">Answer six questions and we\'ll point you to the right guides.</span></a>')
+    steps = {
+        "chemo": ("If you're about to have chemotherapy", [
+            G("wigs-during-chemotherapy", "Read when to choose your wig") + ". If you can, it helps to do it before your hair goes.",
+            G("nhs-wigs-who-qualifies-and-how-to-get-one", "Ask your hospital team about an NHS wig") + ". It may be free.",
+            G("best-wigs-for-chemotherapy-hair-loss", "See six soft, light wigs") + " if you're buying your own."]),
+        "alopecia": ("If you have alopecia or long-term hair loss", [
+            G("wigs-for-alopecia", "Read our guide to wigs for alopecia") + ", including how to ask the NHS.",
+            G("vat-relief-on-wigs", "Check whether you can buy without VAT") + ". You have to claim when you buy.",
+            G("best-wigs-for-alopecia", "See six wigs chosen for comfort and all-day wear") + "."]),
+        "thinning": ("If your hair is thinning", [
+            G("best-hair-toppers-for-thinning-on-top", "See whether a topper would do") + ". It covers the top and clips into your own hair.",
+            G("wig-cap-constructions-explained", "Learn the four cap types") + ", so you know what looks natural at the parting.",
+            G("best-wigs-for-older-women", "See our picks for a first full wig") + "."]),
+        "relative": ("If you're buying for a relative", [
+            G("buying-a-wig-for-an-elderly-parent-or-relative", "Read our guide to buying for someone else") + ".",
+            G("how-to-measure-your-head-for-a-wig", "Measure her head") + ". It takes two minutes and avoids most returns.",
+            Pg("first-wig-checklist", "Print the first wig checklist") + " and tick it off together."]),
+    }
+    steps_html = "".join(f'<div class="steps" id="{i}"><h3>{esc(t)}</h3><ol>{"".join(f"<li>{x}</li>" for x in items)}</ol></div>' for i, (t, items) in steps.items())
+    cost = [live[h] for h in ("nhs-wigs-who-qualifies-and-how-to-get-one", "vat-relief-on-wigs", "how-much-do-wigs-cost-in-the-uk") if h in live]
+    cost_cards = "".join(card(g) for g in cost) + (tool_card(pages["vat-relief-calculator"]) if "vat-relief-calculator" in pages else "")
+    buying = [g for g in GUIDES if g["category"] == "buying-guides"]
+    brands = [g for g in GUIDES if g["category"] == "brands"]
+    brands_html = f'<section><h2>Brand guides</h2><div class="cards">{"".join(card(g) for g in brands)}</div></section>' if brands else ""
     return f"""<section class="hero">
   <h1>{esc(SITE['tagline'])}</h1>
-  <p class="lede">Buying a wig for the first time is confusing. We explain the choices in plain English, tell you what things really cost in the UK, and show you where help with the cost is available.</p>
-  <p><a class="button" href="{guide_url(GUIDES[0])}">Start with the beginner's guide</a></p>
+  <p class="lede">Buying a wig is confusing, whether it's your first or your fifteenth. We explain the choices in plain English, tell you what things cost in the UK, and show you where help with the cost is available.</p>
 </section>
-<section><h2>Start here</h2><div class="cards">{"".join(card(g) for g in start)}</div></section>
-<section><h2>Help with medical hair loss</h2><div class="cards">{"".join(card(g) for g in help_)}</div></section>
+<section><h2>What brings you here?</h2><div class="cards starts">{start_cards}</div></section>
+<ul class="trust">
+  <li>Written by Jon, who spent years buying wigs for his grandma. {Pg("about", "Our story")}.</li>
+  <li>Facts checked against the NHS, HMRC and the cancer and alopecia charities. Sources are listed on every guide.</li>
+  <li>Our picks aren't paid for. {Pg("affiliate-disclosure", "How the site earns money")}.</li>
+  <li>{len(GUIDES)} guides, written for the UK.</li>
+</ul>
+<section><h2>Your first three steps</h2>{steps_html}</section>
+<section><h2>Help with the cost</h2><div class="cards">{cost_cards}</div></section>
+<section><h2>Buying guides</h2><p class="small">Our picks, with UK prices and who each wig won't suit.</p><div class="cards">{"".join(card(g) for g in buying[:6])}</div>
+<p class="more"><a href="/blogs/{BLOG}">See all {len(buying)} buying guides</a></p></section>
+{brands_html}
 <section><h2>Tools</h2><div class="cards">{"".join(tool_card(p) for p in PAGES if p.get("group") == "tools")}</div></section>
-<p class="more"><a href="/blogs/{BLOG}">See all guides</a></p>"""
+<p class="more"><a href="/blogs/{BLOG}">See all {len(GUIDES)} guides</a></p>"""
 
 
 def page_main(p):
