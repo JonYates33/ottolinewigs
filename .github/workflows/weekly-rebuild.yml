@@ -1,9 +1,9 @@
 name: Weekly rebuild
 # Scheduled guides only appear when the site rebuilds. This nudges Cloudflare
-# to rebuild every Monday morning by committing a small timestamp file.
+# to rebuild every Monday and Thursday morning by committing a small timestamp file.
 on:
   schedule:
-    - cron: "0 6 * * 1"   # Mondays 06:00 UTC
+    - cron: "0 6 * * 1,4"   # Mondays and Thursdays 06:00 UTC
   workflow_dispatch:
 permissions:
   contents: write
