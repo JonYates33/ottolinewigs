@@ -3,7 +3,7 @@ title: "How to Wash a Synthetic Wig"
 handle: how-to-wash-a-synthetic-wig
 category: care
 order: 23
-updated: 2026-11-14
+updated: 2026-12-12
 publish: 2026-12-07
 description: How often to wash a synthetic wig, the step-by-step method the brands recommend, and the mistakes that ruin one.
 sources:
@@ -83,3 +83,29 @@ Wash them the same way. The only difference is that once dry, you can style them
 - A light mist of wig conditioning spray on the ends keeps longer styles soft.
 
 Got frizz that washing hasn't fixed? See [fixing frizz, tangles and shine](/blogs/guides/fixing-frizz-tangles-and-shine-on-synthetic-wigs). For human hair, the method is different: see [how to wash and style a human hair wig](/blogs/guides/how-to-wash-and-style-a-human-hair-wig).
+
+## Questions people ask
+
+**How often should I wash a synthetic wig?**
+
+It depends how much you wear it. Ellen Wille says about once or twice a week with average daily wear, and Jon Renau says every 6 to 8 wears. Wash it when it looks dull, feels stiff or smells of anything.
+
+**Can I use normal shampoo on a synthetic wig?**
+
+No. Use shampoo made for synthetic wigs. Ellen Wille is firm that ordinary hair products aren't suitable for synthetic hair.
+
+**Can I dry a synthetic wig with a hairdryer?**
+
+No. Heat can frizz the fibre or relax the style for good. Blot the wig with a towel, put it on a stand and leave it to dry in the air, away from radiators and sunshine.
+
+**How long does a synthetic wig take to dry?**
+
+Several hours on a stand, so overnight is easiest. Once it's fully dry, give it a shake and the style comes back.
+
+**Can I brush a synthetic wig when it's wet?**
+
+The brands differ. Ellen Wille says not to comb or brush while it's wet or damp, and Jon Renau says you can detangle gently with a wide-tooth comb after towelling. If your wig is neither brand, wait until it's dry.
+
+**Should I use hot or cold water to wash a wig?**
+
+Cool or lukewarm, never hot. Hot water can relax the style for good.

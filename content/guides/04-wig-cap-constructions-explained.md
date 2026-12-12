@@ -4,7 +4,7 @@ handle: wig-cap-constructions-explained
 buy: best-wigs-for-older-women
 category: starting-out
 order: 4
-updated: 2026-11-14
+updated: 2026-12-12
 description: What the inside of a wig is made of, what each type of cap does for comfort and realism, and which one to choose.
 sources:
   - Jon Renau, cap design descriptions | https://jonrenau.com/diane
@@ -82,3 +82,25 @@ A small thing that helps whatever the cap: Macmillan suggests a thin cotton line
 ## Reading a product description
 
 Brands list cap features in a row, something like "lace front, monofilament top, hand-tied, velvet ear tabs, adjustable tabs". Once you know the four terms above, the rest is detail: ear tabs help you centre the wig, and adjustable tabs let you tighten it at the nape.
+
+## Questions people ask
+
+**Which wig cap is most comfortable if I have no hair?**
+
+A fully hand-tied cap is the softest and lightest against the skin. Double monofilament is also worth a look, because a second soft layer keeps the knots off your scalp.
+
+**Which wig cap looks the most natural?**
+
+A lace front with a monofilament top. The lace gives a soft hairline and the monofilament makes the parting look like hair growing from skin. A fully hand-tied cap adds natural movement on top of that.
+
+**What is the coolest wig cap to wear?**
+
+A wefted cap, also called an open or basic cap. The hair is sewn in rows with gaps between them, and the gaps let air through.
+
+**What is the difference between monofilament and lace front?**
+
+They do different jobs. Monofilament is fine mesh on top of the cap that gives a natural-looking parting. A lace front is a strip of fine lace at the front that gives a natural-looking hairline. Many wigs have both.
+
+**Do I need a lace front wig?**
+
+Only if you want to wear your hair off your face. Without one, the front edge of a wig is a solid band, and a fringe will cover it.

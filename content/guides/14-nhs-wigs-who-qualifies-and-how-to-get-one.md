@@ -3,7 +3,7 @@ title: "NHS Wigs: Who Qualifies, What They Cost and How to Get One"
 handle: nhs-wigs-who-qualifies-and-how-to-get-one
 category: hair-loss
 order: 14
-updated: 2026-11-14
+updated: 2026-12-12
 disclaimer: costs
 description: How NHS wigs work in England, Scotland, Wales and Northern Ireland, the current charges, who gets one free and how to claim a refund.
 sources:
@@ -110,3 +110,29 @@ You'll then be given a prescription, an appointment with a fitter, or a voucher 
 ## If you're turned down
 
 Ask why, and ask to see the local policy. Charities can help you make your case: Alopecia UK for alopecia, and Macmillan or your hospital's cancer information centre for cancer treatment.
+
+## Questions people ask
+
+**Can I get a free wig on the NHS?**
+
+In Scotland, Wales and Northern Ireland, yes, though in Wales it's within a set budget. In England you pay a set charge unless you qualify for a free one, for example if you're under 16, a hospital inpatient, or getting Pension Credit Guarantee Credit.
+
+**How much is an NHS wig in England?**
+
+From April 2026, a stock synthetic wig is £80.15, a partial human hair wig £212.35 and a full bespoke human hair wig £310.55.
+
+**How do I get a wig on the NHS?**
+
+Through a hospital service, not an ordinary GP prescription. Ask your specialist nurse or consultant if you're having cancer treatment, or your dermatologist if you have alopecia. If you only see your GP, ask to be referred.
+
+**Can I get an NHS wig for alopecia?**
+
+Yes, through a dermatologist. What's on offer differs from one area to the next, which Alopecia UK has campaigned on for years. Ask how many wigs you can have a year and when you can next apply.
+
+**Are NHS wigs human hair?**
+
+Mostly not. Macmillan says human hair wigs aren't usually prescribed unless you're allergic to synthetic wigs or have a skin condition they might make worse.
+
+**Can I claim back what I paid for an NHS wig?**
+
+Yes, if you were entitled to it free. Ask the hospital for a receipt showing you paid an NHS charge and fill in form HC5(W). Cancer Research UK says to send it within three months of getting the wig.

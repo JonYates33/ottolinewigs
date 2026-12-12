@@ -4,7 +4,7 @@ handle: how-much-do-wigs-cost-in-the-uk
 buy: best-wigs-under-100
 category: starting-out
 order: 5
-updated: 2026-11-14
+updated: 2026-12-12
 disclaimer: costs
 description: What women actually pay for a wig in the UK, what pushes the price up, the costs people forget, and six ways to pay less.
 sources:
@@ -71,3 +71,29 @@ One thing price doesn't reliably buy is realism. Cancer Research UK says plainly
 ## What should a first wig cost?
 
 There's no right figure. But if you're buying a first synthetic wig privately, you don't need to go to the top of the range to get something comfortable that looks like you. Start in the middle, see what you like and don't like about it, and let that guide the next one.
+
+## Questions people ask
+
+**How much does a decent wig cost in the UK?**
+
+Macmillan puts synthetic wigs at around £50 to several hundred pounds, and human hair wigs at a few hundred to a few thousand. For a first synthetic wig you don't need the top of the range to get something comfortable.
+
+**How much is a wig on the NHS?**
+
+In England, from April 2026, a stock synthetic wig is £80.15, a partial human hair wig £212.35 and a full bespoke human hair wig £310.55. Some people in England get one free. NHS wigs are free in Scotland, Wales and Northern Ireland. See [NHS wigs](/blogs/guides/nhs-wigs-who-qualifies-and-how-to-get-one).
+
+**Why are some wigs so expensive?**
+
+Four things push the price up: human hair instead of synthetic, how much of the cap is tied by hand, the length, and the brand. Paying more doesn't reliably buy a more natural look.
+
+**Do I have to pay VAT on a wig?**
+
+Not if your hair loss comes from a medical condition or cancer treatment and you qualify for VAT relief. On a £240 wig that's £40 off. You have to claim when you buy, not afterwards. See [VAT relief on wigs](/blogs/guides/vat-relief-on-wigs).
+
+**How often will I need to replace a wig?**
+
+A synthetic wig worn every day lasts months and not years, so two a year is a sensible thing to budget for.
+
+**Can I get help paying for a wig?**
+
+Possibly. Ask your hospital about an NHS wig or a voucher. Macmillan gives one-off grants that can cover things like wigs. The Little Princess Trust provides free human hair wigs for children and young people up to 24. Wig banks pass on wigs that are no longer needed.

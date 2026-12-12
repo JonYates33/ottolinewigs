@@ -4,7 +4,7 @@ handle: buying-a-wig-online-vs-in-a-shop
 buy: best-wigs-for-beginners
 category: starting-out
 order: 6
-updated: 2026-11-14
+updated: 2026-12-12
 description: The honest pros and cons of each, what a fitting is like, and the checks to make before you order a wig online.
 sources:
   - Macmillan Cancer Support, Wigs for cancer treatment | https://www.macmillan.org.uk/cancer-information-and-support/impacts-of-cancer/hair-loss/wigs-for-cancer-treatment
@@ -73,3 +73,25 @@ Plenty of women mix the two:
 If you can get to a fitting and you'd find it reassuring, go. Nothing matches seeing it on your own head.
 
 If you can't, or you'd rather not, online is perfectly sound. Choose a retailer with a fair returns policy, sort out the colour before you commit, and plan on a trim.
+
+## Questions people ask
+
+**Is it safe to buy a wig online?**
+
+Yes, if you choose the retailer with care. The well-known brands are sold through approved stockists, and prices far below everyone else's are a warning sign. Read the returns policy and check you can reach a person before you order.
+
+**Can you return a wig you bought online?**
+
+It depends on the retailer, so read the policy before you order. Returns on wigs are stricter than on clothes, for hygiene reasons. Most retailers insist the wig is unworn, unwashed and still has its tags and hairnet.
+
+**How do I choose a wig colour online?**
+
+Don't rely on the screen. Some retailers lend colour rings or sell swatches, so you can see the shade in daylight next to your face. For a first wig that's well worth doing.
+
+**What happens at a wig fitting?**
+
+You'll usually talk through why you want a wig and what your own hair is like, then try several. Macmillan says most fitters have a private room and that there's no pressure to decide on the day. Take photos of your hair as you like it, and a friend if you can.
+
+**Is it cheaper to buy a wig online or in a shop?**
+
+Online is usually cheaper for the same wig, and there's more choice. A shop gives you a fitting and often a trim. Many women try on in person, then reorder the same style online.

@@ -4,7 +4,7 @@ handle: how-to-measure-your-head-for-a-wig
 buy: best-wigs-for-beginners
 category: starting-out
 order: 2
-updated: 2026-11-14
+updated: 2026-12-12
 description: Three quick measurements, a size chart, and what to do if you're between sizes or about to lose your hair.
 sources:
   - Macmillan Cancer Support, Wigs for cancer treatment | https://www.macmillan.org.uk/cancer-information-and-support/impacts-of-cancer/hair-loss/wigs-for-cancer-treatment
@@ -68,3 +68,25 @@ Both Macmillan and Cancer Research UK say the same thing: you may need a smaller
 - You get a headache after an hour or two: too tight.
 
 Macmillan's test is a good one. Bend over and give your head a gentle shake. If the wig stays where it is, you're fine.
+
+## Questions people ask
+
+**What is the average wig size?**
+
+An average cap fits a head of about 55 to 57 cm (21.5 to 22.5 inches) around. Most wigs are made in average only, because that's what most women are. Brands cut slightly differently, so check the brand's own chart before you buy.
+
+**How do I measure my head without a tape measure?**
+
+Use a piece of string. Take it round your head from the front hairline, behind each ear and round the nape, mark where it meets, then hold it against a ruler.
+
+**What if I'm between wig sizes?**
+
+Nearly every wig has adjusters at the nape that take the cap in or let it out by a centimetre or two. If you're just under average, tighten an average. If you're just over, try an average let fully out before going to a large, because a cap that's too big will slip.
+
+**Should I measure before or after I lose my hair?**
+
+Measure now, with your hair as flat as you can get it, and choose a cap with room to tighten. Macmillan and Cancer Research UK both say you may need a smaller fit once your hair has gone.
+
+**How do I know if my wig is the wrong size?**
+
+If it creeps back and shows your hairline, it's too small or sitting too far back. If it lifts when you bend forward, it's too big. A headache after an hour or two means it's too tight. Macmillan's test is to bend over and gently shake your head: the wig should stay where it is.

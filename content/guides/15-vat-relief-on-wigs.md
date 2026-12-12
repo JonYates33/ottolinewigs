@@ -3,7 +3,7 @@ title: "VAT Relief on Wigs: Who Qualifies and How to Claim"
 handle: vat-relief-on-wigs
 category: hair-loss
 order: 15
-updated: 2026-11-14
+updated: 2026-12-12
 disclaimer: tax
 description: If your hair loss is caused by a medical condition or treatment, you may not have to pay VAT on a wig. Here's who qualifies and how to claim.
 sources:
@@ -96,3 +96,29 @@ They're different things, and you can use both. An NHS wig comes through your ho
 ## If you need to check
 
 HMRC has a helpline for VAT reliefs for disabled people: 0300 123 1073. They can explain the rules, though they can't decide for you whether you're eligible.
+
+## Questions people ask
+
+**Who can buy a wig without VAT?**
+
+People HMRC calls chronically sick or disabled, buying a wig for their own use. Macmillan and Cancer Research UK both say you shouldn't have to pay VAT on a wig bought because of hair loss from cancer treatment. A wig bought for fashion doesn't qualify.
+
+**How much do you save with VAT relief on a wig?**
+
+One sixth of the price you see. On a £240 wig that's £40. Some retailers call it "20% off", but it's nearer 17% off the ticket price.
+
+**Can I claim the VAT back after I've bought a wig?**
+
+No. Cancer Research UK says you must fill in the form at the time you buy, because you can't claim the VAT back later. If you've only just bought, ask the retailer straight away, but don't count on it.
+
+**Do I need to be registered disabled to get VAT relief?**
+
+No. It has nothing to do with benefits and it isn't means-tested. You make the declaration yourself when you buy, and the retailer keeps it with its records.
+
+**Does alopecia qualify for VAT relief on wigs?**
+
+Wig retailers commonly accept alopecia and other long-term medical causes of hair loss. In the end it's your declaration, so if you're unsure, read HMRC's guidance or ring its helpline on 0300 123 1073 before you sign.
+
+**Can I buy a VAT-free wig for someone else?**
+
+A parent, spouse or guardian can buy on behalf of someone who qualifies. The wig has to be for that person's own use.

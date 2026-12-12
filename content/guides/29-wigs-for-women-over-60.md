@@ -4,7 +4,7 @@ handle: wigs-for-women-over-60
 buy: best-wigs-for-older-women
 category: finding-yours
 order: 29
-updated: 2026-11-14
+updated: 2026-12-12
 description: What to look for in a wig later in life, from lighter caps and softer colours to easy styles, and the help with cost that may apply.
 sources:
   - GOV.UK, VAT relief on certain goods if you have a disability | https://www.gov.uk/guidance/vat-relief-on-certain-goods-if-you-have-a-disability
@@ -73,3 +73,25 @@ Both sit where a wig's ear tabs sit. Put the wig on first, then your glasses, an
 ## If thinning is new or sudden
 
 Mention it to your GP. Hair does thin with age, but sudden or patchy loss can have a cause that's worth checking.
+
+## Questions people ask
+
+**What is the best wig style for a woman over 60?**
+
+There are no rules about age and length. Short to chin-length styles are the lightest, the coolest and the least work. Soft layers round the face and a fringe tend to flatter.
+
+**What colour wig suits older women?**
+
+Softer, not darker. The colour you wore at 40 can look hard against your skin now, so choose your own shade or slightly lighter, in a blend of tones. A good grey blend can look very natural.
+
+**Which wig cap is most comfortable for older women?**
+
+A light cap with a soft inside. Hand-tied caps and monofilament tops are gentler on thinner skin than basic wefts. If your hands are stiff, Velcro adjusters are easier than hooks.
+
+**Can I wear a wig with glasses or hearing aids?**
+
+Yes. Put the wig on first, then your glasses, and try the arms over and under the hair at the sides. With hearing aids, check the wig doesn't press on them or rub the microphone.
+
+**Can pensioners get a free wig or VAT relief?**
+
+Age on its own doesn't qualify for either. If your hair loss has a medical cause, you may be able to buy without VAT, and an NHS wig comes through a hospital consultant. In England it's free if you get Pension Credit Guarantee Credit.

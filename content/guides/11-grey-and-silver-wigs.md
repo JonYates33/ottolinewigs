@@ -4,7 +4,7 @@ handle: grey-and-silver-wigs
 buy: best-grey-and-silver-wigs
 category: colour-and-style
 order: 11
-updated: 2026-11-14
+updated: 2026-12-12
 description: How to match your own grey, why a blend beats a single silver, and how the main brands name their grey shades.
 sources:
   - Simply Wigs, Jon Renau colours explained | https://www.simplywigs.co.uk/blog/jon-renau-colours-explained/
@@ -61,3 +61,25 @@ Some women use a wig to stop colouring and skip the awkward growing-out months. 
 ## Check it in daylight
 
 Grey shifts more than any other colour between a screen and real life, and between indoor light and a window. If the retailer lends colour rings or sells swatches, use them. See [how to choose a wig colour](/blogs/guides/how-to-choose-a-wig-colour) for how.
+
+## Questions people ask
+
+**How do I match a wig to my own grey hair?**
+
+Look at your hair in daylight and ask three things: how much is grey, what colour it's mixed with, and whether it's warm or cool. Then read the product description, which usually spells out the mix, something like "light brown with 75% grey".
+
+**Do grey wigs look natural?**
+
+A blend does. Nobody's grey is one colour, so a wig in a single flat silver can look like a costume, while one that copies your mix of white and base colour looks like your hair.
+
+**What is a salt and pepper wig?**
+
+It's your base colour with grey blended through it. It suits women with a little grey or about half. Ellen Wille's Salt Pepper Mix is one example of the name in use.
+
+**Which Jon Renau colours are grey?**
+
+The numbers 34 to 60, plus 92. Roughly, the higher the number, the lighter and whiter the shade. Blends list more than one number.
+
+**Can I use a wig to go grey?**
+
+Yes. Some women use a wig to stop colouring and skip the growing-out months. Choose the grey you expect to end up with, based on your roots, and let your own hair catch up underneath.

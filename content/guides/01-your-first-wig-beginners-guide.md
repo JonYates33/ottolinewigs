@@ -4,7 +4,7 @@ handle: your-first-wig-beginners-guide
 buy: best-wigs-for-beginners
 category: starting-out
 order: 1
-updated: 2026-11-14
+updated: 2026-12-12
 description: The five decisions that matter when you buy your first wig, in the order to make them, with what it's likely to cost in the UK.
 sources:
   - Macmillan Cancer Support, Wigs for cancer treatment | https://www.macmillan.org.uk/cancer-information-and-support/impacts-of-cancer/hair-loss/wigs-for-cancer-treatment
@@ -67,3 +67,25 @@ You can buy in a shop with a fitter, or online. Both work. [Online vs in a shop]
 Almost everyone finds a wig strange at first. It feels bigger than it looks. Wear it around the house, then with someone you trust, then out. Macmillan suggests taking a friend when you choose, too. An honest second opinion is worth having.
 
 And if the first one isn't right, that's normal. Most women learn more from their first wig than from any guide, this one included.
+
+## Questions people ask
+
+**What type of wig is best for a beginner?**
+
+Most first wigs are synthetic. The style is set into the fibre, so you wash it, let it dry overnight and it's ready to wear. Human hair can be styled like your own, but it costs far more and needs styling every time.
+
+**How much should I spend on my first wig?**
+
+Macmillan puts synthetic wigs at around £50 to several hundred pounds. You don't need the top of the range, and Cancer Research UK notes that some cheaper wigs look very realistic. Before paying full price, check whether you can get an [NHS wig](/blogs/guides/nhs-wigs-who-qualifies-and-how-to-get-one) or [VAT relief](/blogs/guides/vat-relief-on-wigs).
+
+**What colour should my first wig be?**
+
+Stay close to your own. Macmillan's advice is your own colour or a shade lighter. Many women find a rooted shade, slightly darker at the roots, looks more natural than one flat colour.
+
+**How long does it take to get used to wearing a wig?**
+
+Almost everyone finds a wig strange at first, and it tends to feel bigger than it looks. Give it a week or so. Wear it around the house, then with someone you trust, then out.
+
+**Can a wig be cut or thinned to suit me?**
+
+Yes. A hairdresser who is used to wigs can thin and trim it. Macmillan suggests matching the volume of your own hair or going slightly less, since too much hair is what gives a wig away.

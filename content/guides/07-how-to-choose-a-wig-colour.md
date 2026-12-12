@@ -3,7 +3,7 @@ title: "How to Choose a Wig Colour and Read Colour Codes"
 handle: how-to-choose-a-wig-colour
 category: colour-and-style
 order: 7
-updated: 2026-11-14
+updated: 2026-12-12
 publish: 2026-12-07
 description: How to pick a wig shade you'll be happy with from a screen, and what the numbers and letters in colour codes actually mean.
 sources:
@@ -81,3 +81,25 @@ Both use **SS** for a shaded, darker root. RL12/22SS, for instance, is a rooted 
 - Buy from a retailer whose returns policy lets you send back an unworn wig, and check the colour in daylight before you take off the tags.
 
 For what rooted, highlighted and blended shades look like on, see [rooted, highlighted and blended shades explained](/blogs/guides/rooted-highlighted-and-blended-shades-explained).
+
+## Questions people ask
+
+**What colour wig should I get?**
+
+For a first wig, stay close to your own colour. Macmillan suggests matching it or going a shade lighter.
+
+**Should I go lighter or darker with a wig?**
+
+Lighter. If you're stuck between two shades, the lighter one is usually the kinder choice, and a blend or rooted shade looks more like real hair than a single flat tone.
+
+**What do the numbers in wig colour codes mean?**
+
+They name the colour family. In Jon Renau's system, 1 to 2 are blacks, 4 to 12 browns, 14 to 26 blondes and 34 to 60 greys. Letters describe how the colours are combined. Our [colour code decoder](/pages/colour-code-decoder) reads a code for you.
+
+**What does rooted mean on a wig?**
+
+The colour is slightly darker at the root, like hair that has grown. Ellen Wille uses the word Rooted, Jon Renau adds an S for shaded, and Raquel Welch and Gabor use SS.
+
+**Why does a wig look different from the photo?**
+
+Two reasons. Screens show the same shade differently, and it changes again in daylight. And brands adjust the blend for each cut, so one colour name can look lighter or more streaked on a different style. Look at the colour on the wig you're buying.

@@ -3,7 +3,7 @@ title: "Synthetic vs Human Hair vs Heat-Friendly Wigs: Which Is Right for You?"
 handle: synthetic-vs-human-hair-vs-heat-friendly-wigs
 category: starting-out
 order: 3
-updated: 2026-11-14
+updated: 2026-12-12
 description: What each fibre is like to live with, how long it lasts and what it costs, so you can pick the one that suits your routine.
 sources:
   - Macmillan Cancer Support, Wigs for cancer treatment | https://www.macmillan.org.uk/cancer-information-and-support/impacts-of-cancer/hair-loss/wigs-for-cancer-treatment
@@ -67,3 +67,25 @@ Some wigs mix human and synthetic hair. They can be a good middle ground, but Ma
 - **Sensitive skin?** Tell your hospital team. Macmillan says the NHS can prescribe human hair if you're allergic to synthetic wigs or have a skin condition they'd make worse.
 
 Whatever you choose, use shampoo made for that fibre. Ellen Wille, like most brands, says ordinary hair products aren't suitable for synthetic hair.
+
+## Questions people ask
+
+**How long does a synthetic wig last?**
+
+With daily wear, months and not years. Macmillan says usually 4 to 8 months and Cancer Research UK says 6 to 9. Cancer Research UK puts a human hair wig at one to three years.
+
+**Can you use a hairdryer or straighteners on a synthetic wig?**
+
+Not on an ordinary synthetic wig. Heat can frizz or melt the fibre, and Macmillan warns that even the blast from an open oven door can do it. Heat-friendly synthetic can be styled, but only on the low temperature the brand gives.
+
+**Do synthetic wigs look less natural than human hair?**
+
+Not necessarily. Cancer Research UK says paying more doesn't guarantee a more natural look, and that some cheaper wigs look very realistic. The cap and the colour blend do a lot of the work.
+
+**Is a human hair wig worth the money?**
+
+It can be if you wear a wig every day for the long run and enjoy styling. It moves like your own hair and lasts longer. But it costs a few hundred to a few thousand pounds, and it has to be styled after every wash.
+
+**Can I get a human hair wig on the NHS?**
+
+Not usually. Macmillan says the NHS can prescribe human hair if you're allergic to synthetic wigs or have a skin condition they'd make worse. Tell your hospital team if that applies to you.
