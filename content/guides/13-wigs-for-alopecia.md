@@ -1,6 +1,7 @@
 ---
 title: "Wigs for Alopecia: Choosing a Cap, Keeping It On and NHS Help"
 handle: wigs-for-alopecia
+buy: best-wigs-for-alopecia
 category: hair-loss
 order: 13
 updated: 2026-12-12
