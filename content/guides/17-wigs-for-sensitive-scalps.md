@@ -1,6 +1,7 @@
 ---
 title: "Wigs for Sensitive Scalps: Liners, Caps and Soft Constructions"
 handle: wigs-for-sensitive-scalps
+buy: best-wigs-for-sensitive-scalps
 category: hair-loss
 order: 17
 updated: 2026-11-14
