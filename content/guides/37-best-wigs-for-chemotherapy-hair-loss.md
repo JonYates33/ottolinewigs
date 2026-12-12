@@ -16,7 +16,7 @@ sources:
   - Macmillan Cancer Support, Wigs for cancer treatment | https://www.macmillan.org.uk/cancer-information-and-support/impacts-of-cancer/hair-loss/wigs-for-cancer-treatment
   - Cancer Research UK, Wigs and other ways to cover your head | https://www.cancerresearchuk.org/about-cancer/coping/physically/changes-appearance/hair-loss/wigs-other-ways
 ---
-<!-- OWNER: Prices were checked on 12 December 2026. Re-check monthly. In the four weeks before this check, 14 of the site's 24 product prices had changed. -->
+<!-- OWNER: Prices are shown rounded to the nearest £5 and re-checked every three months. They were last checked on 12 December 2026. In the four weeks before this check, 14 of the site's 24 product prices had changed. -->
 <!-- OWNER: Affiliate links: add tracking links in affiliates.json under simplywigs-balance, simplywigs-kyu, simplywigs-flip-mono, simplywigs-tango, simplywigs-sprite, simplywigs-winner. -->
 <!-- OWNER: This guide is for people in treatment. Please read it yourself, and consider asking Cancer Hair Care or a wig fitter to look it over. -->
 <!-- OWNER: We have not handled these wigs. Softness claims come from the cap construction each maker publishes. -->
@@ -29,16 +29,16 @@ This is the shopping list. For when to buy and how to stay comfortable, read [wi
 
 ## At a glance
 
-| Wig | Best for | Cap | Price from | Where |
+| Wig | Best for | Cap | Price | Where |
 | --- | --- | --- | --- | --- |
-| **Balance Petite** by Natural Image | Softest cap | Fully hand-tied, with lace front and monofilament top | £198.75 | [[aff:simplywigs-balance|Simply Wigs]] |
-| **Kyu** by Sentoo Premium | Best fit for smaller and larger heads | Lace front, monofilament top | £237.60 | [[aff:simplywigs-kyu|Simply Wigs]] |
-| **Flip Mono** by Ellen Wille | Light, with a soft lining | Lace front, hand-tied monofilament top, comfort strips at the temples and nape | £266.22 | [[aff:simplywigs-flip-mono|Simply Wigs]] |
-| **Tango** by Raquel Welch | Lightest with a monofilament top | Monofilament top, wefted sides and back | £308.00 | [[aff:simplywigs-tango|Simply Wigs]] |
-| **Sprite Petite** by Natural Image | Best under £150 with a lace front | Lace front, part monofilament, wefted | £131.25 | [[aff:simplywigs-sprite|Simply Wigs]] |
-| **Winner** by Raquel Welch | Lightest, and widest colour choice | Wefted, open top | £150.50 | [[aff:simplywigs-winner|Simply Wigs]] |
+| **Balance Petite** by Natural Image | Softest cap | Fully hand-tied, with lace front and monofilament top | about £200 | [[aff:simplywigs-balance|Simply Wigs]] |
+| **Kyu** by Sentoo Premium | Best fit for smaller and larger heads | Lace front, monofilament top | about £240 | [[aff:simplywigs-kyu|Simply Wigs]] |
+| **Flip Mono** by Ellen Wille | Light, with a soft lining | Lace front, hand-tied monofilament top, comfort strips at the temples and nape | about £265 | [[aff:simplywigs-flip-mono|Simply Wigs]] |
+| **Tango** by Raquel Welch | Lightest with a monofilament top | Monofilament top, wefted sides and back | about £310 | [[aff:simplywigs-tango|Simply Wigs]] |
+| **Sprite Petite** by Natural Image | Best under £150 with a lace front | Lace front, part monofilament, wefted | about £130 | [[aff:simplywigs-sprite|Simply Wigs]] |
+| **Winner** by Raquel Welch | Lightest, and widest colour choice | Wefted, open top | about £150 | [[aff:simplywigs-winner|Simply Wigs]] |
 
-Prices include VAT and were checked on 12 December 2026. Most people buying because of cancer treatment don't have to pay the VAT.
+Prices include VAT, are rounded to the nearest £5, and were checked on 12 December 2026. Retailers change them often, so check before you buy. Most people buying because of cancer treatment don't have to pay the VAT.
 
 ## How to choose
 
@@ -61,7 +61,7 @@ Prices include VAT and were checked on 12 December 2026. Most people buying beca
 | Size | Petite |
 | Fastening | Adjustable Velcro straps |
 | Colours | Browns, blondes, reds and greys |
-| Price from | £198.75, including VAT. Checked 12 December 2026 |
+| Price | about £200, including VAT. Checked 12 December 2026 |
 
 A fully hand-tied cap has no wefts inside, so there are no ridges against a tender scalp. The straps tighten, which matters because a wig fitted over your own hair will be looser once the hair has gone.
 
@@ -79,7 +79,7 @@ A fully hand-tied cap has no wefts inside, so there are no ridges against a tend
 | Size | Petite and large versions sold |
 | Fastening | Pull-adjustable straps |
 | Colours | Browns, blondes and greys |
-| Price from | £237.60, including VAT. Checked 12 December 2026 |
+| Price | about £240, including VAT. Checked 12 December 2026 |
 
 Sold in petite and large as well as the standard size, so you have a better chance of a close fit before and after hair loss. The lace front and monofilament top look natural at the hairline and parting.
 
@@ -98,7 +98,7 @@ Sold in petite and large as well as the standard size, so you have a better chan
 | Weight | 2.3oz (about 65g) |
 | Fastening | Velcro straps |
 | Colours | 14 shades, 3 grey |
-| Price from | £266.22, including VAT. Checked 12 December 2026 |
+| Price | about £265, including VAT. Checked 12 December 2026 |
 
 About 65g, with soft strips where a cap usually rubs: the temples and the nape. The retailer orders it in from Germany, so allow extra days for delivery.
 
@@ -116,7 +116,7 @@ About 65g, with soft strips where a cap usually rubs: the temples and the nape. 
 | Size | Petite-average |
 | Weight | 2.1oz (58g) |
 | Colours | Blondes, browns, reds and greys |
-| Price from | £308.00, including VAT. Checked 12 December 2026 |
+| Price | about £310, including VAT. Checked 12 December 2026 |
 
 Only 58g, which you notice on tired days. The monofilament top is smooth against the crown and lets you part the hair where you like.
 
@@ -133,7 +133,7 @@ Only 58g, which you notice on tired days. The monofilament top is smooth against
 | Cap | Lace front, part monofilament, wefted |
 | Size | Petite |
 | Colours | Browns, blondes and greys |
-| Price from | £131.25, including VAT. Checked 12 December 2026 |
+| Price | about £130, including VAT. Checked 12 December 2026 |
 
 A lace front and part-monofilament top for much less than the others here. The fringe softens the front edge while you get used to wearing a wig.
 
@@ -152,7 +152,7 @@ A lace front and part-monofilament top for much less than the others here. The f
 | Weight | About 50g |
 | Fastening | Velcro tabs |
 | Colours | 43 shades, 6 grey |
-| Price from | £150.50, including VAT. Checked 12 December 2026 |
+| Price | about £150, including VAT. Checked 12 December 2026 |
 
 The lightest wig here, in three sizes and 43 shades, so matching your own colour before treatment is easier. The open top lets air through.
 

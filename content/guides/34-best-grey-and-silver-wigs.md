@@ -13,7 +13,7 @@ sources:
   - Simply Wigs, Balance Petite by Natural Image (specification and price) | https://www.simplywigs.co.uk/balance-wig-natural-image-g12-pecan-mist.html
   - Simply Wigs, Jackson by Noriko (specification and price) | https://www.simplywigs.co.uk/jackson-wig-noriko-rene-of-paris.html
 ---
-<!-- OWNER: Prices in this guide were checked on 12 December 2026. Re-check them before launch and then monthly. -->
+<!-- OWNER: Prices are shown rounded to the nearest £5 and re-checked every three months. They were last checked on 12 December 2026. -->
 <!-- OWNER: Affiliate links: paste each retailer's tracking link into affiliates.json under the keys used in this guide (simplywigs-winner, simplywigs-flip-mono, josephs-chloe, simplywigs-kyu, simplywigs-balance, simplywigs-jackson). Until then the buy lines show as plain text. -->
 <!-- OWNER: Shopify move: when you stock these wigs, point each buy line at your own product page. The retailer is named only in the buy lines and the last table column. -->
 <!-- OWNER: We have not handled these wigs. If you get to try any, add a line of first-hand notes. It makes the guide far stronger. -->
@@ -26,16 +26,16 @@ For how to match your own grey, read [grey and silver wigs](/blogs/guides/grey-a
 
 ## At a glance
 
-| Wig | Best for | Cap | Fibre | Price from | Where |
+| Wig | Best for | Cap | Fibre | Price | Where |
 | --- | --- | --- | --- | --- | --- |
-| **Winner** by Raquel Welch | Widest choice of greys | Wefted, open top | Synthetic | £150.50 | [[aff:simplywigs-winner|Simply Wigs]] |
-| **Flip Mono** by Ellen Wille | Best rooted grey | Lace front, hand-tied monofilament top | Synthetic | £266.22 | [[aff:simplywigs-flip-mono|Simply Wigs]] |
-| **Chloe** by Dimples | Best grey under £100 | Wefted | Synthetic | £94.50 | [[aff:josephs-chloe|Joseph's Wigs]] |
-| **Kyu** by Sentoo Premium | Best natural-looking grey crop | Lace front, monofilament top | Synthetic | £237.60 | [[aff:simplywigs-kyu|Simply Wigs]] |
-| **Balance Petite** by Natural Image | Best grey for a sensitive scalp | Hand-tied, lace front, monofilament top | Synthetic | £198.75 | [[aff:simplywigs-balance|Simply Wigs]] |
-| **Jackson** by Noriko | Best longer grey | Wefted | Synthetic | £126.72 | [[aff:simplywigs-jackson|Simply Wigs]] |
+| **Winner** by Raquel Welch | Widest choice of greys | Wefted, open top | Synthetic | about £150 | [[aff:simplywigs-winner|Simply Wigs]] |
+| **Flip Mono** by Ellen Wille | Best rooted grey | Lace front, hand-tied monofilament top | Synthetic | about £265 | [[aff:simplywigs-flip-mono|Simply Wigs]] |
+| **Chloe** by Dimples | Best grey under £100 | Wefted | Synthetic | about £95 | [[aff:josephs-chloe|Joseph's Wigs]] |
+| **Kyu** by Sentoo Premium | Best natural-looking grey crop | Lace front, monofilament top | Synthetic | about £240 | [[aff:simplywigs-kyu|Simply Wigs]] |
+| **Balance Petite** by Natural Image | Best grey for a sensitive scalp | Hand-tied, lace front, monofilament top | Synthetic | about £200 | [[aff:simplywigs-balance|Simply Wigs]] |
+| **Jackson** by Noriko | Best longer grey | Wefted | Synthetic | about £125 | [[aff:simplywigs-jackson|Simply Wigs]] |
 
-Prices include VAT and were checked on 12 December 2026.
+Prices include VAT, are rounded to the nearest £5, and were checked on 12 December 2026. Retailers change them often, so check before you buy.
 
 ## How to choose
 
@@ -56,7 +56,7 @@ Prices include VAT and were checked on 12 December 2026.
 | Sizes | Petite, average and large |
 | Weight | About 50g |
 | Colours | 43 colours, 6 of them grey |
-| Price from | £150.50 (petite), including VAT. Checked 12 December 2026 |
+| Price | about £150 (petite), including VAT. Checked 12 December 2026 |
 
 Six greys, from darker salt-and-pepper mixes to pale silver, so you can match grey at most stages. Three cap sizes.
 
@@ -74,7 +74,7 @@ Six greys, from darker salt-and-pepper mixes to pale silver, so you can match gr
 | Sizes | Average |
 | Weight | 2.3oz (about 65g) |
 | Colours | 14 colours, 3 grey (Salt Pepper Mix, Snow Mix, Stone Grey Rooted) |
-| Price from | £266.22, including VAT. Checked 12 December 2026 |
+| Price | about £265, including VAT. Checked 12 December 2026 |
 
 Three greys: Salt Pepper Mix, Snow Mix and Stone Grey Rooted. The rooted shade has a darker root, which looks like hair that has grown.
 
@@ -92,7 +92,7 @@ Three greys: Salt Pepper Mix, Snow Mix and Stone Grey Rooted. The rooted shade h
 | Sizes | Average (54cm) |
 | Weight | 146g |
 | Colours | 6 colours, 3 grey (Smoke Grey, Silver Thread, Platinum Grey) |
-| Price from | £94.50, including VAT. Checked 12 December 2026 |
+| Price | about £95, including VAT. Checked 12 December 2026 |
 
 Half its colour range is grey: Smoke Grey, Silver Thread and Platinum Grey. A classic short set.
 
@@ -110,7 +110,7 @@ Half its colour range is grey: Smoke Grey, Silver Thread and Platinum Grey. A cl
 | Sizes | Petite and large versions sold |
 | Weight | Not published |
 | Colours | Browns, blondes and greys |
-| Price from | £237.60 (petite and large), including VAT. Checked 12 December 2026 |
+| Price | about £240 (petite and large), including VAT. Checked 12 December 2026 |
 
 Sentoo is known for soft, natural greys, and the lace front and monofilament top help them look like your own hair.
 
@@ -128,7 +128,7 @@ Sentoo is known for soft, natural greys, and the lace front and monofilament top
 | Sizes | Petite |
 | Weight | Not published |
 | Colours | Browns, blondes, reds and greys |
-| Price from | £198.75, including VAT. Checked 12 December 2026 |
+| Price | about £200, including VAT. Checked 12 December 2026 |
 
 Greys in a fully hand-tied cap, in petite.
 
@@ -146,7 +146,7 @@ Greys in a fully hand-tied cap, in petite.
 | Sizes | Average |
 | Weight | 120g |
 | Colours | 18 colours, 1 grey (Silverstone) |
-| Price from | £126.72, including VAT. Checked 12 December 2026 |
+| Price | about £125, including VAT. Checked 12 December 2026 |
 
 One grey, Silverstone, in a shoulder-length layered cut.
 

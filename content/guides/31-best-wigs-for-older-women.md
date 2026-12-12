@@ -13,7 +13,7 @@ sources:
   - Simply Wigs, Jackson by Noriko (specification and price) | https://www.simplywigs.co.uk/jackson-wig-noriko-rene-of-paris.html
   - Joseph's Wigs, Chloe by Dimples (specification and price) | https://www.josephs-wigs.com/chloe-wig-dimples.html
 ---
-<!-- OWNER: Prices in this guide were checked on 12 December 2026. Re-check them before launch and then monthly. -->
+<!-- OWNER: Prices are shown rounded to the nearest £5 and re-checked every three months. They were last checked on 12 December 2026. -->
 <!-- OWNER: Affiliate links: paste each retailer's tracking link into affiliates.json under the keys used in this guide (simplywigs-winner, simplywigs-kyu, simplywigs-balance, simplywigs-flip-mono, simplywigs-jackson, josephs-chloe). Until then the buy lines show as plain text. -->
 <!-- OWNER: Shopify move: when you stock these wigs, point each buy line at your own product page. The retailer is named only in the buy lines and the last table column. -->
 <!-- OWNER: We have not handled these wigs. If you get to try any, add a line of first-hand notes. It makes the guide far stronger. -->
@@ -26,16 +26,16 @@ This guide is the shopping list. For the thinking behind it, read [wigs for wome
 
 ## At a glance
 
-| Wig | Best for | Cap | Fibre | Price from | Where |
+| Wig | Best for | Cap | Fibre | Price | Where |
 | --- | --- | --- | --- | --- | --- |
-| **Winner** by Raquel Welch | Best overall | Wefted, open top | Synthetic | £150.50 | [[aff:simplywigs-winner|Simply Wigs]] |
-| **Kyu** by Sentoo Premium | Best for a natural hairline | Lace front, monofilament top | Synthetic | £237.60 | [[aff:simplywigs-kyu|Simply Wigs]] |
-| **Balance Petite** by Natural Image | Softest cap | Hand-tied, lace front, monofilament top | Synthetic | £198.75 | [[aff:simplywigs-balance|Simply Wigs]] |
-| **Flip Mono** by Ellen Wille | Best if you'd like something modern | Lace front, hand-tied monofilament top | Synthetic | £266.22 | [[aff:simplywigs-flip-mono|Simply Wigs]] |
-| **Jackson** by Noriko | Best with some length | Wefted | Synthetic | £126.72 | [[aff:simplywigs-jackson|Simply Wigs]] |
-| **Chloe** by Dimples | Best under £100 | Wefted | Synthetic | £94.50 | [[aff:josephs-chloe|Joseph's Wigs]] |
+| **Winner** by Raquel Welch | Best overall | Wefted, open top | Synthetic | about £150 | [[aff:simplywigs-winner|Simply Wigs]] |
+| **Kyu** by Sentoo Premium | Best for a natural hairline | Lace front, monofilament top | Synthetic | about £240 | [[aff:simplywigs-kyu|Simply Wigs]] |
+| **Balance Petite** by Natural Image | Softest cap | Hand-tied, lace front, monofilament top | Synthetic | about £200 | [[aff:simplywigs-balance|Simply Wigs]] |
+| **Flip Mono** by Ellen Wille | Best if you'd like something modern | Lace front, hand-tied monofilament top | Synthetic | about £265 | [[aff:simplywigs-flip-mono|Simply Wigs]] |
+| **Jackson** by Noriko | Best with some length | Wefted | Synthetic | about £125 | [[aff:simplywigs-jackson|Simply Wigs]] |
+| **Chloe** by Dimples | Best under £100 | Wefted | Synthetic | about £95 | [[aff:josephs-chloe|Joseph's Wigs]] |
 
-Prices include VAT and were checked on 12 December 2026.
+Prices include VAT, are rounded to the nearest £5, and were checked on 12 December 2026. Retailers change them often, so check before you buy.
 
 ## How to choose
 
@@ -58,7 +58,7 @@ Four things matter more as you get older.
 | Sizes | Petite, average and large |
 | Weight | About 50g |
 | Colours | 43 colours, 6 of them grey |
-| Price from | £150.50 (petite), including VAT. Checked 12 December 2026 |
+| Price | about £150 (petite), including VAT. Checked 12 December 2026 |
 
 This is one of the lightest wigs you can buy, and light is what you notice at four in the afternoon. The top is open-wefted, so air gets through. It fastens with Velcro tabs, which are easy to work by feel. Three cap sizes and 43 colours mean most people can find their fit and their shade.
 
@@ -76,11 +76,11 @@ This is one of the lightest wigs you can buy, and light is what you notice at fo
 | Sizes | Petite and large versions sold |
 | Weight | Not published |
 | Colours | Browns, blondes and greys |
-| Price from | £237.60 (petite and large), including VAT. Checked 12 December 2026 |
+| Price | about £240 (petite and large), including VAT. Checked 12 December 2026 |
 
 The lace front lets you wear the hair off your face, and the monofilament top looks like scalp at the parting. Sentoo caps run slightly small, and Kyu is sold in petite and large versions too, which helps if average caps slip on you.
 
-**Who it won't suit:** tight budgets. It costs about £85 more than the Winner for a similar short shape.
+**Who it won't suit:** tight budgets. It costs about £90 more than the Winner for a similar short shape.
 
 [[aff:simplywigs-kyu|Check the price at Simply Wigs]]
 
@@ -94,7 +94,7 @@ The lace front lets you wear the hair off your face, and the monofilament top lo
 | Sizes | Petite |
 | Weight | Not published |
 | Colours | Browns, blondes, reds and greys |
-| Price from | £198.75, including VAT. Checked 12 December 2026 |
+| Price | about £200, including VAT. Checked 12 December 2026 |
 
 A fully hand-tied cap has no wefts to rub, so it's the gentlest choice for a tender or bare scalp. Lace front and monofilament top as well. It is only made in petite.
 
@@ -112,7 +112,7 @@ A fully hand-tied cap has no wefts to rub, so it's the gentlest choice for a ten
 | Sizes | Average |
 | Weight | 2.3oz (about 65g) |
 | Colours | 14 colours, 3 grey (Salt Pepper Mix, Snow Mix, Stone Grey Rooted) |
-| Price from | £266.22, including VAT. Checked 12 December 2026 |
+| Price | about £265, including VAT. Checked 12 December 2026 |
 
 A textured crop with flicked ends, at about 65g. The top is hand-tied monofilament and the front is lace. Three well-judged greys, including a rooted one.
 
@@ -130,7 +130,7 @@ A textured crop with flicked ends, at about 65g. The top is hand-tied monofilame
 | Sizes | Average |
 | Weight | 120g |
 | Colours | 18 colours, 1 grey (Silverstone) |
-| Price from | £126.72, including VAT. Checked 12 December 2026 |
+| Price | about £125, including VAT. Checked 12 December 2026 |
 
 Not everyone wants a crop. Jackson sits on the shoulders in soft layers and costs less than most short wigs here.
 
@@ -148,7 +148,7 @@ Not everyone wants a crop. Jackson sits on the shoulders in soft layers and cost
 | Sizes | Average (54cm) |
 | Weight | 146g |
 | Colours | 6 colours, 3 grey (Smoke Grey, Silver Thread, Platinum Grey) |
-| Price from | £94.50, including VAT. Checked 12 December 2026 |
+| Price | about £95, including VAT. Checked 12 December 2026 |
 
 A classic short set in a ventilated wefted cap, with three proper greys. A sensible price for a first try, or for a spare on wash day.
 

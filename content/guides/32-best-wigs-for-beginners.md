@@ -13,29 +13,29 @@ sources:
   - Simply Wigs, Joy by Gabor Essentials (specification and price) | https://www.simplywigs.co.uk/joy-wig-gabor-essentials-series.html
   - Joseph's Wigs, Chloe by Dimples (specification and price) | https://www.josephs-wigs.com/chloe-wig-dimples.html
 ---
-<!-- OWNER: Prices in this guide were checked on 12 December 2026. Re-check them before launch and then monthly. -->
+<!-- OWNER: Prices are shown rounded to the nearest £5 and re-checked every three months. They were last checked on 12 December 2026. -->
 <!-- OWNER: Affiliate links: paste each retailer's tracking link into affiliates.json under the keys used in this guide (simplywigs-winner, simplywigs-sprite, simplywigs-jackson, simplywigs-attract, simplywigs-joy, josephs-chloe). Until then the buy lines show as plain text. -->
 <!-- OWNER: Shopify move: when you stock these wigs, point each buy line at your own product page. The retailer is named only in the buy lines and the last table column. -->
 <!-- OWNER: We have not handled these wigs. If you get to try any, add a line of first-hand notes. It makes the guide far stronger. -->
 
 A first wig should be easy to put on, easy to look after and not too dear, because your second wig is usually the one you get right.
 
-Our first choice is the **Winner by Raquel Welch**: light, about £150, in three sizes. If you want a more natural hairline for less, look at the **Sprite Petite by Natural Image** at about £131.
+Our first choice is the **Winner by Raquel Welch**: light, about £150, in three sizes. If you want a more natural hairline for less, look at the **Sprite Petite by Natural Image** at about £130.
 
 New to all this? Read [your first wig](/blogs/guides/your-first-wig-beginners-guide) before you spend anything.
 
 ## At a glance
 
-| Wig | Best for | Cap | Fibre | Price from | Where |
+| Wig | Best for | Cap | Fibre | Price | Where |
 | --- | --- | --- | --- | --- | --- |
-| **Winner** by Raquel Welch | Easiest first wig | Wefted, open top | Synthetic | £150.50 | [[aff:simplywigs-winner|Simply Wigs]] |
-| **Sprite Petite** by Natural Image | Best natural hairline under £135 | Lace front, part monofilament, wefted | Synthetic | £131.25 | [[aff:simplywigs-sprite|Simply Wigs]] |
-| **Jackson** by Noriko | Best if you wear your hair longer | Wefted | Synthetic | £126.72 | [[aff:simplywigs-jackson|Simply Wigs]] |
-| **Attract Petite** by Natural Image | Best first bob | Monofilament top, wefted sides and back | Synthetic | £198.75 | [[aff:simplywigs-attract|Simply Wigs]] |
-| **Joy** by Gabor Essentials | Best if you like to style your hair | Wefted | Heat-friendly synthetic | £179.00 | [[aff:simplywigs-joy|Simply Wigs]] |
-| **Chloe** by Dimples | Best under £100 | Wefted | Synthetic | £94.50 | [[aff:josephs-chloe|Joseph's Wigs]] |
+| **Winner** by Raquel Welch | Easiest first wig | Wefted, open top | Synthetic | about £150 | [[aff:simplywigs-winner|Simply Wigs]] |
+| **Sprite Petite** by Natural Image | Best natural hairline under £135 | Lace front, part monofilament, wefted | Synthetic | about £130 | [[aff:simplywigs-sprite|Simply Wigs]] |
+| **Jackson** by Noriko | Best if you wear your hair longer | Wefted | Synthetic | about £125 | [[aff:simplywigs-jackson|Simply Wigs]] |
+| **Attract Petite** by Natural Image | Best first bob | Monofilament top, wefted sides and back | Synthetic | about £200 | [[aff:simplywigs-attract|Simply Wigs]] |
+| **Joy** by Gabor Essentials | Best if you like to style your hair | Wefted | Heat-friendly synthetic | about £180 | [[aff:simplywigs-joy|Simply Wigs]] |
+| **Chloe** by Dimples | Best under £100 | Wefted | Synthetic | about £95 | [[aff:josephs-chloe|Joseph's Wigs]] |
 
-Prices include VAT and were checked on 12 December 2026.
+Prices include VAT, are rounded to the nearest £5, and were checked on 12 December 2026. Retailers change them often, so check before you buy.
 
 ## How to choose
 
@@ -57,7 +57,7 @@ Prices include VAT and were checked on 12 December 2026.
 | Sizes | Petite, average and large |
 | Weight | About 50g |
 | Colours | 43 colours, 6 of them grey |
-| Price from | £150.50 (petite), including VAT. Checked 12 December 2026 |
+| Price | about £150 (petite), including VAT. Checked 12 December 2026 |
 
 Shake it, put it on, go. It weighs about 50g, comes in petite, average and large, and fastens with Velcro. The huge colour range makes a close match likely.
 
@@ -75,7 +75,7 @@ Shake it, put it on, go. It weighs about 50g, comes in petite, average and large
 | Sizes | Petite |
 | Weight | Not published |
 | Colours | Browns, blondes and greys |
-| Price from | £131.25, including VAT. Checked 12 December 2026 |
+| Price | about £130, including VAT. Checked 12 December 2026 |
 
 A lace front and a part-monofilament top at this price is unusual. The fringe hides the front edge while you get used to wearing it.
 
@@ -93,9 +93,9 @@ A lace front and a part-monofilament top at this price is unusual. The fringe hi
 | Sizes | Average |
 | Weight | 120g |
 | Colours | 18 colours, 1 grey (Silverstone) |
-| Price from | £126.72, including VAT. Checked 12 December 2026 |
+| Price | about £125, including VAT. Checked 12 December 2026 |
 
-A shoulder-length layered cut for about £127. If a crop would feel like a stranger in the mirror, start here.
+A shoulder-length layered cut for about £125. If a crop would feel like a stranger in the mirror, start here.
 
 **Who it won't suit:** anyone who wants low upkeep. Longer synthetic hair tangles at the nape and needs more care. It is also heavier, at 120g.
 
@@ -111,7 +111,7 @@ A shoulder-length layered cut for about £127. If a crop would feel like a stran
 | Sizes | Petite |
 | Weight | Not published |
 | Colours | Browns, blondes, reds and greys |
-| Price from | £198.75, including VAT. Checked 12 December 2026 |
+| Price | about £200, including VAT. Checked 12 December 2026 |
 
 A layered bob with a monofilament top, so the parting looks real. Bobs are forgiving: long enough to feel like hair, short enough not to tangle.
 
@@ -129,7 +129,7 @@ A layered bob with a monofilament top, so the parting looks real. Bobs are forgi
 | Sizes | Average |
 | Weight | Not published |
 | Colours | Four colour families, greys included |
-| Price from | £179.00, including VAT. Checked 12 December 2026 |
+| Price | about £180, including VAT. Checked 12 December 2026 |
 
 Heat-friendly fibre can be reshaped with low heat, so you can smooth or flick it. A simple wefted cap keeps the price down.
 
@@ -147,7 +147,7 @@ Heat-friendly fibre can be reshaped with low heat, so you can smooth or flick it
 | Sizes | Average (54cm) |
 | Weight | 146g |
 | Colours | 6 colours, 3 grey (Smoke Grey, Silver Thread, Platinum Grey) |
-| Price from | £94.50, including VAT. Checked 12 December 2026 |
+| Price | about £95, including VAT. Checked 12 December 2026 |
 
 A neat, classic style at a price that makes a first try less of a gamble.
 
