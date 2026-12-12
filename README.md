@@ -140,3 +140,10 @@ Each guide's notes in `TODO.md` say where links belong. Keep the NHS, VAT and ch
 The quiz only links to guides that are live, so it never points at a page that isn't out yet.
 
 On Shopify, the glossary imports as an ordinary page. The quiz and calculator contain scripts, so they are best rebuilt as theme sections at that point. The files in `tools/` are the reference.
+
+## Search and sharing markup (added December 2026)
+
+- Every page carries sharing tags, so links show a title card on Facebook, WhatsApp and Pinterest. The card image is `assets/social.png`.
+- Guides carry breadcrumb markup. A guide with a "Questions people ask" section also gets FAQ markup automatically, as long as each question is a bold line followed by a one-paragraph answer.
+- Add `buy: <handle>` to an advice guide's front matter to show a "Ready to choose?" box linking to that buying guide. The box appears only once the buying guide is live.
+- Diagrams live in `assets/diagrams/` as SVG files. On Shopify, upload them to Files and update the image addresses in the three guides that use them.

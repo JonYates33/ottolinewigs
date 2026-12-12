@@ -1,6 +1,7 @@
 ---
 title: "Buying a Wig Online vs In a Shop: What to Expect"
 handle: buying-a-wig-online-vs-in-a-shop
+buy: best-wigs-for-beginners
 category: starting-out
 order: 6
 updated: 2026-11-14

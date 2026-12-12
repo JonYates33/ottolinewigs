@@ -128,3 +128,13 @@ h3 { font-size: 1.15rem; margin: 1.6rem 0 0.4rem; }
   h1 { font-size: 20pt; } h2 { font-size: 13pt; margin-top: 0.8rem; break-after: avoid; }
   .checklist li { break-inside: avoid; padding-top: 0.2rem; padding-bottom: 0.2rem; }
 }
+
+/* Diagrams and the link from an advice guide to its buying guide */
+.prose figure { margin: 1.6rem 0; }
+.prose figure img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 0.5rem; background: #faf6f1; }
+.prose figcaption { font-size: 0.9rem; color: #5a4d47; margin-top: 0.5rem; }
+.buy-next { margin: 2rem 0; padding: 1.1rem 1.3rem; background: var(--accent-soft); border-left: 4px solid var(--accent); border-radius: 0.4rem; }
+.buy-next p { margin: 0.2rem 0; }
+.buy-next-label { font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); font-weight: 700; }
+.buy-next a { font-family: var(--serif); font-size: 1.2rem; font-weight: 600; }
+@media print { .buy-next { display: none; } }

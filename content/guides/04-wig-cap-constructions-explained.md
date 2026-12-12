@@ -1,6 +1,7 @@
 ---
 title: "Wig Cap Constructions Explained: Wefted, Monofilament, Lace Front and Hand-Tied"
 handle: wig-cap-constructions-explained
+buy: best-wigs-for-older-women
 category: starting-out
 order: 4
 updated: 2026-11-14
@@ -56,6 +57,9 @@ Here the whole cap is soft, stretchy mesh with every hair tied in by hand. No we
 - **Costs:** the most, because of the hours of work.
 
 If you've no hair underneath, this is the cap most women find kindest.
+
+
+<figure><img src="/assets/diagrams/cap-types.svg" width="800" height="372" loading="lazy" alt="Four wig caps seen from above: wefted, monofilament top, lace front with monofilament top, and fully hand-tied"><figcaption>The four main cap types, seen from above. The mesh areas are where hair is tied in by hand and looks like it grows from the scalp.</figcaption></figure>
 
 ## How they compare
 

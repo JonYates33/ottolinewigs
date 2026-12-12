@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" role="img" aria-labelledby="t d" font-family="system-ui,-apple-system,'Segoe UI',Arial,sans-serif">
+<title id="t">The three head measurements for a wig</title>
+<desc id="d">Side view: measurement 1 runs around the head from the front hairline, behind the ear and round the nape. Measurement 2 runs from the front hairline over the top to the nape. Front view: measurement 3 runs from the top of one ear over the crown to the other.</desc>
+<rect width="760" height="360" fill="#faf6f1"/>
+<!-- side view, facing left -->
+<g transform="translate(40,20)">
+  <path d="M150 40 C80 40 45 95 48 150 C49 165 40 178 34 190 C31 197 38 200 46 201 C46 210 44 218 50 224 C47 232 52 240 62 243 C80 250 98 250 112 246 L118 300 L232 300 L228 236 C262 210 272 170 268 130 C262 75 215 40 150 40 Z" fill="#fff" stroke="#2b2320" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M188 150 c14 -8 26 2 24 18 c-2 14 -12 22 -22 18" fill="#fff" stroke="#2b2320" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- 1 around the head -->
+  <path d="M52 112 C110 128 170 138 214 150 C238 172 252 200 244 226" fill="none" stroke="#6b3a5b" stroke-width="5" stroke-dasharray="2 9" stroke-linecap="round"/>
+  <!-- 2 front to back -->
+  <path d="M52 108 C60 20 250 10 268 150 C270 185 262 210 246 228" fill="none" stroke="#b5651d" stroke-width="4" transform="translate(-6,-10) scale(1.03)"/>
+  <circle cx="52" cy="110" r="6" fill="#2b2320"/><circle cx="245" cy="228" r="6" fill="#2b2320"/>
+  <g font-size="15" font-weight="700" fill="#fff" text-anchor="middle">
+    <circle cx="130" cy="131" r="14" fill="#6b3a5b"/><text x="130" y="136">1</text>
+    <circle cx="160" cy="22" r="14" fill="#b5651d"/><text x="160" y="27">2</text>
+  </g>
+  <text x="150" y="330" font-size="15" text-anchor="middle" fill="#2b2320">Side view</text>
+  <text x="-30" y="150" font-size="12.5" fill="#5a4d47">front hairline</text>
+  <text x="262" y="246" font-size="12.5" fill="#5a4d47">nape</text>
+</g>
+<!-- front view -->
+<g transform="translate(410,20)">
+  <path d="M150 40 C90 40 58 90 58 150 C58 205 95 250 150 250 C205 250 242 205 242 150 C242 90 210 40 150 40 Z" fill="#fff" stroke="#2b2320" stroke-width="2.5"/>
+  <path d="M112 246 L108 300 L192 300 L188 246" fill="#fff" stroke="#2b2320" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M58 140 c-16 -6 -24 8 -18 24 c4 12 12 16 20 14" fill="#fff" stroke="#2b2320" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M242 140 c16 -6 24 8 18 24 c-4 12 -12 16 -20 14" fill="#fff" stroke="#2b2320" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M46 136 C40 0 260 0 254 136" fill="none" stroke="#2f6f6a" stroke-width="4"/>
+  <circle cx="46" cy="136" r="6" fill="#2b2320"/><circle cx="254" cy="136" r="6" fill="#2b2320"/>
+  <circle cx="150" cy="34" r="14" fill="#2f6f6a"/><text x="150" y="39" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+  <text x="150" y="330" font-size="15" text-anchor="middle" fill="#2b2320">Front view</text>
+</g>
+</svg>

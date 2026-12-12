@@ -1,6 +1,7 @@
 ---
 title: "Wigs for Women Over 60: Comfort, Colour and Styles That Flatter"
 handle: wigs-for-women-over-60
+buy: best-wigs-for-older-women
 category: finding-yours
 order: 29
 updated: 2026-11-14

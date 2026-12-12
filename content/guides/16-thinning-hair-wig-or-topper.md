@@ -1,6 +1,7 @@
 ---
 title: "Thinning Hair: Do You Need a Wig or a Topper?"
 handle: thinning-hair-wig-or-topper
+buy: best-hair-toppers-for-thinning-on-top
 category: hair-loss
 order: 16
 updated: 2026-11-14

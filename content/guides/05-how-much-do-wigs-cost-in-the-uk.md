@@ -1,6 +1,7 @@
 ---
 title: "How Much Do Wigs Cost in the UK? A Realistic Price Guide"
 handle: how-much-do-wigs-cost-in-the-uk
+buy: best-wigs-under-100
 category: starting-out
 order: 5
 updated: 2026-11-14

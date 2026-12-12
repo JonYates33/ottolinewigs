@@ -1,6 +1,7 @@
 ---
 title: "Your First Wig: A Complete Beginner's Guide"
 handle: your-first-wig-beginners-guide
+buy: best-wigs-for-beginners
 category: starting-out
 order: 1
 updated: 2026-11-14

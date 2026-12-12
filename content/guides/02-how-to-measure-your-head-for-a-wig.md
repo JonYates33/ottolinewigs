@@ -1,6 +1,7 @@
 ---
 title: "How to Measure Your Head for a Wig (With Size Chart)"
 handle: how-to-measure-your-head-for-a-wig
+buy: best-wigs-for-beginners
 category: starting-out
 order: 2
 updated: 2026-11-14
@@ -28,6 +29,9 @@ Flatten your hair as much as you can first. If it's long, pin it flat or tuck it
 **2. Front to back.** From your front hairline, straight over the top of your head, down to the nape where your hairline ends.
 
 **3. Ear to ear.** From the top of one ear, over the crown, to the top of the other.
+
+
+<figure><img src="/assets/diagrams/measure-head.svg" width="760" height="360" loading="lazy" alt="Side and front views of a head showing the three wig measurements"><figcaption>1: around the head, from the front hairline, behind the ears and round the nape. 2: front hairline to nape, over the top. 3: ear to ear, over the crown.</figcaption></figure>
 
 Do each one twice. If the numbers disagree, do it a third time.
 

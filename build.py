@@ -97,6 +97,14 @@ def layout(title, description, canonical, main, extra_head=""):
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(description)}">
 <link rel="canonical" href="{SITE['domain']}{canonical}">
+<meta property="og:site_name" content="{esc(SITE['name'])}">
+<meta property="og:type" content="{'article' if '/blogs/' in canonical and canonical.count('/') > 2 else 'website'}">
+<meta property="og:title" content="{esc(title.split(' | ')[0])}">
+<meta property="og:description" content="{esc(description)}">
+<meta property="og:url" content="{SITE['domain']}{canonical}">
+<meta property="og:image" content="{SITE['domain']}/assets/social.png">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="/assets/style.css">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%236b3a5b'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='40' font-weight='700' text-anchor='middle' fill='%23faf6f1'%3EO%3C/text%3E%3C/svg%3E">
 {'<meta name="robots" content="noindex, nofollow">' if SITE.get("noindex") else ""}
@@ -174,6 +182,11 @@ def guide_main(g):
     related_html = ""
     if related:
         related_html = f'<section class="related"><h2>Related guides</h2><div class="cards">{"".join(card(x) for x in related)}</div></section>'
+    buy_html = ""
+    pick = next((x for x in GUIDES if x["handle"] == g.get("buy")), None)  # only shown once that buying guide is live
+    if pick:
+        buy_html = (f'<aside class="buy-next"><p class="buy-next-label">Ready to choose?</p>'
+                    f'<p><a href="{guide_url(pick)}">{esc(pick["title"])}</a></p><p class="small">{esc(pick["description"])}</p></aside>')
     return f"""<article class="guide">
   <p class="crumbs"><a href="/">Home</a> / <a href="/blogs/{BLOG}">Guides</a> / {esc(CAT_TITLE[g['category']])}</p>
   <h1>{esc(g['title'])}</h1>
@@ -181,6 +194,7 @@ def guide_main(g):
   <p class="lede">{esc(g['description'])}</p>
   {note_html}
   <div class="prose">{g['html']}</div>
+  {buy_html}
   {sources_block(g)}
   {related_html}
 </article>"""
@@ -219,6 +233,27 @@ def page_main(p):
     return f'<article class="guide"><h1>{esc(p["title"])}</h1>{aff}<div class="prose">{body}</div>{tool}{sources_block(p) if p.get("sources") else ""}</article>'
 
 
+def strip_tags(html):
+    return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", html)).strip()
+
+
+def extra_schema(g):
+    """Breadcrumbs for every guide, plus FAQ markup where the guide has a 'Questions people ask' section."""
+    crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE["domain"] + "/"},
+        {"@type": "ListItem", "position": 2, "name": "Guides", "item": SITE["domain"] + f"/blogs/{BLOG}"},
+        {"@type": "ListItem", "position": 3, "name": g["title"], "item": SITE["domain"] + guide_url(g)}]}
+    out = f'<script type="application/ld+json">{json.dumps(crumbs)}</script>'
+    m = re.search(r"<h2[^>]*>Questions people ask</h2>(.*?)(?=<h2|$)", g["html"], re.S)
+    if m:
+        pairs = re.findall(r"<p><strong>(.*?)</strong></p>\s*<p>(.*?)</p>", m.group(1), re.S)
+        if pairs:
+            faq = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+                {"@type": "Question", "name": strip_tags(q), "acceptedAnswer": {"@type": "Answer", "text": strip_tags(a)}} for q, a in pairs]}
+            out += f'<script type="application/ld+json">{json.dumps(faq)}</script>'
+    return out
+
+
 def article_schema(g):
     data = {
         "@context": "https://schema.org",
@@ -246,12 +281,13 @@ def build_site():
     write(f"blogs/{BLOG}.html", layout(f"Guides | {SITE['name']}", "All of our wig guides in one place.", f"/blogs/{BLOG}", hub_main()))
     for g in GUIDES:
         write(f"blogs/{BLOG}/{g['handle']}.html",
-              layout(f"{g['title']} | {SITE['name']}", g["description"], guide_url(g), guide_main(g), article_schema(g)))
+              layout(f"{g['title']} | {SITE['name']}", g["description"], guide_url(g), guide_main(g), article_schema(g) + extra_schema(g)))
     for p in PAGES:
         write(f"pages/{p['handle']}.html", layout(f"{p['title']} | {SITE['name']}", p.get("description", p["title"]), page_url(p), page_main(p)))
+    lastmod = {guide_url(g): f"<lastmod>{g['updated'].isoformat()}</lastmod>" for g in GUIDES}
     urls = ["/", f"/blogs/{BLOG}"] + [guide_url(g) for g in GUIDES] + [page_url(p) for p in PAGES]
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-          + "".join(f"  <url><loc>{SITE['domain']}{u}</loc></url>\n" for u in urls) + "</urlset>\n")
+          + "".join(f"  <url><loc>{SITE['domain']}{u}</loc>{lastmod.get(u, '')}</url>\n" for u in urls) + "</urlset>\n")
     if SITE.get("noindex"):
         # Soft launch: the site works for anyone with the address, but search engines are asked to stay out.
         write("robots.txt", "User-agent: *\nDisallow: /\n")

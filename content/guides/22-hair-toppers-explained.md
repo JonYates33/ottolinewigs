@@ -1,6 +1,7 @@
 ---
 title: "Hair Toppers Explained: Types, Base Sizes and How to Clip In"
 handle: hair-toppers-explained
+buy: best-hair-toppers-for-thinning-on-top
 category: wearing
 order: 22
 updated: 2026-11-14
@@ -31,6 +32,9 @@ Headcovers groups them like this:
 | Part and hairline | up to about 4 by 5 inches | Early thinning, a widening parting |
 | Crown and top | about 5 by 6 to 6.5 by 7 inches | Moderate thinning, scalp showing through |
 | Full top | larger still | Advanced thinning across the whole top |
+
+
+<figure><img src="/assets/diagrams/topper-base.svg" width="760" height="356" loading="lazy" alt="Three heads seen from above with small, medium and large hair topper bases"><figcaption>The base should always be bigger than the thin area, so the clips sit in healthy hair.</figcaption></figure>
 
 ## How to measure
 

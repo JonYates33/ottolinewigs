@@ -1,6 +1,7 @@
 ---
 title: "Grey and Silver Wigs: Finding a Natural-Looking Shade"
 handle: grey-and-silver-wigs
+buy: best-grey-and-silver-wigs
 category: colour-and-style
 order: 11
 updated: 2026-11-14

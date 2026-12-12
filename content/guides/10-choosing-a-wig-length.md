@@ -1,6 +1,7 @@
 ---
 title: "Short, Mid or Long: Choosing a Length You'll Actually Wear"
 handle: choosing-a-wig-length
+buy: best-short-wigs-for-older-women
 category: colour-and-style
 order: 10
 updated: 2026-11-14
