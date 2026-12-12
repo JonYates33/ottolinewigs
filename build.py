@@ -89,6 +89,8 @@ def page_url(p):
 
 
 def layout(title, description, canonical, main, extra_head=""):
+    if len(title) > 62 and " | " in title:  # search results cut long titles, so drop the site name first
+        title = title.rsplit(" | ", 1)[0]
     return f"""<!DOCTYPE html>
 <html lang="en-GB">
 <head>
@@ -306,6 +308,13 @@ def extra_schema(g):
     return out
 
 
+def home_schema():
+    data = [{"@context": "https://schema.org", "@type": "Organization", "name": SITE["name"], "url": SITE["domain"] + "/",
+             "logo": SITE["domain"] + "/assets/apple-touch-icon.png", "email": SITE.get("contact_email", "")},
+            {"@context": "https://schema.org", "@type": "WebSite", "name": SITE["name"], "url": SITE["domain"] + "/"}]
+    return "".join(f'<script type="application/ld+json">{json.dumps(d)}</script>' for d in data)
+
+
 def article_schema(g):
     data = {
         "@context": "https://schema.org",
@@ -329,7 +338,7 @@ def build_site():
     if DIST.exists():
         shutil.rmtree(DIST)
     shutil.copytree(ROOT / "assets", DIST / "assets")
-    write("index.html", layout(f"{SITE['name']}: {SITE['tagline']}", SITE["description"], "/", home_main()))
+    write("index.html", layout(f"{SITE['name']}: {SITE['tagline']}", SITE["description"], "/", home_main(), home_schema()))
     write(f"blogs/{BLOG}.html", layout(f"Guides | {SITE['name']}", "All of our wig guides in one place.", f"/blogs/{BLOG}", hub_main()))
     for g in GUIDES:
         write(f"blogs/{BLOG}/{g['handle']}.html",
@@ -350,6 +359,12 @@ def build_site():
     if SITE.get("indexnow_key"):  # lets Bing and other IndexNow engines confirm we own the site
         write(f"{SITE['indexnow_key']}.txt", SITE["indexnow_key"])
     shutil.copy(ROOT / "assets" / "favicon.ico", DIST / "favicon.ico")  # browsers look for this at the top level
+    # A plain-text map of the site for AI assistants (the llms.txt convention).
+    by_cat = "".join(f"\n## {c['title']}\n\n" + "".join(f"- [{g['title']}]({SITE['domain']}{guide_url(g)}): {g['description']}\n" for g in GUIDES if g["category"] == c["id"])
+                     for c in SITE["categories"] if any(g["category"] == c["id"] for g in GUIDES))
+    tools = "".join(f"- [{p['title']}]({SITE['domain']}{page_url(p)}): {p.get('description', '')}\n" for p in PAGES)
+    write("llms.txt", f"# {SITE['name']}\n\n> Independent UK guides to choosing, buying and wearing a wig, written for women aged 60 and over and the people who help them. "
+          f"Covers NHS wigs, VAT relief, cap types, sizing, colour and care, with buying guides that give UK prices.\n{by_cat}\n## Pages and tools\n\n{tools}")
     not_found = ('<article class="guide"><h1>Page not found</h1><p class="lede">Sorry, there is nothing at this address.</p>'
                  f'<p><a class="button" href="/blogs/{BLOG}">See all guides</a></p><p><a href="/">Back to the home page</a></p></article>')
     write("404.html", layout(f"Page not found | {SITE['name']}", "Page not found.", "/404", not_found))
