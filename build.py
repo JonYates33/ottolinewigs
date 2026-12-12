@@ -106,7 +106,9 @@ def layout(title, description, canonical, main, extra_head=""):
 <meta property="og:locale" content="en_GB">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="/assets/style.css">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%236b3a5b'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='40' font-weight='700' text-anchor='middle' fill='%23faf6f1'%3EO%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 {'<meta name="robots" content="noindex, nofollow">' if SITE.get("noindex") else ""}
 {extra_head}
 </head>
@@ -297,6 +299,7 @@ def build_site():
         write("robots.txt", f"User-agent: *\nAllow: /\nDisallow: /cdn-cgi/\n\n{named}Sitemap: {SITE['domain']}/sitemap.xml\n")
     if SITE.get("indexnow_key"):  # lets Bing and other IndexNow engines confirm we own the site
         write(f"{SITE['indexnow_key']}.txt", SITE["indexnow_key"])
+    shutil.copy(ROOT / "assets" / "favicon.ico", DIST / "favicon.ico")  # browsers look for this at the top level
     not_found = ('<article class="guide"><h1>Page not found</h1><p class="lede">Sorry, there is nothing at this address.</p>'
                  f'<p><a class="button" href="/blogs/{BLOG}">See all guides</a></p><p><a href="/">Back to the home page</a></p></article>')
     write("404.html", layout(f"Page not found | {SITE['name']}", "Page not found.", "/404", not_found))
