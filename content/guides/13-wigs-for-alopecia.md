@@ -1,11 +1,11 @@
 ---
-title: "Wigs for Alopecia: Grip, Comfort and All-Day Wear"
+title: "Wigs for Alopecia: Choosing a Cap, Keeping It On and NHS Help"
 handle: wigs-for-alopecia
 category: hair-loss
 order: 13
-updated: 2026-11-14
+updated: 2026-12-12
 disclaimer: medical
-description: Choosing a wig when you have little or no hair underneath, keeping it secure, and how to ask the NHS for help with the cost.
+description: How to choose a wig for alopecia when you have little or no hair underneath, how to keep it secure, and how to ask the NHS for help with the cost.
 sources:
   - Alopecia UK, Buying your first wig | https://www.alopecia.org.uk/buying-your-first-wig
   - Alopecia UK, Charter for Best Practice for NHS Wig Provision (interview) | https://www.alopecia.org.uk/lynn-talks-about-the-charter-for-best-practice-for-nhs-wig-provision
@@ -76,3 +76,29 @@ You may not have to pay VAT. The relief is for people who are chronically sick o
 ## Support
 
 **Alopecia UK** is the place to start. It has information on every type of alopecia, a guide to wigs, support groups, and advice on speaking up for yourself with the NHS. Its website also points to a wig bank that recycles wigs people no longer need.
+
+## Questions people ask
+
+**Can I get a wig on the NHS for alopecia?**
+
+Often, but it varies by area. Wigs for alopecia usually come through a hospital dermatologist. Alopecia UK says many people are never told, so ask.
+
+**How much is an NHS wig for alopecia?**
+
+Free in Scotland and Wales. In England a standard synthetic NHS wig is £80.15 unless you're exempt.
+
+**What is the best wig cap for alopecia?**
+
+A light, breathable one. Hand-tied caps and double monofilament tops are softest on bare skin. Wefted caps are the airiest.
+
+**How do I stop a wig slipping with no hair?**
+
+Most women use wig tape, a grip band, or a cap with built-in grip strips. Try any tape on a small patch of skin first.
+
+**Do I pay VAT on a wig for alopecia?**
+
+You may not have to. You make a declaration when you buy, and you can't claim afterwards. See [VAT relief on wigs](/blogs/guides/vat-relief-on-wigs).
+
+**How many wigs do I need?**
+
+Two worn in turn last longer than one worn daily, and you're never stuck on wash day.

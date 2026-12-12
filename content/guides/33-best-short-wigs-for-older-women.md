@@ -3,7 +3,7 @@ title: "Best Short Wigs for Older Women: Seven Light, Easy Styles"
 handle: best-short-wigs-for-older-women
 category: buying-guides
 order: 33
-updated: 2026-11-16
+updated: 2026-12-12
 description: Seven short wigs that are light, cool and simple to care for, with UK prices and cap types compared.
 sources:
   - Simply Wigs, Winner by Raquel Welch (specification and price) | https://www.simplywigs.co.uk/winner-petite-wig-raquel-welch.html
@@ -14,7 +14,7 @@ sources:
   - Simply Wigs, Edge Factor by Gabor (specification and price) | https://www.simplywigs.co.uk/edge-factor-wig-gabor-designer-series.html
   - Joseph's Wigs, Chloe by Dimples (specification and price) | https://www.josephs-wigs.com/chloe-wig-dimples.html
 ---
-<!-- OWNER: Prices in this guide were checked on 16 November 2026. Re-check them before launch and then monthly. -->
+<!-- OWNER: Prices in this guide were checked on 12 December 2026. Re-check them before launch and then monthly. -->
 <!-- OWNER: Affiliate links: paste each retailer's tracking link into affiliates.json under the keys used in this guide (simplywigs-winner, simplywigs-sprite, simplywigs-kyu, simplywigs-tango, simplywigs-balance, simplywigs-edge-factor, josephs-chloe). Until then the buy lines show as plain text. -->
 <!-- OWNER: Shopify move: when you stock these wigs, point each buy line at your own product page. The retailer is named only in the buy lines and the last table column. -->
 <!-- OWNER: We have not handled these wigs. If you get to try any, add a line of first-hand notes. It makes the guide far stronger. -->
@@ -27,15 +27,15 @@ Our pick is the **Winner by Raquel Welch** at about 50g. If you want a parting t
 
 | Wig | Best for | Cap | Fibre | Price from | Where |
 | --- | --- | --- | --- | --- | --- |
-| **Winner** by Raquel Welch | Best overall | Wefted, open top | Synthetic | £143.50 | [[aff:simplywigs-winner|Simply Wigs]] |
-| **Sprite Petite** by Natural Image | Best value with a lace front | Lace front, part monofilament, wefted | Synthetic | £123.75 | [[aff:simplywigs-sprite|Simply Wigs]] |
+| **Winner** by Raquel Welch | Best overall | Wefted, open top | Synthetic | £150.50 | [[aff:simplywigs-winner|Simply Wigs]] |
+| **Sprite Petite** by Natural Image | Best value with a lace front | Lace front, part monofilament, wefted | Synthetic | £131.25 | [[aff:simplywigs-sprite|Simply Wigs]] |
 | **Kyu** by Sentoo Premium | Best all-rounder with a natural hairline | Lace front, monofilament top | Synthetic | £237.60 | [[aff:simplywigs-kyu|Simply Wigs]] |
 | **Tango** by Raquel Welch | Lightest with a monofilament top | Monofilament top, wefted sides and back | Synthetic | £308.00 | [[aff:simplywigs-tango|Simply Wigs]] |
 | **Balance Petite** by Natural Image | Softest on a sensitive scalp | Hand-tied, lace front, monofilament top | Synthetic | £198.75 | [[aff:simplywigs-balance|Simply Wigs]] |
-| **Edge Factor** by Gabor | Best if you like to style it | Lace front, monofilament top | Heat-friendly synthetic | £297.50 | [[aff:simplywigs-edge-factor|Simply Wigs]] |
+| **Edge Factor** by Gabor | Best if you like to style it | Lace front, monofilament top | Heat-friendly synthetic | £311.50 | [[aff:simplywigs-edge-factor|Simply Wigs]] |
 | **Chloe** by Dimples | Best under £100 | Wefted | Synthetic | £94.50 | [[aff:josephs-chloe|Joseph's Wigs]] |
 
-Prices include VAT and were checked on 16 November 2026.
+Prices include VAT and were checked on 12 December 2026.
 
 ## How to choose
 
@@ -56,7 +56,7 @@ Prices include VAT and were checked on 16 November 2026.
 | Sizes | Petite, average and large |
 | Weight | About 50g |
 | Colours | 43 colours, 6 of them grey |
-| Price from | £143.50 (petite; the large is £215), including VAT. Checked 16 November 2026 |
+| Price from | £150.50 (petite), including VAT. Checked 12 December 2026 |
 
 The lightest here, in three sizes and 43 colours, with an open-wefted top that lets air through.
 
@@ -74,9 +74,9 @@ The lightest here, in three sizes and 43 colours, with an open-wefted top that l
 | Sizes | Petite |
 | Weight | Not published |
 | Colours | Browns, blondes and greys |
-| Price from | £123.75, including VAT. Checked 16 November 2026 |
+| Price from | £131.25, including VAT. Checked 12 December 2026 |
 
-A cropped style with a fringe, a lace front and a part-monofilament top for about £124.
+A cropped style with a fringe, a lace front and a part-monofilament top for about £131.
 
 **Who it won't suit:** average or large heads. Petite only.
 
@@ -92,7 +92,7 @@ A cropped style with a fringe, a lace front and a part-monofilament top for abou
 | Sizes | Petite and large versions sold |
 | Weight | Not published |
 | Colours | Browns, blondes and greys |
-| Price from | £237.60 (petite and large), including VAT. Checked 16 November 2026 |
+| Price from | £237.60 (petite and large), including VAT. Checked 12 December 2026 |
 
 Feathered layers, lace front and monofilament top. Sold in petite and large as well.
 
@@ -110,7 +110,7 @@ Feathered layers, lace front and monofilament top. Sold in petite and large as w
 | Sizes | Petite-average |
 | Weight | 2.1oz (58g) |
 | Colours | Blondes, browns, reds and greys |
-| Price from | £308.00, including VAT. Checked 16 November 2026 |
+| Price from | £308.00, including VAT. Checked 12 December 2026 |
 
 At 58g this is barely heavier than the Winner, but the top is hand-tied monofilament, so you can part it where you like.
 
@@ -128,7 +128,7 @@ At 58g this is barely heavier than the Winner, but the top is hand-tied monofila
 | Sizes | Petite |
 | Weight | Not published |
 | Colours | Browns, blondes, reds and greys |
-| Price from | £198.75, including VAT. Checked 16 November 2026 |
+| Price from | £198.75, including VAT. Checked 12 December 2026 |
 
 Fully hand-tied, with lace front and monofilament top. Nothing inside to rub.
 
@@ -146,7 +146,7 @@ Fully hand-tied, with lace front and monofilament top. Nothing inside to rub.
 | Sizes | Average |
 | Weight | Not published |
 | Colours | Greys, blondes, browns and reds |
-| Price from | £297.50, including VAT. Checked 16 November 2026 |
+| Price from | £311.50, including VAT. Checked 12 December 2026 |
 
 Heat-friendly fibre with a lace front and monofilament top. You can reshape it with low heat.
 
@@ -164,7 +164,7 @@ Heat-friendly fibre with a lace front and monofilament top. You can reshape it w
 | Sizes | Average (54cm) |
 | Weight | 146g |
 | Colours | 6 colours, 3 grey (Smoke Grey, Silver Thread, Platinum Grey) |
-| Price from | £94.50, including VAT. Checked 16 November 2026 |
+| Price from | £94.50, including VAT. Checked 12 December 2026 |
 
 A classic short set with three greys, for under £100.
 
@@ -203,6 +203,6 @@ Cool water, wig shampoo, and dry it on a stand. See [how to wash a synthetic wig
 
 ## How we chose
 
-We haven't worn or handled these wigs. Each pick is based on what the maker and the retailer publish: the cap construction, the weight, the sizes and the colour range. We then checked the price on 16 November 2026.
+We haven't worn or handled these wigs. Each pick is based on what the maker and the retailer publish: the cap construction, the weight, the sizes and the colour range. We then checked the price on 12 December 2026.
 
 Prices change often, and most retailers run sales. Treat every price here as a guide and check before you buy. If you buy through a link marked as an affiliate link, we may earn a commission. It doesn't change what you pay, and it doesn't decide what goes on the list.

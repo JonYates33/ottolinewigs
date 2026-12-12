@@ -294,7 +294,7 @@ def build_site():
     else:
         bots = ["Googlebot", "Bingbot", "GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "PerplexityBot", "Google-Extended", "Applebot-Extended", "CCBot"]
         named = "".join(f"User-agent: {b}\nAllow: /\n\n" for b in bots)  # search engines and AI assistants, welcomed by name
-        write("robots.txt", f"User-agent: *\nAllow: /\n\n{named}Sitemap: {SITE['domain']}/sitemap.xml\n")
+        write("robots.txt", f"User-agent: *\nAllow: /\nDisallow: /cdn-cgi/\n\n{named}Sitemap: {SITE['domain']}/sitemap.xml\n")
     if SITE.get("indexnow_key"):  # lets Bing and other IndexNow engines confirm we own the site
         write(f"{SITE['indexnow_key']}.txt", SITE["indexnow_key"])
     not_found = ('<article class="guide"><h1>Page not found</h1><p class="lede">Sorry, there is nothing at this address.</p>'

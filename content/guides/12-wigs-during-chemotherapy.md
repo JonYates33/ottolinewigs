@@ -1,11 +1,12 @@
 ---
-title: "Wigs During Chemotherapy: When to Buy and What to Look For"
+title: "Chemotherapy Wigs: When to Buy, What to Look For and Help With the Cost"
 handle: wigs-during-chemotherapy
+buy: best-wigs-for-chemotherapy-hair-loss
 category: hair-loss
 order: 12
-updated: 2026-11-14
+updated: 2026-12-12
 disclaimer: medical
-description: When to choose a wig if you're facing chemotherapy, what makes one comfortable on a tender scalp, and the help with costs you're entitled to.
+description: When to choose a chemo wig, what makes one comfortable on a tender scalp, and the NHS and VAT help you're entitled to.
 sources:
   - Macmillan Cancer Support, Wigs for cancer treatment | https://www.macmillan.org.uk/cancer-information-and-support/impacts-of-cancer/hair-loss/wigs-for-cancer-treatment
   - Cancer Research UK, Wigs and other ways to cover your head | https://www.cancerresearchuk.org/about-cancer/coping/physically/changes-appearance/hair-loss/wigs-other-ways
@@ -78,3 +79,29 @@ You decide when to stop wearing it. Cancer Research UK notes that some women sto
 - **Look Good Feel Better.** Workshops and tutorials on managing changes in your appearance.
 - **Macmillan.** Information, support and, in some cases, grants.
 - **The Little Princess Trust.** Free human hair wigs for children and young people up to 24.
+
+## Questions people ask
+
+**Can I get a free wig on the NHS during chemotherapy?**
+
+In Scotland, Wales and Northern Ireland, yes. In England some people get one free and others pay a set charge, which is £80.15 for a stock synthetic wig from April 2026. Your hospital team refers you. See [NHS wigs](/blogs/guides/nhs-wigs-who-qualifies-and-how-to-get-one).
+
+**When should I get my wig?**
+
+Before your hair goes, if you can. Macmillan says it lets you match your own colour and style and get used to wearing it.
+
+**Do I have to pay VAT on a chemo wig?**
+
+Macmillan says you shouldn't have to pay VAT on a wig bought for hair loss caused by cancer treatment. You fill in a form when you buy. See [VAT relief on wigs](/blogs/guides/vat-relief-on-wigs).
+
+**What if I can't afford a wig?**
+
+Ask your hospital team first. Wig banks sell pre-loved wigs at lower prices, and some charities help with the cost. See the [help and support directory](/pages/help-and-support-directory).
+
+**Which wigs are most comfortable during chemo?**
+
+Light ones with a soft cap and straps that tighten. See our [best wigs for chemotherapy hair loss](/blogs/guides/best-wigs-for-chemotherapy-hair-loss).
+
+**Do I have to wear a wig at all?**
+
+No. Plenty of women choose scarves, hats or nothing.

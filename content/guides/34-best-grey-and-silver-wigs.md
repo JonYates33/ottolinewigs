@@ -3,7 +3,7 @@ title: "Best Grey and Silver Wigs: Six Picks With the Shades to Look For"
 handle: best-grey-and-silver-wigs
 category: buying-guides
 order: 34
-updated: 2026-11-16
+updated: 2026-12-12
 description: Six wigs with good grey ranges, the shade names to look for, UK prices and who each one suits.
 sources:
   - Simply Wigs, Winner by Raquel Welch (specification and price) | https://www.simplywigs.co.uk/winner-petite-wig-raquel-welch.html
@@ -13,7 +13,7 @@ sources:
   - Simply Wigs, Balance Petite by Natural Image (specification and price) | https://www.simplywigs.co.uk/balance-wig-natural-image-g12-pecan-mist.html
   - Simply Wigs, Jackson by Noriko (specification and price) | https://www.simplywigs.co.uk/jackson-wig-noriko-rene-of-paris.html
 ---
-<!-- OWNER: Prices in this guide were checked on 16 November 2026. Re-check them before launch and then monthly. -->
+<!-- OWNER: Prices in this guide were checked on 12 December 2026. Re-check them before launch and then monthly. -->
 <!-- OWNER: Affiliate links: paste each retailer's tracking link into affiliates.json under the keys used in this guide (simplywigs-winner, simplywigs-flip-mono, josephs-chloe, simplywigs-kyu, simplywigs-balance, simplywigs-jackson). Until then the buy lines show as plain text. -->
 <!-- OWNER: Shopify move: when you stock these wigs, point each buy line at your own product page. The retailer is named only in the buy lines and the last table column. -->
 <!-- OWNER: We have not handled these wigs. If you get to try any, add a line of first-hand notes. It makes the guide far stronger. -->
@@ -28,14 +28,14 @@ For how to match your own grey, read [grey and silver wigs](/blogs/guides/grey-a
 
 | Wig | Best for | Cap | Fibre | Price from | Where |
 | --- | --- | --- | --- | --- | --- |
-| **Winner** by Raquel Welch | Widest choice of greys | Wefted, open top | Synthetic | £143.50 | [[aff:simplywigs-winner|Simply Wigs]] |
-| **Flip Mono** by Ellen Wille | Best rooted grey | Lace front, hand-tied monofilament top | Synthetic | £298.35 | [[aff:simplywigs-flip-mono|Simply Wigs]] |
+| **Winner** by Raquel Welch | Widest choice of greys | Wefted, open top | Synthetic | £150.50 | [[aff:simplywigs-winner|Simply Wigs]] |
+| **Flip Mono** by Ellen Wille | Best rooted grey | Lace front, hand-tied monofilament top | Synthetic | £266.22 | [[aff:simplywigs-flip-mono|Simply Wigs]] |
 | **Chloe** by Dimples | Best grey under £100 | Wefted | Synthetic | £94.50 | [[aff:josephs-chloe|Joseph's Wigs]] |
 | **Kyu** by Sentoo Premium | Best natural-looking grey crop | Lace front, monofilament top | Synthetic | £237.60 | [[aff:simplywigs-kyu|Simply Wigs]] |
 | **Balance Petite** by Natural Image | Best grey for a sensitive scalp | Hand-tied, lace front, monofilament top | Synthetic | £198.75 | [[aff:simplywigs-balance|Simply Wigs]] |
-| **Jackson** by Noriko | Best longer grey | Wefted | Synthetic | £132.00 | [[aff:simplywigs-jackson|Simply Wigs]] |
+| **Jackson** by Noriko | Best longer grey | Wefted | Synthetic | £126.72 | [[aff:simplywigs-jackson|Simply Wigs]] |
 
-Prices include VAT and were checked on 16 November 2026.
+Prices include VAT and were checked on 12 December 2026.
 
 ## How to choose
 
@@ -56,7 +56,7 @@ Prices include VAT and were checked on 16 November 2026.
 | Sizes | Petite, average and large |
 | Weight | About 50g |
 | Colours | 43 colours, 6 of them grey |
-| Price from | £143.50 (petite; the large is £215), including VAT. Checked 16 November 2026 |
+| Price from | £150.50 (petite), including VAT. Checked 12 December 2026 |
 
 Six greys, from darker salt-and-pepper mixes to pale silver, so you can match grey at most stages. Three cap sizes.
 
@@ -74,7 +74,7 @@ Six greys, from darker salt-and-pepper mixes to pale silver, so you can match gr
 | Sizes | Average |
 | Weight | 2.3oz (about 65g) |
 | Colours | 14 colours, 3 grey (Salt Pepper Mix, Snow Mix, Stone Grey Rooted) |
-| Price from | £298.35, including VAT. Checked 16 November 2026 |
+| Price from | £266.22, including VAT. Checked 12 December 2026 |
 
 Three greys: Salt Pepper Mix, Snow Mix and Stone Grey Rooted. The rooted shade has a darker root, which looks like hair that has grown.
 
@@ -92,7 +92,7 @@ Three greys: Salt Pepper Mix, Snow Mix and Stone Grey Rooted. The rooted shade h
 | Sizes | Average (54cm) |
 | Weight | 146g |
 | Colours | 6 colours, 3 grey (Smoke Grey, Silver Thread, Platinum Grey) |
-| Price from | £94.50, including VAT. Checked 16 November 2026 |
+| Price from | £94.50, including VAT. Checked 12 December 2026 |
 
 Half its colour range is grey: Smoke Grey, Silver Thread and Platinum Grey. A classic short set.
 
@@ -110,7 +110,7 @@ Half its colour range is grey: Smoke Grey, Silver Thread and Platinum Grey. A cl
 | Sizes | Petite and large versions sold |
 | Weight | Not published |
 | Colours | Browns, blondes and greys |
-| Price from | £237.60 (petite and large), including VAT. Checked 16 November 2026 |
+| Price from | £237.60 (petite and large), including VAT. Checked 12 December 2026 |
 
 Sentoo is known for soft, natural greys, and the lace front and monofilament top help them look like your own hair.
 
@@ -128,7 +128,7 @@ Sentoo is known for soft, natural greys, and the lace front and monofilament top
 | Sizes | Petite |
 | Weight | Not published |
 | Colours | Browns, blondes, reds and greys |
-| Price from | £198.75, including VAT. Checked 16 November 2026 |
+| Price from | £198.75, including VAT. Checked 12 December 2026 |
 
 Greys in a fully hand-tied cap, in petite.
 
@@ -146,7 +146,7 @@ Greys in a fully hand-tied cap, in petite.
 | Sizes | Average |
 | Weight | 120g |
 | Colours | 18 colours, 1 grey (Silverstone) |
-| Price from | £132.00, including VAT. Checked 16 November 2026 |
+| Price from | £126.72, including VAT. Checked 12 December 2026 |
 
 One grey, Silverstone, in a shoulder-length layered cut.
 
@@ -185,6 +185,6 @@ Yes, but the match must be close. See [hair toppers explained](/blogs/guides/hai
 
 ## How we chose
 
-We haven't worn or handled these wigs. Each pick is based on what the maker and the retailer publish: the cap construction, the weight, the sizes and the colour range. We then checked the price on 16 November 2026.
+We haven't worn or handled these wigs. Each pick is based on what the maker and the retailer publish: the cap construction, the weight, the sizes and the colour range. We then checked the price on 12 December 2026.
 
 Prices change often, and most retailers run sales. Treat every price here as a guide and check before you buy. If you buy through a link marked as an affiliate link, we may earn a commission. It doesn't change what you pay, and it doesn't decide what goes on the list.

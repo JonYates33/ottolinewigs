@@ -3,7 +3,7 @@ title: "Best Wigs Under £100: Seven Good Wigs and What You Give Up"
 handle: best-wigs-under-100
 category: buying-guides
 order: 35
-updated: 2026-11-17
+updated: 2026-12-12
 description: Seven branded wigs you can buy in the UK for under £100, what each weighs and who it suits, and what a bigger budget would add.
 sources:
   - Joseph's Wigs, Lizzy by Rene of Paris Hi-Fashion (specification and price) | https://josephs-wigs.com/products/lizzy-wig-rene-of-paris-hi-fashion
@@ -14,28 +14,28 @@ sources:
   - Joseph's Wigs, Joey by Rene of Paris Hi-Fashion (specification and price) | https://josephs-wigs.com/products/joey-wig-rene-of-paris-hi-fashion
   - Joseph's Wigs, Chloe by Dimples (specification and price) | https://josephs-wigs.com/products/chloe-wig-dimples
 ---
-<!-- OWNER: Prices in this guide were checked on 17 November 2026. Re-check them before launch and then monthly. -->
+<!-- OWNER: Prices in this guide were checked on 12 December 2026. Re-check them before launch and then monthly. -->
 <!-- OWNER: Affiliate links: paste each tracking link into affiliates.json under these keys (josephs-lizzy, josephs-lilly, josephs-generation-gap, josephs-gia, josephs-tyler, josephs-joey, josephs-chloe). Until then the buy lines show as plain text. -->
 <!-- OWNER: Shopify move: point each buy line at your own product page. The retailer is named only in the buy lines and the last table column. -->
 <!-- OWNER: Every pick here is sold by one retailer because theirs was the only catalogue we could read in full. Add a second retailer's price when you can. -->
 
 You can buy a good, branded wig for under £100. It will be synthetic with a wefted cap, and it will look fine. What you won't get at this price is a lace front or a monofilament top.
 
-Our pick is the **Lizzy by Rene of Paris**: a 55g short crop in 21 shades for about £94. If you have a smaller head, look at the **Lilly** or the **Generation Gap**, both by Dimples.
+Our pick is the **Lizzy by Rene of Paris**: a 55g short crop in 21 shades for about £88. If you have a smaller head, look at the **Lilly** or the **Generation Gap**, both by Dimples.
 
 ## At a glance
 
 | Name | Best for | Cap | Weight | Price from | Where |
 | --- | --- | --- | --- | --- | --- |
-| **Lizzy** by Rene of Paris Hi-Fashion | Best overall | Wefted | 55g | £93.75 | [[aff:josephs-lizzy|Joseph's Wigs]] |
+| **Lizzy** by Rene of Paris Hi-Fashion | Best overall | Wefted | 55g | £87.50 | [[aff:josephs-lizzy|Joseph's Wigs]] |
 | **Lilly** by Dimples | Best for a slightly smaller head | Open wefts | Not published | £89.10 | [[aff:josephs-lilly|Joseph's Wigs]] |
 | **Generation Gap** by Dimples | Best petite, and best for grey | Wefted back and sides | 55g | £94.50 | [[aff:josephs-generation-gap|Joseph's Wigs]] |
-| **Gia** by Rene of Paris Hi-Fashion | Best tapered cut | Wefted | 64g | £92.25 | [[aff:josephs-gia|Joseph's Wigs]] |
-| **Tyler** by Rene of Paris Hi-Fashion | Best with curls | Wefted | 51g | £99.75 | [[aff:josephs-tyler|Joseph's Wigs]] |
-| **Joey** by Rene of Paris Hi-Fashion | Cheapest | Wefted | 2oz (about 57g) | £87.75 | [[aff:josephs-joey|Joseph's Wigs]] |
+| **Gia** by Rene of Paris Hi-Fashion | Best tapered cut | Wefted | 64g | £86.10 | [[aff:josephs-gia|Joseph's Wigs]] |
+| **Tyler** by Rene of Paris Hi-Fashion | Best with curls | Wefted | 51g | £93.10 | [[aff:josephs-tyler|Joseph's Wigs]] |
+| **Joey** by Rene of Paris Hi-Fashion | Cheapest | Wefted | 2oz (about 57g) | £81.90 | [[aff:josephs-joey|Joseph's Wigs]] |
 | **Chloe** by Dimples | Best classic set | Wefted | 146g | £94.50 | [[aff:josephs-chloe|Joseph's Wigs]] |
 
-Prices include VAT and were checked on 17 November 2026.
+Prices include VAT and were checked on 12 December 2026.
 
 ## How to choose
 
@@ -57,7 +57,7 @@ Prices include VAT and were checked on 17 November 2026.
 | Size | Average (54 to 57cm) |
 | Weight | 55g |
 | Colours | 21 shades, 1 grey |
-| Price from | £93.75, including VAT. Checked 17 November 2026 |
+| Price from | £87.50, including VAT. Checked 12 December 2026 |
 
 A neat short crop at 55g with the widest colour choice here. Short lengths all round mean very little upkeep.
 
@@ -75,7 +75,7 @@ A neat short crop at 55g with the widest colour choice here. Short lengths all r
 | Size | Petite-average (53cm) |
 | Weight | Not published |
 | Colours | 13 shades, 4 grey |
-| Price from | £89.10, including VAT. Checked 17 November 2026 |
+| Price from | £89.10, including VAT. Checked 12 December 2026 |
 
 Made for a 53cm head, which is the gap between petite and average where many women sit. Open wefts keep it airy, and there are four greys.
 
@@ -93,7 +93,7 @@ Made for a 53cm head, which is the gap between petite and average where many wom
 | Size | Petite (51.5cm) |
 | Weight | 55g |
 | Colours | 5 shades, 4 of them grey |
-| Price from | £94.50, including VAT. Checked 17 November 2026 |
+| Price from | £94.50, including VAT. Checked 12 December 2026 |
 
 A true petite at 51.5cm and only 55g. Four of its five shades are grey, so it is aimed squarely at grey-haired wearers.
 
@@ -111,7 +111,7 @@ A true petite at 51.5cm and only 55g. Four of its five shades are grey, so it is
 | Size | Average (54 to 57cm) |
 | Weight | 64g |
 | Colours | 15 shades, 2 grey |
-| Price from | £92.25, including VAT. Checked 17 November 2026 |
+| Price from | £86.10, including VAT. Checked 12 December 2026 |
 
 A tapered shape that sits close at the nape, at 64g, with two greys among 15 shades.
 
@@ -129,7 +129,7 @@ A tapered shape that sits close at the nape, at 64g, with two greys among 15 sha
 | Size | Average (54 to 57cm) |
 | Weight | 51g |
 | Colours | 11 shades, 1 grey |
-| Price from | £99.75, including VAT. Checked 17 November 2026 |
+| Price from | £93.10, including VAT. Checked 12 December 2026 |
 
 A shaggy bob with loose curls and a fringe. At 51g it is the lightest wig in this guide.
 
@@ -147,7 +147,7 @@ A shaggy bob with loose curls and a fringe. At 51g it is the lightest wig in thi
 | Size | Average (54 to 57cm) |
 | Weight | 2oz (about 57g) |
 | Colours | 11 shades, 1 grey |
-| Price from | £87.75, including VAT. Checked 17 November 2026 |
+| Price from | £81.90, including VAT. Checked 12 December 2026 |
 
 Textured curls you can wear tidy or tousled, for under £90.
 
@@ -165,7 +165,7 @@ Textured curls you can wear tidy or tousled, for under £90.
 | Size | Average (54cm) |
 | Weight | 146g |
 | Colours | 6 shades, 3 grey |
-| Price from | £94.50, including VAT. Checked 17 November 2026 |
+| Price from | £94.50, including VAT. Checked 12 December 2026 |
 
 A traditional short set with three greys.
 
@@ -175,9 +175,9 @@ A traditional short set with three greys.
 
 ## Who should look elsewhere
 
-- **You want a hairline you can brush back.** You need a lace front, which starts at around £125. See [best wigs for beginners](/blogs/guides/best-wigs-for-beginners).
+- **You want a hairline you can brush back.** You need a lace front, which starts at around £130. See [best wigs for beginners](/blogs/guides/best-wigs-for-beginners).
 - **Your scalp is sore or bare.** A softer cap is worth the extra. See [wigs for sensitive scalps](/blogs/guides/wigs-for-sensitive-scalps).
-- **You may qualify for an NHS wig.** In England the charge for a stock synthetic wig is lower than any wig here.
+- **You may qualify for an NHS wig.** In England the charge for a stock synthetic wig is about the same as the cheapest wig here.
 
 ## Help with the cost
 
@@ -205,6 +205,6 @@ Yes, if you wear a wig daily. Two worn in turn last longer, and you have a spare
 
 ## How we chose
 
-We haven't worn or handled these wigs. Each pick is based on what the maker and the retailer publish: the cap construction, the weight, the sizes and the colour range. We then checked the price on 17 November 2026.
+We haven't worn or handled these wigs. Each pick is based on what the maker and the retailer publish: the cap construction, the weight, the sizes and the colour range. We then checked the price on 12 December 2026.
 
 Prices change often, and most retailers run sales. Treat every price here as a guide and check before you buy. If you buy through a link marked as an affiliate link, we may earn a commission. It doesn't change what you pay, and it doesn't decide what goes on the list.
