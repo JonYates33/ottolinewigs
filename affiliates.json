@@ -364,5 +364,17 @@
     "network": "",
     "url": "",
     "product_page": "https://www.simplywigs.co.uk/kyu-petite-wig-sentoo-premium-collection-clove.html"
+  },
+  "valentine-ew-sky": {
+    "name": "Valentine Wigs: Sky by Ellen Wille",
+    "network": "",
+    "url": "",
+    "product_page": "https://www.valentinewigs.co.uk/products/sky-hair-power-ladies-wig-by-ellen-wille"
+  },
+  "josephs-ew-sky": {
+    "name": "Joseph's Wigs: Sky by Ellen Wille",
+    "network": "",
+    "url": "",
+    "product_page": "https://josephs-wigs.com/products/sky-wig-ellen-wille-hairpower-collection"
   }
 }
