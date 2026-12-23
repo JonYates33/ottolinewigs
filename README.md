@@ -147,3 +147,14 @@ On Shopify, the glossary imports as an ordinary page. The quiz and calculator co
 - Guides carry breadcrumb markup. A guide with a "Questions people ask" section also gets FAQ markup automatically, as long as each question is a bold line followed by a one-paragraph answer.
 - Add `buy: <handle>` to an advice guide's front matter to show a "Ready to choose?" box linking to that buying guide. The box appears only once the buying guide is live.
 - Diagrams live in `assets/diagrams/` as SVG files. On Shopify, upload them to Files and update the image addresses in the three guides that use them.
+
+## Reader reviews
+
+Wig profiles (category `wig-profiles`) can collect and show reader reviews with star ratings.
+
+- Give the guide a `product:` entry in its front matter, with `name` and `brand`. That adds the "Reader reviews" section and the form.
+- The form posts to `/api/review` (`functions/api/review.js`). It stores each review in the Cloudflare KV namespace bound to the Pages project as `REVIEWS`, under a key starting `pending:`. Nothing is published automatically.
+- To publish a review, read it in the Cloudflare dashboard (Storage and Databases, KV), then copy it into `reviews.json` under the guide's handle: `name`, `rating`, `date` (YYYY-MM-DD), `text`, and optionally `place`, `colour`, `worn`. Never copy the email address. Then delete the pending entry.
+- The average, the bars and the star markup for search engines are worked out from `reviews.json` at build time. The markup is only added once a wig has at least one review.
+- `/pages/review-your-wig` is a general form for any wig. `/pages/reviews-policy` explains how reviews are handled; keep it true.
+- On Shopify, replace this with a reviews app and import `reviews.json`.

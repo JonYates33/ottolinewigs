@@ -34,6 +34,8 @@ OWNER_NOTE = re.compile(r"<!--\s*OWNER:(.*?)-->", re.S)
 AFF_FILE = ROOT / "affiliates.json"
 AFFILIATES = json.loads(AFF_FILE.read_text()) if AFF_FILE.exists() else {}
 AFF_CODE = re.compile(r"\[\[aff:([a-z0-9-]+)\|([^\]]+)\]\]")
+REVIEWS_FILE = ROOT / "reviews.json"   # reader reviews we have checked and approved, keyed by guide handle
+REVIEWS = json.loads(REVIEWS_FILE.read_text()) if REVIEWS_FILE.exists() else {}
 AFF_NOTICE = "This guide contains affiliate links, marked where they appear. If you buy through one we may earn a commission, at no extra cost to you."
 
 
@@ -175,6 +177,98 @@ def sources_block(g):
     return f'<section class="sources"><h2 id="sources">Sources</h2><ul>{"".join(rows)}</ul></section>'
 
 
+def nice_date(value):
+    try:
+        return date.fromisoformat(str(value)).strftime("%-d %B %Y")
+    except ValueError:
+        return str(value)
+
+
+def stars(n):
+    n = int(round(n))
+    return f'<span class="stars" role="img" aria-label="{n} out of 5 stars">{"★" * n}<span class="stars-off">{"★" * (5 - n)}</span></span>'
+
+
+def review_form(handle, product):
+    """The form readers use to send us a review. It posts to /api/review, which holds it until we approve it."""
+    which = "" if product else ('<label>Which wig is it? <span class="req">(needed)</span><input name="product" required maxlength="120" autocomplete="off" '
+                                'placeholder="For example: Sky by Ellen Wille"></label>')
+    hidden = f'<input type="hidden" name="product" value="{esc(product)}">' if product else ""
+    radios = "".join(f'<input type="radio" id="rf-{handle}-{i}" name="rating" value="{i}" required><label for="rf-{handle}-{i}" title="{i} out of 5">★<span class="sr">{i} out of 5</span></label>' for i in range(5, 0, -1))
+    return f"""<form class="review-form" data-review-form novalidate>
+  <input type="hidden" name="handle" value="{esc(handle)}">{hidden}
+  {which}
+  <fieldset class="star-pick"><legend>Your rating <span class="req">(needed)</span></legend><div class="star-row">{radios}</div></fieldset>
+  <label>Your review <span class="req">(needed)</span><textarea name="text" rows="6" required minlength="30" maxlength="3000" placeholder="How does it fit and feel? Does it look like the photos? Anything you wish you had known?"></textarea></label>
+  <label>First name <span class="req">(needed)</span><input name="name" required maxlength="40" autocomplete="given-name"></label>
+  <label>Town or county <span class="opt">(if you like)</span><input name="place" maxlength="60" autocomplete="address-level2"></label>
+  <label>Colour you bought <span class="opt">(if you like)</span><input name="colour" maxlength="60" autocomplete="off"></label>
+  <label>How long have you worn it?<select name="worn"><option value="">Choose one</option><option>Less than a month</option><option>1 to 3 months</option><option>3 to 6 months</option><option>6 to 12 months</option><option>More than a year</option></select></label>
+  <label>Email <span class="opt">(if you like. Never shown. Only so we can ask you a question)</span><input type="email" name="email" maxlength="120" autocomplete="email"></label>
+  <label class="hp" aria-hidden="true">Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label>
+  <label class="tick"><input type="checkbox" name="own" required> This is my own experience of this wig, and nobody paid me or gave me anything to write it.</label>
+  <label class="tick"><input type="checkbox" name="consent" required> I'm happy for my first name, town and review to be shown on this site.</label>
+  <button class="button" type="submit">Send my review</button>
+  <p class="small">We read every review before it appears, and we publish critical ones too. <a href="/pages/reviews-policy">How reviews work here</a>.</p>
+  <p class="review-msg" role="status" aria-live="polite"></p>
+</form>"""
+
+
+REVIEW_SCRIPT = """<script>
+document.querySelectorAll('[data-review-form]').forEach(function (f) {
+  f.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var msg = f.querySelector('.review-msg');
+    if (!f.checkValidity()) { f.reportValidity(); msg.textContent = 'Please fill in the parts marked as needed, and tick both boxes.'; return; }
+    var d = {}; new FormData(f).forEach(function (v, k) { d[k] = v; });
+    var b = f.querySelector('button'); b.disabled = true; msg.textContent = 'Sending...';
+    fetch('/api/review', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(d) })
+      .then(function (r) { if (!r.ok) throw new Error(); return r.json(); })
+      .then(function () { f.innerHTML = '<p class="notice">Thank you. We have your review. We read each one before it appears, usually within a week.</p>'; })
+      .catch(function () { b.disabled = false; msg.innerHTML = 'Sorry, that did not send. You can email your review to <a href="mailto:hello@ottolinewigs.co.uk">hello@ottolinewigs.co.uk</a> instead.'; });
+  });
+});
+</script>"""
+
+
+def reviews_block(g):
+    """Reader reviews for a wig profile: the average, each review, and the form to add one."""
+    product = g.get("product")
+    if not product:
+        return ""
+    name = f'{product["name"]} by {product["brand"]}'
+    items = sorted(REVIEWS.get(g["handle"], []), key=lambda r: str(r.get("date", "")), reverse=True)
+    if items:
+        avg = sum(r["rating"] for r in items) / len(items)
+        bars = "".join(f'<li><span>{i} star</span><span class="bar"><span style="width:{100 * sum(1 for r in items if r["rating"] == i) // len(items)}%"></span></span>'
+                       f'<span>{sum(1 for r in items if r["rating"] == i)}</span></li>' for i in range(5, 0, -1))
+        summary = (f'<div class="review-summary"><p class="review-avg">{stars(avg)} <strong>{avg:.1f}</strong> out of 5</p>'
+                   f'<p class="small">From {len(items)} reader review{"s" if len(items) != 1 else ""}, checked by us before publishing.</p><ul class="review-bars">{bars}</ul></div>')
+        def one(r):
+            bits = [esc(r["name"])] + [esc(r[k]) for k in ("place",) if r.get(k)]
+            extra = " &middot; ".join(esc(x) for x in ([f'Colour: {r["colour"]}'] if r.get("colour") else []) + ([f'Worn for: {r["worn"].lower()}'] if r.get("worn") else []))
+            return (f'<li class="review">{stars(r["rating"])}<p class="review-text">{esc(r["text"])}</p>'
+                    f'<p class="small">{", ".join(bits)} &middot; {esc(nice_date(r.get("date", "")))}{" &middot; " + extra if extra else ""}</p></li>')
+        listing = summary + f'<ul class="review-list">{"".join(one(r) for r in items)}</ul>'
+    else:
+        listing = '<p>No reader reviews yet. If you wear this wig, you could be the first.</p>'
+    return (f'<section class="reviews" id="reader-reviews"><h2>Reader reviews</h2>{listing}'
+            f'<details class="review-add"{"" if items else " open"}><summary>Write a review of the {esc(product["name"])}</summary>{review_form(g["handle"], name)}</details>{REVIEW_SCRIPT}</section>')
+
+
+def product_schema(g):
+    """Star ratings for search engines, only when we hold real reader reviews for this wig."""
+    product, items = g.get("product"), REVIEWS.get(g["handle"], [])
+    if not product or not items:
+        return ""
+    data = {"@context": "https://schema.org", "@type": "Product", "name": f'{product["name"]} by {product["brand"]}',
+            "brand": {"@type": "Brand", "name": product["brand"]}, "description": g["description"],
+            "aggregateRating": {"@type": "AggregateRating", "ratingValue": round(sum(r["rating"] for r in items) / len(items), 1), "reviewCount": len(items)},
+            "review": [{"@type": "Review", "author": {"@type": "Person", "name": r["name"]}, "datePublished": str(r.get("date", "")),
+                        "reviewRating": {"@type": "Rating", "ratingValue": r["rating"]}, "reviewBody": r["text"]} for r in items]}
+    return f'<script type="application/ld+json">{json.dumps(data)}</script>'
+
+
 def guide_main(g):
     minutes = max(1, round(g["words"] / 220))
     updated = g["updated"].strftime("%-d %B %Y")
@@ -198,6 +292,7 @@ def guide_main(g):
   <p class="lede">{esc(g['description'])}</p>
   {note_html}
   <div class="prose">{g['html']}</div>
+  {reviews_block(g)}
   {buy_html}
   {sources_block(g)}
   {related_html}
@@ -258,6 +353,8 @@ def home_main():
     cost_cards = "".join(card(g) for g in cost) + (tool_card(pages["vat-relief-calculator"]) if "vat-relief-calculator" in pages else "")
     buying = [g for g in GUIDES if g["category"] == "buying-guides"]
     brands = [g for g in GUIDES if g["category"] == "brands"]
+    profiles = [g for g in GUIDES if g["category"] == "wig-profiles"]
+    profiles_html = f'<section><h2>Wig profiles</h2><p class="small">One wig at a time, with what buyers say.</p><div class="cards">{"".join(card(g) for g in profiles[:6])}</div></section>' if profiles else ""
     brands_html = f'<section><h2>Brand guides</h2><div class="cards">{"".join(card(g) for g in brands)}</div></section>' if brands else ""
     return f"""<section class="hero">
   <h1>{esc(SITE['tagline'])}</h1>
@@ -275,6 +372,7 @@ def home_main():
 <section><h2>Buying guides</h2><p class="small">Our picks, with UK prices and who each wig won't suit.</p><div class="cards">{"".join(card(g) for g in buying[:6])}</div>
 <p class="more"><a href="/blogs/{BLOG}">See all {len(buying)} buying guides</a></p></section>
 {brands_html}
+{profiles_html}
 <section><h2>Tools</h2><div class="cards">{"".join(tool_card(p) for p in PAGES if p.get("group") == "tools")}</div></section>
 <p class="more"><a href="/blogs/{BLOG}">See all {len(GUIDES)} guides</a></p>"""
 
@@ -284,7 +382,7 @@ def page_main(p):
     body = unlink_unpublished(p["html"], live_handles)
     tool = p.get("tool_html", "").replace("/*LIVE_HANDLES*/[]", json.dumps(sorted(live_handles)))
     aff = f'<p class="notice aff-notice">{esc(AFF_NOTICE)}</p>' if p.get("has_aff") else ""
-    return f'<article class="guide"><h1>{esc(p["title"])}</h1>{aff}<div class="prose">{body}</div>{tool}{sources_block(p) if p.get("sources") else ""}</article>'
+    return f'<article class="guide"><h1>{esc(p["title"])}</h1>{aff}<div class="prose">{body}</div>{tool}{(review_form("general", "") + REVIEW_SCRIPT) if p.get("review_form") else ""}{sources_block(p) if p.get("sources") else ""}</article>'
 
 
 def strip_tags(html):
@@ -342,7 +440,7 @@ def build_site():
     write(f"blogs/{BLOG}.html", layout(f"Guides | {SITE['name']}", "All of our wig guides in one place.", f"/blogs/{BLOG}", hub_main()))
     for g in GUIDES:
         write(f"blogs/{BLOG}/{g['handle']}.html",
-              layout(f"{g['title']} | {SITE['name']}", g["description"], guide_url(g), guide_main(g), article_schema(g) + extra_schema(g)))
+              layout(f"{g['title']} | {SITE['name']}", g["description"], guide_url(g), guide_main(g), article_schema(g) + extra_schema(g) + product_schema(g)))
     for p in PAGES:
         write(f"pages/{p['handle']}.html", layout(f"{p['title']} | {SITE['name']}", p.get("description", p["title"]), page_url(p), page_main(p)))
     lastmod = {guide_url(g): f"<lastmod>{g['updated'].isoformat()}</lastmod>" for g in GUIDES}
