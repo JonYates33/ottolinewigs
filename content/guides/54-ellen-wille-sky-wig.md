@@ -133,6 +133,10 @@ We summarise what buyers say and don't reproduce their reviews. You can read the
 
 Most buyers think so. At one large US retailer it averages 4.2 out of 5 from 131 reviews, and 75% of those buyers would recommend it. All but one of the 19 UK reviews we read gave it five stars. The main complaints are a long fringe and a thick front edge.
 
+**Is the Ellen Wille Sky the same as the Noriko Sky?**
+
+No. They are different wigs from different makers that share a name. The [Noriko Sky](/blogs/guides/noriko-sky-wig) is fuller and cheaper, with a basic cap.
+
 **Does the Ellen Wille Sky have a lace front?**
 
 No. It has a wefted cap with a monofilament crown and no lace front. The fringe is there to cover the front edge.
@@ -163,4 +167,4 @@ This page summarises what buyers have written, as themes and counts. It doesn't 
 
 Two things to keep in mind. Reviews shown on a retailer's own site tend to be kinder than buyers as a whole, which is why the UK scores are so high. And we could read only the most recent individual reviews at the US retailer, so the criticism there is taken from those and from that retailer's own summary of its 100 most recent reviews.
 
-Prices change often, and most retailers run sales. Treat every price here as a guide and check before you buy. If you buy through a link marked as an affiliate link, we may earn a commission. It doesn't change what you pay, and it doesn't change what we report.
+Prices change often, and most retailers run sales. Treat every price here as a guide and check before you buy. If you buy through a link marked as an affiliate link, we may earn a commission. It doesn't change what you pay, and it doesn't change what we report. See [how reviews work here](/pages/reviews-policy).
