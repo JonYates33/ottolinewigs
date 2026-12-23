@@ -245,9 +245,9 @@ def home_main():
             G("vat-relief-on-wigs", "Check whether you can buy without VAT") + ". You have to claim when you buy.",
             G("best-wigs-for-alopecia", "See six wigs chosen for comfort and all-day wear") + "."]),
         "thinning": ("If your hair is thinning", [
-            G("best-hair-toppers-for-thinning-on-top", "See whether a topper would do") + ". It covers the top and clips into your own hair.",
-            G("wig-cap-constructions-explained", "Learn the four cap types") + ", so you know what looks natural at the parting.",
-            G("best-wigs-for-older-women", "See our picks for a first full wig") + "."]),
+            G("thinning-hair-wig-or-topper", "Work out whether you need a wig or a topper") + ". It depends on where the thinning is.",
+            G("best-hair-toppers-for-thinning-on-top", "See our topper picks") + ", if your hair is still strong at the sides and back.",
+            G("best-wigs-for-older-women", "See our picks for a first full wig") + ", if it's thin all over."]),
         "relative": ("If you're buying for a relative", [
             G("buying-a-wig-for-an-elderly-parent-or-relative", "Read our guide to buying for someone else") + ".",
             G("how-to-measure-your-head-for-a-wig", "Measure her head") + ". It takes two minutes and avoids most returns.",
