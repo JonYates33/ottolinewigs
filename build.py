@@ -114,6 +114,7 @@ def layout(title, description, canonical, main, extra_head=""):
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 {'<meta name="robots" content="noindex, nofollow">' if SITE.get("noindex") else ""}
+{f'<meta name="msvalidate.01" content="{SITE["bing_verification"]}">' if SITE.get("bing_verification") else ""}
 {extra_head}
 </head>
 <body>
@@ -256,6 +257,14 @@ def reviews_block(g):
             f'<details class="review-add"{"" if items else " open"}><summary>Write a review of the {esc(product["name"])}</summary>{review_form(g["handle"], name)}</details>{REVIEW_SCRIPT}</section>')
 
 
+def review_prompt(g):
+    """On buying and brand guides, invite readers who wear one of the wigs to review it."""
+    if g["category"] not in ("buying-guides", "brands") or not any(p["handle"] == "review-your-wig" for p in PAGES):
+        return ""
+    return ('<aside class="buy-next review-ask"><p class="buy-next-label">Do you wear one of these?</p>'
+            '<p><a href="/pages/review-your-wig">Tell other women what it\'s really like</a></p>'
+            '<p class="small">It takes about three minutes. We publish critical reviews as readily as kind ones.</p></aside>')
+
 def product_schema(g):
     """Star ratings for search engines, only when we hold real reader reviews for this wig."""
     product, items = g.get("product"), REVIEWS.get(g["handle"], [])
@@ -293,6 +302,7 @@ def guide_main(g):
   {note_html}
   <div class="prose">{g['html']}</div>
   {reviews_block(g)}
+  {review_prompt(g)}
   {buy_html}
   {sources_block(g)}
   {related_html}
