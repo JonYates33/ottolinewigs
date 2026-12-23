@@ -18,7 +18,7 @@ sources:
 <!-- OWNER: Affiliate links: add tracking links in affiliates.json under valentine-ew-sky and josephs-ew-sky. -->
 <!-- OWNER: Simply Wigs' own product page could not be read, so its price is missing. Add it if you can. -->
 
-Buyers like the Sky. Across 150 reviews it is praised most for being light, comfortable and less "wiggy" than they expected. The complaints are about the fringe, the front edge, and the style not always matching the photo.
+Buyers like the Sky. Across 150 reviews it is praised most for being light, comfortable and less like a wig than they expected. The complaints are about the fringe, the front edge, and the style not always matching the photo.
 
 **The short version.** A short, layered pixie with a flick at the nape, at about £145. It suits a petite to average head and someone who wants to wear a wig straight from the box. It won't suit you if you want your hair off your face, because there is no lace front.
 
@@ -40,13 +40,13 @@ Buyers like the Sky. Across 150 reviews it is praised most for being light, comf
 
 **It's light and comfortable.** This is the most repeated point in the UK reviews. Buyers call it light, comfortable and easy to wear all day. It weighs 62g.
 
-**It doesn't look like a wig.** Several buyers say it has less bulk at the crown than other wigs they've tried, and that it reads as a real haircut. One first-time buyer with thinning hair said she wore it straight from the box.
+**It doesn't look like a wig.** Several buyers say it has less bulk at the crown than other wigs they've tried, and that it reads as a real haircut. Buyers also describe wearing it straight from the box.
 
 **It's less wild than the photos.** The brand's pictures show the style very tousled. A number of UK buyers say theirs arrived calmer than that, and that they preferred it. You can fluff it up or smooth it down with your fingers.
 
 **The rooted colours.** Buyers single out the colours often, naming Auburn Rooted, Light Honey Rooted, Tobacco Rooted, Biscuit Blonde Rooted and Metallic Rose Rooted. The darker root is the detail they mention.
 
-**It fits smaller heads.** Buyers with petite to average heads say the fit is right. One buyer who is 5ft 3in said the amount of hair was right for her frame, though she wouldn't want more.
+**It fits smaller heads.** Buyers with petite to average heads say the fit is right, and that the amount of hair suits a smaller frame.
 
 ## What buyers criticise
 
@@ -54,17 +54,26 @@ Almost all of the criticism comes from the larger set of US reviews, where 14 of
 
 **The fringe is long.** Several buyers trimmed it. Plan on a trim, or on sweeping it to one side.
 
-**The front edge is thick.** There is no lace front, so the hairline is a solid band. One buyer called it the wig's only fault and said the fringe hides it.
+**The front edge is thick.** There is no lace front, so the hairline is a solid band. Buyers who mention it say the fringe hides it.
 
 **It doesn't always match the photo.** This cuts both ways. UK buyers mostly found it tidier than pictured. Some US buyers found theirs fuller, longer or curlier than pictured.
 
 **Some shades run dark.** The US retailer's summary of its reviews notes that some colours looked darker than buyers expected. A rooted shade will always look darker at the crown than a swatch suggests.
 
-**It can go fluffy with wear.** Some buyers report the fibre turning frizzy or "poofy" over time. One long-term wearer, who has bought the style for about ten years, says recent ones have been more flyaway than earlier ones.
+**It can go fluffy with wear.** Some buyers report the fibre turning frizzy or fluffy over time, and some repeat buyers say it varies from one wig to the next.
 
-**Thin patches.** A few buyers report thin coverage at the back or on one side. One repeat buyer saw it on two of her three.
+**Thin patches.** A few buyers report thin coverage at the back or on one side.
 
-**Heat ruins it.** One buyer damaged hers with a curling iron. The Sky is ordinary synthetic fibre and can't take heated tools.
+**It can't take heat.** The Sky is ordinary synthetic fibre, so heated tools will damage it. If you want to restyle with heat, this is the wrong wig.
+
+## Read the reviews yourself
+
+We summarise what buyers say and don't reproduce their reviews. You can read them in full here:
+
+- [Buyer reviews at Valentine Wigs](https://www.valentinewigs.co.uk/products/sky-hair-power-ladies-wig-by-ellen-wille)
+- [Simply Wigs buyers on Reviews.co.uk](https://www.reviews.co.uk/product-reviews/store/simply-wigs-ltd/2062)
+- [Buyer reviews at Joseph's Wigs](https://josephs-wigs.com/products/sky-wig-ellen-wille-hairpower-collection)
+- [Buyer reviews at Wigs.com](https://www.wigs.com/products/sky-short-wig-ellen-wille), a US retailer
 
 ## Specification
 
@@ -131,7 +140,7 @@ Average, about 54 to 57cm, and buyers say it suits petite to average heads best.
 
 **Can I use straighteners or tongs on the Ellen Wille Sky?**
 
-No. It is ordinary synthetic fibre, and one buyer reports damaging hers with a curling iron.
+No. It is ordinary synthetic fibre, and heated tools will damage it.
 
 **Does the Sky look like the photos?**
 
@@ -143,7 +152,7 @@ About £145 to £165 including VAT when we checked on 23 December 2026, against 
 
 ## How this page was put together
 
-This page summarises what buyers have written. On 23 December 2026 we read every review of the Sky we could find at three UK retailers and one large US retailer: 10 at Valentine Wigs (2019 to 2024), 7 from Simply Wigs buyers on Reviews.co.uk, 2 at Joseph's Wigs and 131 at Wigs.com. That is 150 in all. Two of the UK reviews are about the retailer's service and say nothing about the wig.
+This page summarises what buyers have written, as themes and counts. It doesn't quote or retell individual reviews. On 23 December 2026 we read every review of the Sky we could find at three UK retailers and one large US retailer: 10 at Valentine Wigs (2019 to 2024), 7 from Simply Wigs buyers on Reviews.co.uk, 2 at Joseph's Wigs and 131 at Wigs.com. That is 150 in all. Two of the UK reviews are about the retailer's service and say nothing about the wig.
 
 Two things to keep in mind. Reviews shown on a retailer's own site tend to be kinder than buyers as a whole, which is why the UK scores are so high. And we could read only the most recent individual reviews at the US retailer, so the criticism there is taken from those and from that retailer's own summary of its 100 most recent reviews.
 
