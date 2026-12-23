@@ -22,9 +22,9 @@ sources:
 <!-- OWNER: Affiliate links: add tracking links in affiliates.json under valentine-hw-sienna, valentine-rop-kris, valentine-rw-success-story, valentine-gem-jet-petite, valentine-ew-rousseau, valentine-jr-carrie. -->
 <!-- OWNER: Prices are shown rounded to the nearest £5 and re-checked every three months. They were last checked on 23 December 2026. -->
 <!-- OWNER: We have not handled these wigs. Claims come from the cap construction and weights the retailer publishes. -->
-<!-- OWNER: Every pick here links to one retailer. Add a second retailer's price at the next price check. -->
+<!-- OWNER: Two picks have a second price from Joseph's Wigs. The others were found at one retailer only. -->
 
-A human hair wig moves like hair because it is hair. You can blow-dry it, curl it and wear it for years. It also costs several times what a synthetic wig does, and it needs styling after every wash. Our first choice for most women is the **Success Story by Raquel Welch**: short, about £865, with a monofilament top and a lace front.
+A human hair wig moves like hair because it is hair. You can blow-dry it, curl it and wear it for years. It also costs several times what a synthetic wig does, and it needs styling after every wash. Our first choice for most women is the **Success Story by Raquel Welch**: short, from about £865, with a monofilament top and a lace front.
 
 **What they cost.** At one large UK retailer in December 2026 a typical human hair wig was about £1,195, and the dearest were over £4,000. Wigs that blend human and synthetic hair were about half that, at about £540.
 
@@ -34,10 +34,10 @@ A human hair wig moves like hair because it is hair. You can blow-dry it, curl i
 |---|---|---|---|---|
 | **Sienna** by Hair World | Best value long style | Monofilament top, no lace front | about £795 | [[aff:valentine-hw-sienna|Valentine Wigs]] |
 | **Kris** by Rene of Paris | Best value short style | Monofilament, no lace front | about £820 | [[aff:valentine-rop-kris|Valentine Wigs]] |
-| **Success Story** by Raquel Welch | Best with a lace front | Monofilament with a lace front | about £865 | [[aff:valentine-rw-success-story|Valentine Wigs]] |
+| **Success Story** by Raquel Welch | Best with a lace front | Monofilament with a lace front | from about £865 | [[aff:valentine-rw-success-story|Valentine Wigs]] or Joseph's Wigs |
 | **Jet Petite** by Gem | Best petite | Monofilament with hand-tied sections, and lace | about £1025 | [[aff:valentine-gem-jet-petite|Valentine Wigs]] |
 | **Rousseau** by Ellen Wille | Best mid-length | Monofilament with a lace front | about £1195 | [[aff:valentine-ew-rousseau|Valentine Wigs]] |
-| **Carrie** by Jon Renau | Widest colour choice | Monofilament with a lace front | about £1250 | [[aff:valentine-jr-carrie|Valentine Wigs]] |
+| **Carrie** by Jon Renau | Widest colour choice | Monofilament with a lace front | from about £1,190 | [[aff:valentine-jr-carrie|Valentine Wigs]] or Joseph's Wigs |
 
 ## How to choose
 
@@ -96,13 +96,14 @@ A short human hair wig is less to style and less to tangle. This one is from Ren
 | Size | Average |
 | Weight | about 94g (3.3oz) |
 | Colours | 22 shades |
-| Price | about £865, including VAT. Checked 23 December 2026 |
+| Price | about £865 to £920, including VAT. Checked 23 December 2026 |
+| Where | Valentine Wigs about £865. Joseph's Wigs about £920 |
 
-A monofilament top and a lace front in 22 shades for about £865.
+A monofilament top and a lace front in 22 shades, from about £865.
 
 **Who it won't suit:** anyone who wants length.
 
-[[aff:valentine-rw-success-story|Check the price at Valentine Wigs]]
+[[aff:valentine-rw-success-story|Check the price at Valentine Wigs]] &middot; [[aff:josephs-rw-success-story|Check the price at Joseph's Wigs]]
 
 ### Best petite: Jet Petite by Gem
 
@@ -143,15 +144,16 @@ From Ellen Wille's Stimulate human hair range, with a monofilament top and a lac
 | --- | --- |
 | Style | Shoulder length |
 | Cap | Monofilament with a lace front |
-| Size | Average |
+| Size | Average. Joseph's Wigs also lists petite and large at the same price |
 | Colours | 31 shades |
-| Price | about £1250, including VAT. Checked 23 December 2026 |
+| Price | about £1,190 to £1,250, including VAT. Checked 23 December 2026 |
+| Where | Valentine Wigs about £1,250. Joseph's Wigs about £1,190 |
 
 Thirty-one shades is the most of these six, which matters when you can't see the colour in person.
 
 **Who it won't suit:** anyone on a budget.
 
-[[aff:valentine-jr-carrie|Check the price at Valentine Wigs]]
+[[aff:valentine-jr-carrie|Check the price at Valentine Wigs]] &middot; [[aff:josephs-jr-carrie|Check the price at Joseph's Wigs]]
 
 ## Who should look elsewhere
 

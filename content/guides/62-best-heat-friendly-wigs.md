@@ -20,9 +20,9 @@ sources:
 <!-- OWNER: Affiliate links: add tracking links in affiliates.json under valentine-kk-trinity, valentine-hm-bliss, valentine-ew-tess, valentine-jr-ignite, valentine-bt-manhattan, valentine-gabor-own-the-room. -->
 <!-- OWNER: Prices are shown rounded to the nearest £5 and re-checked every three months. They were last checked on 23 December 2026. -->
 <!-- OWNER: We have not handled these wigs. Claims come from the cap construction and weights the retailer publishes. -->
-<!-- OWNER: Every pick here links to one retailer. Add a second retailer's price at the next price check. -->
+<!-- OWNER: Three picks have a second price from Joseph's Wigs. The others were found at one retailer only. -->
 
-Heat-friendly wigs are synthetic wigs you can style with heated tools on a low setting. You can smooth one, add a wave, or change the look for an evening. Our first choice for most women is the **Tess by Ellen Wille**: short, about £195, with a natural-looking parting and a lace front.
+Heat-friendly wigs are synthetic wigs you can style with heated tools on a low setting. You can smooth one, add a wave, or change the look for an evening. Our first choice for most women is the **Tess by Ellen Wille**: short, from about £195, with a natural-looking parting and a lace front.
 
 **What they cost.** At one large UK retailer in December 2026 we counted nearly 680 heat-friendly wigs, about a quarter of everything it sells. A typical one was about £305.
 
@@ -32,10 +32,10 @@ Heat-friendly wigs are synthetic wigs you can style with heated tools on a low s
 |---|---|---|---|---|
 | **Trinity** by Kim Kimble | Best on a budget | Monofilament parting and extended lace front | about £145 | [[aff:valentine-kk-trinity|Valentine Wigs]] |
 | **Bliss** by Henry Margu | Light and short | Open, capless style with a lace front | about £155 | [[aff:valentine-hm-bliss|Valentine Wigs]] |
-| **Tess** by Ellen Wille | Best short style | Monofilament parting and extended lace front | about £195 | [[aff:valentine-ew-tess|Valentine Wigs]] |
-| **Ignite** by Jon Renau | Widest colour choice | Open wefted cap with a lace front | about £245 | [[aff:valentine-jr-ignite|Valentine Wigs]] |
+| **Tess** by Ellen Wille | Best short style | Monofilament parting and extended lace front | from about £195 | [[aff:valentine-ew-tess|Valentine Wigs]] or Joseph's Wigs |
+| **Ignite** by Jon Renau | Widest colour choice | Open wefted cap with a lace front | from about £230 | [[aff:valentine-jr-ignite|Valentine Wigs]] or Joseph's Wigs |
 | **Manhattan** by Belle Tress | Best mid-length | Monofilament parting and extended lace front | about £355 | [[aff:valentine-bt-manhattan|Valentine Wigs]] |
-| **Own The Room** by Gabor | Softest top | Hand-tied top with a lace front | about £380 | [[aff:valentine-gabor-own-the-room|Valentine Wigs]] |
+| **Own The Room** by Gabor | Softest top | Hand-tied top with a lace front | from about £380 | [[aff:valentine-gabor-own-the-room|Valentine Wigs]] or Joseph's Wigs |
 
 ## How to choose
 
@@ -90,13 +90,14 @@ At about 58g it is light, and short heat-friendly styles tangle least.
 | Cap | Monofilament parting and extended lace front |
 | Size | Average |
 | Colours | 16 shades |
-| Price | about £195, including VAT. Checked 23 December 2026 |
+| Price | about £195 to £275, including VAT. Checked 23 December 2026 |
+| Where | Valentine Wigs about £195. Joseph's Wigs about £275 |
 
 A short Ellen Wille style with a natural-looking parting and hairline, on fibre you can restyle.
 
 **Who it won't suit:** anyone who wants length.
 
-[[aff:valentine-ew-tess|Check the price at Valentine Wigs]]
+[[aff:valentine-ew-tess|Check the price at Valentine Wigs]] &middot; [[aff:josephs-ew-tess|Check the price at Joseph's Wigs]]
 
 ### Widest colour choice: Ignite by Jon Renau
 
@@ -104,15 +105,16 @@ A short Ellen Wille style with a natural-looking parting and hairline, on fibre 
 | --- | --- |
 | Style | Short |
 | Cap | Open wefted cap with a lace front |
-| Size | Average. A large version is sold at the same price |
+| Size | Average. Petite and large versions are sold at the same price |
 | Colours | 42 shades |
-| Price | about £245, including VAT. Checked 23 December 2026 |
+| Price | about £230 to £245, including VAT. Checked 23 December 2026 |
+| Where | Valentine Wigs about £245. Joseph's Wigs about £230 |
 
-Forty-two shades, and it also comes in a large cap.
+Forty-two shades, and it also comes in petite and large.
 
 **Who it won't suit:** anyone who wants a monofilament top. The cap is open wefted.
 
-[[aff:valentine-jr-ignite|Check the price at Valentine Wigs]]
+[[aff:valentine-jr-ignite|Check the price at Valentine Wigs]] &middot; [[aff:josephs-jr-ignite|Check the price at Joseph's Wigs]]
 
 ### Best mid-length: Manhattan by Belle Tress
 
@@ -139,13 +141,14 @@ A shoulder-length style from Belle Tress. Every Belle Tress wig we counted was h
 | Cap | Hand-tied top with a lace front |
 | Size | Average |
 | Colours | 31 shades |
-| Price | about £380, including VAT. Checked 23 December 2026 |
+| Price | about £380 to £385, including VAT. Checked 23 December 2026 |
+| Where | Valentine Wigs about £380. Joseph's Wigs about £385 |
 
 A hand-tied top is soft on the scalp, and it comes in 31 shades.
 
 **Who it won't suit:** anyone on a budget.
 
-[[aff:valentine-gabor-own-the-room|Check the price at Valentine Wigs]]
+[[aff:valentine-gabor-own-the-room|Check the price at Valentine Wigs]] &middot; [[aff:josephs-gabor-own-the-room|Check the price at Joseph's Wigs]]
 
 ## Who should look elsewhere
 

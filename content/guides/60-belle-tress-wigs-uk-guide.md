@@ -16,7 +16,7 @@ sources:
 <!-- OWNER: Affiliate links: add tracking links in affiliates.json under the valentine-bt- keys. -->
 <!-- OWNER: Prices are shown rounded to the nearest £5 and re-checked every three months. They were last checked on 23 December 2026. -->
 <!-- OWNER: We have not handled these wigs. Claims come from the cap construction and weights the retailer publishes. -->
-<!-- OWNER: Every pick here links to one retailer. Add a second retailer's price at the next price check. -->
+<!-- OWNER: Joseph's Wigs did not list this brand when we checked on 23 December 2026, so every pick links to one retailer. -->
 
 Belle Tress is a brand for women who want to style their wig. Every one of its wigs we counted at a large UK retailer is heat-friendly, and all have a monofilament or hand-tied top. That makes it one of the dearer synthetic brands.
 

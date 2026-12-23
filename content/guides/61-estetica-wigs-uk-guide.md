@@ -17,7 +17,7 @@ sources:
 <!-- OWNER: Affiliate links: add tracking links in affiliates.json under the valentine-es- keys. -->
 <!-- OWNER: Prices are shown rounded to the nearest £5 and re-checked every three months. They were last checked on 23 December 2026. -->
 <!-- OWNER: We have not handled these wigs. Claims come from the cap construction and weights the retailer publishes. -->
-<!-- OWNER: Every pick here links to one retailer. Add a second retailer's price at the next price check. -->
+<!-- OWNER: Joseph's Wigs did not list this brand when we checked on 23 December 2026, so every pick links to one retailer. -->
 
 Estetica Designs stands out for colour choice. Two of its everyday styles come in more than 40 shades, and its prices sit in the middle of the market.
 

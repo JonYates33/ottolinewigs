@@ -568,5 +568,41 @@
     "network": "",
     "url": "",
     "product_page": "https://www.valentinewigs.co.uk/products/carrie-smartlace-human-hair-by-jon-renau"
+  },
+  "josephs-gm-ginger-mono": {
+    "name": "Joseph's Wigs: Ginger Mono Lace by Gisela Mayer",
+    "network": "",
+    "url": "",
+    "product_page": ""
+  },
+  "josephs-ew-tess": {
+    "name": "Joseph's Wigs: Tess by Ellen Wille",
+    "network": "",
+    "url": "",
+    "product_page": ""
+  },
+  "josephs-jr-ignite": {
+    "name": "Joseph's Wigs: Ignite by Jon Renau",
+    "network": "",
+    "url": "",
+    "product_page": ""
+  },
+  "josephs-gabor-own-the-room": {
+    "name": "Joseph's Wigs: Own The Room by Gabor",
+    "network": "",
+    "url": "",
+    "product_page": ""
+  },
+  "josephs-rw-success-story": {
+    "name": "Joseph's Wigs: Success Story by Raquel Welch",
+    "network": "",
+    "url": "",
+    "product_page": ""
+  },
+  "josephs-jr-carrie": {
+    "name": "Joseph's Wigs: Carrie by Jon Renau",
+    "network": "",
+    "url": "",
+    "product_page": ""
   }
 }

@@ -20,7 +20,7 @@ sources:
 <!-- OWNER: Affiliate links: add tracking links in affiliates.json under the valentine-gm- keys. -->
 <!-- OWNER: Prices are shown rounded to the nearest £5 and re-checked every three months. They were last checked on 23 December 2026. -->
 <!-- OWNER: We have not handled these wigs. Claims come from the cap construction and weights the retailer publishes. -->
-<!-- OWNER: Every pick here links to one retailer. Add a second retailer's price at the next price check. -->
+<!-- OWNER: One pick has a second price from Joseph's Wigs. Joseph's stocks the Clic and Ginger in other versions, so check which cap you are comparing. -->
 
 Gisela Mayer is a German wig maker, and at one large UK retailer it is the biggest brand on the shelf. It gets less attention than Ellen Wille or Jon Renau, but it has more styles there than either.
 
@@ -34,7 +34,7 @@ Gisela Mayer is a German wig maker, and at one large UK retailer it is the bigge
 | **Fresh II Mono Crown** by Gisela Mayer | Cheapest with a natural crown | Monofilament crown, no lace front | about £170 | [[aff:valentine-gm-fresh|Valentine Wigs]] |
 | **Clic Part Mono Lace Front** by Gisela Mayer | Best all-rounder | Monofilament parting and lace front | about £195 | [[aff:valentine-gm-clic|Valentine Wigs]] |
 | **Ginger Comfort Lace Hand-Tied** by Gisela Mayer | Softest | Hand-tied, with lace | about £265 | [[aff:valentine-gm-ginger-comfort|Valentine Wigs]] |
-| **Ginger Mono Lace** by Gisela Mayer | A 54g mono top | Monofilament top, with lace | about £295 | [[aff:valentine-gm-ginger-mono|Valentine Wigs]] |
+| **Ginger Mono Lace** by Gisela Mayer | A 54g mono top | Monofilament top, with lace | from about £250 | [[aff:valentine-gm-ginger-mono|Valentine Wigs]] or Joseph's Wigs |
 | **Catwalk Deluxe Super Petite** by Gisela Mayer | Best petite | Fully hand-tied, with a lace front | about £490 | [[aff:valentine-gm-catwalk-petite|Valentine Wigs]] |
 
 ## How to choose
@@ -122,13 +122,14 @@ A hand-tied cap has no wefts, which makes it the gentlest type on a bare or sore
 | Size | Average |
 | Weight | 54g |
 | Colours | 30 shades |
-| Price | about £295, including VAT. Checked 23 December 2026 |
+| Price | about £250 to £295, including VAT. Checked 23 December 2026 |
+| Where | Valentine Wigs about £295. Joseph's Wigs about £250 |
 
 A full monofilament top lets you part the hair where you like. At 54g it is light, and 30 shades is the widest choice of these six.
 
 **Who it won't suit:** anyone who wants length. It is a short style.
 
-[[aff:valentine-gm-ginger-mono|Check the price at Valentine Wigs]]
+[[aff:valentine-gm-ginger-mono|Check the price at Valentine Wigs]] &middot; [[aff:josephs-gm-ginger-mono|Check the price at Joseph's Wigs]]
 
 ### Best petite: Catwalk Deluxe Super Petite by Gisela Mayer
 
